@@ -1,0 +1,22 @@
+<Amr>
+<Word name="10/salla" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="10/salla" to="o" with="ARG0"/>
+<Word name="5/sars" positionX="750" positionY="200"/>
+<Connection from="10/salla" to="5/sars" with="prep-while"/>
+<Connection from="5/sars" to="o" with="ARG0"/>
+<Word name="4/masa" positionX="750" positionY="300"/>
+<Connection from="5/sars" to="4/masa" with="ARG1"/>
+<Word name="2/çivile" positionX="650" positionY="400"/>
+<Connection from="4/masa" to="2/çivile" with="ARG1-of"/>
+<Word name="1/yer" positionX="550" positionY="500"/>
+<Connection from="2/çivile" to="1/yer" with="ARG2"/>
+<Word name="3/koca" positionX="750" positionY="400"/>
+<Connection from="4/masa" to="3/koca" with="mod"/>
+<Word name="6/oda" positionX="850" positionY="200"/>
+<Connection from="10/salla" to="6/oda" with="ARG1"/>
+<Word name="benze" positionX="750" positionY="300"/>
+<Connection from="6/oda" to="benze" with="ARG0-of"/>
+<Word name="salıncak" positionX="650" positionY="400"/>
+<Connection from="benze" to="salıncak" with="ARG1"/>
+</Amr>

@@ -1,0 +1,15 @@
+<Amr>
+<Word name="4/tep" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="4/tep" to="ben" with="ARG0"/>
+<Word name="2/yol" positionX="750" positionY="200"/>
+<Connection from="4/tep" to="2/yol" with="ARG1"/>
+<Word name="1/köy" positionX="650" positionY="300"/>
+<Connection from="2/yol" to="1/köy" with="poss"/>
+<Word name="temporal-quantity" positionX="850" positionY="200"/>
+<Connection from="4/tep" to="temporal-quantity" with="duration"/>
+<Word name="gün" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="gün" with="unit"/>
+<Word name="birçok" positionX="850" positionY="300"/>
+<Connection from="temporal-quantity" to="birçok" with="quant"/>
+</Amr>

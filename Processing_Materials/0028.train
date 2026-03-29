@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/kapla" positionX="750" positionY="100"/>
+<Word name="3/eşya" positionX="650" positionY="200"/>
+<Connection from="5/kapla" to="3/eşya" with="ARG1"/>
+<Word name="1/burada" positionX="550" positionY="300"/>
+<Connection from="3/eşya" to="1/burada" with="location"/>
+<Word name="2/her" positionX="650" positionY="300"/>
+<Connection from="3/eşya" to="2/her" with="mod"/>
+<Word name="4/altın" positionX="750" positionY="200"/>
+<Connection from="5/kapla" to="4/altın" with="instrument"/>
+</Amr>

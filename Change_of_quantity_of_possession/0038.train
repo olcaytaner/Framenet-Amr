@@ -1,0 +1,15 @@
+<Amr>
+<Word name="have-degree-91" positionX="750" positionY="100"/>
+<Word name="4/kazanmak" positionX="650" positionY="200"/>
+<Connection from="have-degree-91" to="4/kazanmak" with="ARG1"/>
+<Word name="2/çık" positionX="750" positionY="200"/>
+<Connection from="have-degree-91" to="2/çık" with="ARG2"/>
+<Word name="1/ekmek" positionX="650" positionY="300"/>
+<Connection from="2/çık" to="1/ekmek" with="ARG1-of"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="1/ekmek" to="o" with="poss"/>
+<Word name="3/kadar" positionX="850" positionY="200"/>
+<Connection from="have-degree-91" to="3/kadar" with="ARG3"/>
+<Word name="5/yeterli" positionX="950" positionY="200"/>
+<Connection from="have-degree-91" to="5/yeterli" with="ARG6"/>
+</Amr>

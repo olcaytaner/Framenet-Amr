@@ -1,0 +1,19 @@
+<Amr>
+<Word name="12/beraber 13/bit" positionX="750" positionY="100"/>
+<Word name="11/oyun" positionX="650" positionY="200"/>
+<Connection from="12/beraber 13/bit" to="11/oyun" with="ARG1"/>
+<Word name="10/süren" positionX="550" positionY="300"/>
+<Connection from="11/oyun" to="10/süren" with="mod"/>
+<Word name="9/saatlerce" positionX="450" positionY="400"/>
+<Connection from="10/süren" to="9/saatlerce" with="degree"/>
+<Word name="6/usta" positionX="750" positionY="200"/>
+<Connection from="12/beraber 13/bit" to="6/usta" with="cause"/>
+<Word name="2/taraf" positionX="650" positionY="300"/>
+<Connection from="6/usta" to="2/taraf" with="domain"/>
+<Word name="1/iki" positionX="550" positionY="400"/>
+<Connection from="2/taraf" to="1/iki" with="mod"/>
+<Word name="3/da" positionX="750" positionY="300"/>
+<Connection from="6/usta" to="3/da" with="mod"/>
+<Word name="4/o 5/kadar" positionX="850" positionY="300"/>
+<Connection from="6/usta" to="4/o 5/kadar" with="degree"/>
+</Amr>

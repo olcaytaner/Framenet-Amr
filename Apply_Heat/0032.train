@@ -1,0 +1,22 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/fırınla" positionX="650" positionY="200"/>
+<Connection from="and" to="3/fırınla" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="3/fırınla" to="ben" with="ARG0"/>
+<Word name="1/patates" positionX="650" positionY="300"/>
+<Connection from="3/fırınla" to="1/patates"/>
+<Word name="2/önce" positionX="750" positionY="300"/>
+<Connection from="3/fırınla" to="2/önce" with="manner"/>
+<Word name="7/haşla" positionX="750" positionY="200"/>
+<Connection from="and" to="7/haşla" with="op2"/>
+<Connection from="7/haşla" to="ben" with="ARG0"/>
+<Word name="4/sonra" positionX="750" positionY="300"/>
+<Connection from="7/haşla" to="4/sonra" with="manner"/>
+<Word name="temporal-quantity" positionX="850" positionY="300"/>
+<Connection from="7/haşla" to="temporal-quantity" with="duration"/>
+<Word name="birkaç" positionX="750" positionY="400"/>
+<Connection from="temporal-quantity" to="birkaç" with="quant"/>
+<Word name="6/dakika" positionX="850" positionY="400"/>
+<Connection from="temporal-quantity" to="6/dakika" with="unit"/>
+</Amr>

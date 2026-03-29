@@ -1,0 +1,21 @@
+<Amr>
+<Word name="6/mübadele 7/et" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="6/mübadele 7/et" to="and" with="ARG0"/>
+<Word name="person" positionX="550" positionY="300"/>
+<Connection from="and" to="person" with="op1"/>
+<Word name="Yunanistan" positionX="450" positionY="400"/>
+<Connection from="person" to="Yunanistan" with="wiki"/>
+<Word name="name" positionX="550" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="4/yunanistan" positionX="450" positionY="500"/>
+<Connection from="name" to="4/yunanistan" with="op1"/>
+<Connection from="and" to="person" with="op1"/>
+<Word name="Türkiye" positionX="550" positionY="400"/>
+<Connection from="person" to="Türkiye" with="wiki"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="2/türkiye" positionX="550" positionY="500"/>
+<Connection from="name" to="2/türkiye" with="op1"/>
+<Word name="1/1923" positionX="750" positionY="200"/>
+<Connection from="6/mübadele 7/et" to="1/1923" with="time"/>
+</Amr>

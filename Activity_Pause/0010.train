@@ -1,0 +1,17 @@
+<Amr>
+<Word name="10/mola 11/ver" positionX="750" positionY="100"/>
+<Word name="1/otobüs" positionX="650" positionY="200"/>
+<Connection from="10/mola 11/ver" to="1/otobüs" with="ARG0"/>
+<Word name="7/çarşı" positionX="750" positionY="200"/>
+<Connection from="10/mola 11/ver" to="7/çarşı" with="location"/>
+<Word name="6/kasaba" positionX="650" positionY="300"/>
+<Connection from="7/çarşı" to="6/kasaba" with="poss"/>
+<Word name="3/yol" positionX="550" positionY="400"/>
+<Connection from="6/kasaba" to="3/yol" with="location"/>
+<Word name="temporal-quantity" positionX="850" positionY="200"/>
+<Connection from="10/mola 11/ver" to="temporal-quantity" with="duration "/>
+<Word name="saat" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="saat" with="unit"/>
+<Word name="1/2" positionX="850" positionY="300"/>
+<Connection from="temporal-quantity" to="1/2" with="quant"/>
+</Amr>

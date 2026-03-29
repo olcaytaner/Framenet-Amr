@@ -1,0 +1,9 @@
+<Amr>
+<Word name="tercih" positionX="750" positionY="100"/>
+<Word name="4/adım 5/at" positionX="650" positionY="200"/>
+<Connection from="tercih" to="4/adım 5/at"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="4/adım 5/at" to="o" with="ARG0"/>
+<Word name="1/ben" positionX="650" positionY="300"/>
+<Connection from="4/adım 5/at" to="1/ben" with="ARG2"/>
+</Amr>

@@ -1,0 +1,19 @@
+<Amr>
+<Word name="5/girişim 6/bulun" positionX="750" positionY="100"/>
+<Word name="hiçbir" positionX="650" positionY="200"/>
+<Connection from="5/girişim 6/bulun" to="hiçbir" with="mod"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="5/girişim 6/bulun" to="-" with="polarity"/>
+<Word name="o" positionX="850" positionY="200"/>
+<Connection from="5/girişim 6/bulun" to="o" with="ARG0"/>
+<Word name="yap" positionX="950" positionY="200"/>
+<Connection from="5/girişim 6/bulun" to="yap" with="ARG1"/>
+<Connection from="yap" to="o" with="ARG0"/>
+<Word name="2/affet" positionX="950" positionY="300"/>
+<Connection from="yap" to="2/affet" with="ARG1"/>
+<Connection from="2/affet" to="o" with="ARG0"/>
+<Word name="1/kendi" positionX="950" positionY="400"/>
+<Connection from="2/affet" to="1/kendi" with="ARG1"/>
+<Word name="o" positionX="850" positionY="500"/>
+<Connection from="1/kendi" to="o" with="poss"/>
+</Amr>

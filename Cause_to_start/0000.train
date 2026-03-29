@@ -1,0 +1,19 @@
+<Amr>
+<Word name="7/alıkoy" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="7/alıkoy" to="o" with="ARG0"/>
+<Word name="1/ben" positionX="750" positionY="200"/>
+<Connection from="7/alıkoy" to="1/ben" with="ARG1"/>
+<Word name="temporal-quantity" positionX="850" positionY="200"/>
+<Connection from="7/alıkoy" to="temporal-quantity" with="duration"/>
+<Word name="sene" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="sene" with="unit"/>
+<Word name="3" positionX="850" positionY="300"/>
+<Connection from="temporal-quantity" to="3" with="quant"/>
+<Word name="6/git" positionX="950" positionY="200"/>
+<Connection from="7/alıkoy" to="6/git" with="ARG1"/>
+<Word name="ben" positionX="850" positionY="300"/>
+<Connection from="6/git" to="ben" with="ARG0"/>
+<Word name="5/oraya" positionX="950" positionY="300"/>
+<Connection from="6/git" to="5/oraya" with="ARG1"/>
+</Amr>

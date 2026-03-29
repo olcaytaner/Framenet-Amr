@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/saldır" positionX="750" positionY="100"/>
+<Word name="1/gemi" positionX="650" positionY="200"/>
+<Connection from="4/saldır" to="1/gemi" with="ARG0"/>
+<Word name="date-entity" positionX="750" positionY="200"/>
+<Connection from="4/saldır" to="date-entity" with="time"/>
+<Word name="2/sabaha 3/karşı" positionX="650" positionY="300"/>
+<Connection from="date-entity" to="2/sabaha 3/karşı" with="dayperiod"/>
+</Amr>

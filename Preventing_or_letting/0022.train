@@ -1,0 +1,11 @@
+<Amr>
+<Word name="6/mahzur 7/doğur" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/mahzur 7/doğur" to="o" with="ARG0"/>
+<Word name="1/ne 2/yazık 3/ki" positionX="750" positionY="200"/>
+<Connection from="6/mahzur 7/doğur" to="1/ne 2/yazık 3/ki" with="mod"/>
+<Word name="benze" positionX="850" positionY="200"/>
+<Connection from="6/mahzur 7/doğur" to="benze" with="prep-by"/>
+<Word name="bu" positionX="750" positionY="300"/>
+<Connection from="benze" to="bu" with="ARG0"/>
+</Amr>

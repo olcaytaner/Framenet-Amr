@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/ek" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="4/ek" to="o" with="ARG0"/>
+<Word name="temporal-quantity" positionX="750" positionY="200"/>
+<Connection from="4/ek" to="temporal-quantity" with="ARG1"/>
+<Word name="2/lira" positionX="650" positionY="300"/>
+<Connection from="temporal-quantity" to="2/lira" with="unit"/>
+<Word name="1/bin" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="1/bin" with="quant"/>
+<Word name="3/düşüncesizce" positionX="850" positionY="200"/>
+<Connection from="4/ek" to="3/düşüncesizce" with="manner"/>
+</Amr>

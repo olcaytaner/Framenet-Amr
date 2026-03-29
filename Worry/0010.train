@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/iç 6/kurt 7/kemir" positionX="750" positionY="100"/>
+<Word name="aile" positionX="650" positionY="200"/>
+<Connection from="5/iç 6/kurt 7/kemir" to="aile" with="ARG0"/>
+<Word name="kaygılı" positionX="550" positionY="300"/>
+<Connection from="aile" to="kaygılı" with="mod"/>
+<Word name="thing" positionX="750" positionY="200"/>
+<Connection from="5/iç 6/kurt 7/kemir" to="thing" with="cause"/>
+<Word name="duy" positionX="650" positionY="300"/>
+<Connection from="thing" to="duy" with="ARG1-of"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="duy" to="o" with="ARG0"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="6/kop" positionX="750" positionY="100"/>
+<Word name="2/git" positionX="650" positionY="200"/>
+<Connection from="6/kop" to="2/git" with="prep-after"/>
+<Word name="1/sen" positionX="550" positionY="300"/>
+<Connection from="2/git" to="1/sen" with="ARG0"/>
+<Word name="5/kıyamet" positionX="750" positionY="200"/>
+<Connection from="6/kop" to="5/kıyamet" with="ARG0"/>
+</Amr>

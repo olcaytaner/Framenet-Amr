@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/malumat 5/al" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="4/malumat 5/al" to="o" with="ARG0"/>
+<Word name="konu" positionX="750" positionY="200"/>
+<Connection from="4/malumat 5/al" to="konu" with="topic"/>
+<Word name="gizli" positionX="650" positionY="300"/>
+<Connection from="konu" to="gizli" with="mod"/>
+</Amr>

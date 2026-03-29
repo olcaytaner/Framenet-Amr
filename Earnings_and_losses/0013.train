@@ -1,0 +1,17 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="7/banka 8/yatır" positionX="650" positionY="200"/>
+<Connection from="and" to="7/banka 8/yatır" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="7/banka 8/yatır" to="o" with="ARG0"/>
+<Word name="thing" positionX="650" positionY="300"/>
+<Connection from="7/banka 8/yatır" to="thing" with="ARG1"/>
+<Word name="5/kazan" positionX="550" positionY="400"/>
+<Connection from="thing" to="5/kazan" with="ARG1-of"/>
+<Connection from="5/kazan" to="o" with="ARG0"/>
+<Word name="2/kazan" positionX="750" positionY="200"/>
+<Connection from="and" to="2/kazan" with="op2"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="2/kazan" to="-" with="polarity"/>
+<Connection from="2/kazan" to="o" with="ARG0"/>
+</Amr>

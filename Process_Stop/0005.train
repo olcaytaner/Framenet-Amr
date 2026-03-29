@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/din" positionX="750" positionY="100"/>
+<Word name="1/yağmur" positionX="650" positionY="200"/>
+<Connection from="5/din" to="1/yağmur" with="ARG1"/>
+<Word name="4/son" positionX="750" positionY="200"/>
+<Connection from="5/din" to="4/son" with="time"/>
+<Word name="3/gün" positionX="650" positionY="300"/>
+<Connection from="4/son" to="3/gün" with="op1"/>
+<Word name="2/iki" positionX="550" positionY="400"/>
+<Connection from="3/gün" to="2/iki" with="quant"/>
+</Amr>

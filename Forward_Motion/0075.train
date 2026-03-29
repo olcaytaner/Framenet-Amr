@@ -1,0 +1,14 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="yok" positionX="650" positionY="200"/>
+<Connection from="and" to="yok" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="yok" to="ben" with="ARG0"/>
+<Word name="1/keyif" positionX="650" positionY="300"/>
+<Connection from="yok" to="1/keyif" with="ARG1"/>
+<Word name="4/sal 5/gez" positionX="750" positionY="200"/>
+<Connection from="and" to="4/sal 5/gez" with="op2"/>
+<Connection from="4/sal 5/gez" to="ben" with="ARG0"/>
+<Word name="3/sahil" positionX="750" positionY="300"/>
+<Connection from="4/sal 5/gez" to="3/sahil" with="ARG2"/>
+</Amr>

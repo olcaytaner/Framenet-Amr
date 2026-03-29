@@ -1,0 +1,15 @@
+<Amr>
+<Word name="7/söz 8/başla" positionX="750" positionY="100"/>
+<Word name="5/delikanlı" positionX="650" positionY="200"/>
+<Connection from="7/söz 8/başla" to="5/delikanlı" with="ARG0"/>
+<Word name="3/akıl 4/gel" positionX="750" positionY="200"/>
+<Connection from="7/söz 8/başla" to="3/akıl 4/gel" with="time"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="3/akıl 4/gel" to="o" with="ARG0"/>
+<Word name="2/düşünce" positionX="750" positionY="300"/>
+<Connection from="3/akıl 4/gel" to="2/düşünce" with="ARG1"/>
+<Word name="1/bu" positionX="650" positionY="400"/>
+<Connection from="2/düşünce" to="1/bu" with="mod"/>
+<Word name="6/hemen" positionX="850" positionY="200"/>
+<Connection from="7/söz 8/başla" to="6/hemen" with="manner"/>
+</Amr>

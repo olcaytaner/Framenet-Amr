@@ -1,0 +1,9 @@
+<Amr>
+<Word name="2/kısmet 3/bağla" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="2/kısmet 3/bağla" to="onlar" with="ARG0"/>
+<Word name="person" positionX="750" positionY="200"/>
+<Connection from="2/kısmet 3/bağla" to="person" with="ARG1"/>
+<Word name="gariban" positionX="650" positionY="300"/>
+<Connection from="person" to="gariban" with="mod"/>
+</Amr>

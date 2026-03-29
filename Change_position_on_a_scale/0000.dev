@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/hesap 5/düş" positionX="750" positionY="100"/>
+<Word name="imperative" positionX="650" positionY="200"/>
+<Connection from="4/hesap 5/düş" to="imperative" with="mode"/>
+<Word name="sen" positionX="750" positionY="200"/>
+<Connection from="4/hesap 5/düş" to="sen" with="ARG0"/>
+<Word name="3/para" positionX="850" positionY="200"/>
+<Connection from="4/hesap 5/düş" to="3/para" with="ARG1"/>
+<Word name="1/geri 2/kal" positionX="750" positionY="300"/>
+<Connection from="3/para" to="1/geri 2/kal" with="ARG1-of"/>
+<Word name="6/artık" positionX="950" positionY="200"/>
+<Connection from="4/hesap 5/düş" to="6/artık" with="manner"/>
+</Amr>

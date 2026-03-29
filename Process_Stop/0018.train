@@ -1,0 +1,7 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/kesil" positionX="650" positionY="200"/>
+<Connection from="and" to="2/kesil" with="op1"/>
+<Word name="1/rüzgâr" positionX="550" positionY="300"/>
+<Connection from="2/kesil" to="1/rüzgâr" with="ARG1"/>
+</Amr>

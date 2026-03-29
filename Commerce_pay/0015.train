@@ -1,0 +1,17 @@
+<Amr>
+<Word name="12/bayıl" positionX="750" positionY="100"/>
+<Word name="4/fırla" positionX="650" positionY="200"/>
+<Connection from="12/bayıl" to="4/fırla" with="prep-after"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="4/fırla" to="o" with="ARG0"/>
+<Word name="1/palas 2/pandıras" positionX="650" positionY="300"/>
+<Connection from="4/fırla" to="1/palas 2/pandıras" with="manner"/>
+<Word name="3/ev" positionX="750" positionY="300"/>
+<Connection from="4/fırla" to="3/ev" with="ARG2"/>
+<Word name="11/para" positionX="750" positionY="200"/>
+<Connection from="12/bayıl" to="11/para" with="ARG1"/>
+<Word name="8/o 9/kadar" positionX="650" positionY="300"/>
+<Connection from="11/para" to="8/o 9/kadar" with="mod"/>
+<Word name="10/taksi" positionX="750" positionY="300"/>
+<Connection from="11/para" to="10/taksi" with="poss"/>
+</Amr>

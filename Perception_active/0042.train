@@ -1,0 +1,19 @@
+<Amr>
+<Word name="7/göz 8/fıldır 9/fıldır 10/ol" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="7/göz 8/fıldır 9/fıldır 10/ol" to="o" with="ARG0"/>
+<Word name="6/öğren" positionX="750" positionY="200"/>
+<Connection from="7/göz 8/fıldır 9/fıldır 10/ol" to="6/öğren" with="time"/>
+<Connection from="6/öğren" to="o" with="ARG0"/>
+<Word name="5/gerek" positionX="750" positionY="300"/>
+<Connection from="6/öğren" to="5/gerek" with="ARG1"/>
+<Word name="4/çık" positionX="650" positionY="400"/>
+<Connection from="5/gerek" to="4/çık" with="ARG1"/>
+<Connection from="4/çık" to="o" with="ARG0"/>
+<Word name="temporal-quantity" positionX="650" positionY="500"/>
+<Connection from="4/çık" to="temporal-quantity" with="time"/>
+<Word name="5" positionX="550" positionY="600"/>
+<Connection from="temporal-quantity" to="5" with="quant"/>
+<Word name="2/dakika" positionX="650" positionY="600"/>
+<Connection from="temporal-quantity" to="2/dakika" with="unit"/>
+</Amr>

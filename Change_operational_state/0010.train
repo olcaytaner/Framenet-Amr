@@ -1,0 +1,13 @@
+<Amr>
+<Word name="8/kal" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="8/kal" to="-" with="polarity"/>
+<Word name="2/monte 3/et" positionX="750" positionY="200"/>
+<Connection from="8/kal" to="2/monte 3/et" with="prep-after"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="2/monte 3/et" to="biz" with="ARG0"/>
+<Word name="7/iş" positionX="850" positionY="200"/>
+<Connection from="8/kal" to="7/iş" with="ARG0"/>
+<Word name="6/başka" positionX="750" positionY="300"/>
+<Connection from="7/iş" to="6/başka" with="mod"/>
+</Amr>

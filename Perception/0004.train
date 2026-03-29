@@ -1,0 +1,15 @@
+<Amr>
+<Word name="8/taşı" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="8/taşı" to="onlar" with="ARG0"/>
+<Word name="1/iç" positionX="750" positionY="200"/>
+<Connection from="8/taşı" to="1/iç" with="location"/>
+<Word name="onlar" positionX="650" positionY="300"/>
+<Connection from="1/iç" to="onlar" with="poss"/>
+<Word name="6/suç 7/duygu" positionX="850" positionY="200"/>
+<Connection from="8/taşı" to="6/suç 7/duygu" with="ARG1"/>
+<Word name="şey" positionX="750" positionY="300"/>
+<Connection from="6/suç 7/duygu" to="şey" with="poss"/>
+<Word name="bütün" positionX="650" positionY="400"/>
+<Connection from="şey" to="bütün" with="mod"/>
+</Amr>

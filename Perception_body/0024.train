@@ -1,0 +1,7 @@
+<Amr>
+<Word name="2/balkı" positionX="750" positionY="100"/>
+<Word name="1/ciğer" positionX="650" positionY="200"/>
+<Connection from="2/balkı" to="1/ciğer" with="ARG1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/ciğer" to="o" with="poss"/>
+</Amr>

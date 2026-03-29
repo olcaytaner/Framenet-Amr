@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/zayiat 6/ver" positionX="750" positionY="100"/>
+<Word name="3/sonra" positionX="650" positionY="200"/>
+<Connection from="5/zayiat 6/ver" to="3/sonra" with="time"/>
+<Word name="2/yangın" positionX="550" positionY="300"/>
+<Connection from="3/sonra" to="2/yangın" with="op1"/>
+<Word name="1/çık" positionX="450" positionY="400"/>
+<Connection from="2/yangın" to="1/çık" with="ARG1-of"/>
+<Word name="4/fabrika" positionX="750" positionY="200"/>
+<Connection from="5/zayiat 6/ver" to="4/fabrika" with="ARG0"/>
+</Amr>

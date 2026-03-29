@@ -1,0 +1,12 @@
+<Amr>
+<Word name="5/gönül 6/geç" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/gönül 6/geç" to="o" with="ARG0"/>
+<Word name="3/seyahat 4/çık" positionX="750" positionY="200"/>
+<Connection from="5/gönül 6/geç" to="3/seyahat 4/çık" with="ARG1"/>
+<Connection from="3/seyahat 4/çık" to="o" with="ARG0"/>
+<Word name="1/o" positionX="750" positionY="300"/>
+<Connection from="3/seyahat 4/çık" to="1/o" with="ARG1"/>
+<Word name="2/birlikte" positionX="850" positionY="300"/>
+<Connection from="3/seyahat 4/çık" to="2/birlikte" with="manner"/>
+</Amr>

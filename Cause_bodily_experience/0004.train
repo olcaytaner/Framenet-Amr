@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/dincelt" positionX="750" positionY="100"/>
+<Word name="1/kadın" positionX="650" positionY="200"/>
+<Connection from="5/dincelt" to="1/kadın" with="ARG0"/>
+<Word name="2/kedi" positionX="750" positionY="200"/>
+<Connection from="5/dincelt" to="2/kedi" with="ARG1"/>
+<Word name="temporal-quantity" positionX="850" positionY="200"/>
+<Connection from="5/dincelt" to="temporal-quantity" with="duration"/>
+<Word name="4/gün" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="4/gün" with="unit"/>
+<Word name="2" positionX="850" positionY="300"/>
+<Connection from="temporal-quantity" to="2" with="quant"/>
+</Amr>

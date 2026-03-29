@@ -1,0 +1,20 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="cesaret et" positionX="650" positionY="200"/>
+<Connection from="and" to="cesaret et" with="op1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="cesaret et" to="-" with="polarity"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="cesaret et" to="ben" with="ARG0"/>
+<Word name="adım at" positionX="750" positionY="300"/>
+<Connection from="cesaret et" to="adım at" with="ARG1"/>
+<Connection from="adım at" to="ben" with="ARG0"/>
+<Word name="içeri" positionX="750" positionY="400"/>
+<Connection from="adım at" to="içeri" with="ARG2"/>
+<Word name="9/ters 10/yüz 11/geri 12/dön" positionX="750" positionY="200"/>
+<Connection from="and" to="9/ters 10/yüz 11/geri 12/dön" with="op2"/>
+<Connection from="9/ters 10/yüz 11/geri 12/dön" to="ben" with="ARG0"/>
+<Word name="8/koş" positionX="750" positionY="300"/>
+<Connection from="9/ters 10/yüz 11/geri 12/dön" to="8/koş" with="prep-by"/>
+<Connection from="8/koş" to="ben" with="ARG0"/>
+</Amr>

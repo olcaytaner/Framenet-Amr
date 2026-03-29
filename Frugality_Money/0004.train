@@ -1,0 +1,19 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="5/mahcup 6/ol" positionX="650" positionY="200"/>
+<Connection from="and" to="5/mahcup 6/ol" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="5/mahcup 6/ol" to="ben" with="ARG0"/>
+<Word name="1/siz" positionX="650" positionY="300"/>
+<Connection from="5/mahcup 6/ol" to="1/siz" with="ARG1"/>
+<Word name="4/çok" positionX="750" positionY="300"/>
+<Connection from="5/mahcup 6/ol" to="4/çok" with="degree"/>
+<Word name="12/masraf 13/gir" positionX="750" positionY="200"/>
+<Connection from="and" to="12/masraf 13/gir" with="op2"/>
+<Word name="siz" positionX="650" positionY="300"/>
+<Connection from="12/masraf 13/gir" to="siz" with="ARG0"/>
+<Word name="8/ben" positionX="750" positionY="300"/>
+<Connection from="12/masraf 13/gir" to="8/ben" with="ARG1"/>
+<Word name="10/ne 11/kadar" positionX="850" positionY="300"/>
+<Connection from="12/masraf 13/gir" to="10/ne 11/kadar" with="degree"/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/dön 5/geri 6/bak" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="4/dön 5/geri 6/bak" to="o" with="ARG0"/>
+<Word name="3/sonra" positionX="750" positionY="200"/>
+<Connection from="4/dön 5/geri 6/bak" to="3/sonra" with="time"/>
+<Word name="2/olay" positionX="650" positionY="300"/>
+<Connection from="3/sonra" to="2/olay" with="op1"/>
+<Word name="1/o" positionX="550" positionY="400"/>
+<Connection from="2/olay" to="1/o" with="mod"/>
+</Amr>

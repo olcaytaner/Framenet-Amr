@@ -1,0 +1,16 @@
+<Amr>
+<Word name="5/bin 6/kalıp 7/gir" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/bin 6/kalıp 7/gir" to="o" with="ARG0"/>
+<Word name="2/al" positionX="750" positionY="200"/>
+<Connection from="5/bin 6/kalıp 7/gir" to="2/al" with="cause"/>
+<Connection from="2/al" to="o" with="ARG0"/>
+<Word name="thing" positionX="750" positionY="300"/>
+<Connection from="2/al" to="thing" with="ARG2"/>
+<Word name="1/iste" positionX="650" positionY="400"/>
+<Connection from="thing" to="1/iste" with="ARG1-of"/>
+<Connection from="1/iste" to="o" with="ARG0"/>
+<Word name="4/gerek" positionX="850" positionY="200"/>
+<Connection from="5/bin 6/kalıp 7/gir" to="4/gerek" with="cond"/>
+<Connection from="4/gerek" to="o" with="ARG0"/>
+</Amr>

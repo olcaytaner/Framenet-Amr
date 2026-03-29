@@ -1,0 +1,18 @@
+<Amr>
+<Word name="6/söz 9/uzat" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="6/söz 9/uzat" to="ben" with="ARG0"/>
+<Word name="4/göster" positionX="750" positionY="200"/>
+<Connection from="6/söz 9/uzat" to="4/göster" with="purpose"/>
+<Word name="3/yap" positionX="650" positionY="300"/>
+<Connection from="4/göster" to="3/yap" with="ARG1"/>
+<Connection from="3/yap" to="ben" with="ARG0"/>
+<Word name="2/hesap" positionX="650" positionY="400"/>
+<Connection from="3/yap" to="2/hesap" with="ARG1"/>
+<Word name="1/bu" positionX="550" positionY="500"/>
+<Connection from="2/hesap" to="1/bu" with="mod"/>
+<Word name="8/kadar" positionX="850" positionY="200"/>
+<Connection from="6/söz 9/uzat" to="8/kadar" with="degree"/>
+<Word name="7/bu" positionX="750" positionY="300"/>
+<Connection from="8/kadar" to="7/bu" with="mod"/>
+</Amr>

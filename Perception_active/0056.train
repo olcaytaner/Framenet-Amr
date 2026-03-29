@@ -1,0 +1,28 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="6/baş 7/geç" positionX="650" positionY="200"/>
+<Connection from="and" to="6/baş 7/geç" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="6/baş 7/geç" to="o" with="ARG0"/>
+<Word name="5/dürbün" positionX="650" positionY="300"/>
+<Connection from="6/baş 7/geç" to="5/dürbün" with="ARG1"/>
+<Word name="rate-entity" positionX="750" positionY="300"/>
+<Connection from="6/baş 7/geç" to="rate-entity" with="frequency"/>
+<Word name="date-entity" positionX="650" positionY="400"/>
+<Connection from="rate-entity" to="date-entity" with="ARG4"/>
+<Word name="2/akşam" positionX="550" positionY="500"/>
+<Connection from="date-entity" to="2/akşam" with="daytime"/>
+<Word name="4/saat" positionX="850" positionY="300"/>
+<Connection from="6/baş 7/geç" to="4/saat" with="time"/>
+<Word name="3/aynı" positionX="750" positionY="400"/>
+<Connection from="4/saat" to="3/aynı" with="mod"/>
+<Word name="12/röntgenle" positionX="750" positionY="200"/>
+<Connection from="and" to="12/röntgenle" with="op2"/>
+<Connection from="12/röntgenle" to="o" with="ARG0"/>
+<Word name="11/pencere" positionX="750" positionY="300"/>
+<Connection from="12/röntgenle" to="11/pencere" with="ARG1"/>
+<Word name="10/apartman" positionX="650" positionY="400"/>
+<Connection from="11/pencere" to="10/apartman" with="poss"/>
+<Word name="9/karşı" positionX="550" positionY="500"/>
+<Connection from="10/apartman" to="9/karşı" with="mod"/>
+</Amr>

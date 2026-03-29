@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/damar 6/bul" positionX="750" positionY="100"/>
+<Word name="1/anne" positionX="650" positionY="200"/>
+<Connection from="5/damar 6/bul" to="1/anne" with="ARG0"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/anne" to="o" with="poss"/>
+<Word name="temporal-quantity" positionX="750" positionY="200"/>
+<Connection from="5/damar 6/bul" to="temporal-quantity" with="duration"/>
+<Word name="2" positionX="650" positionY="300"/>
+<Connection from="temporal-quantity" to="2" with="value"/>
+<Word name="dakika" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="dakika" with="unit"/>
+<Word name="çocuk" positionX="850" positionY="200"/>
+<Connection from="5/damar 6/bul" to="çocuk" with="ARG1"/>
+</Amr>

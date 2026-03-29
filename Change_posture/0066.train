@@ -1,0 +1,14 @@
+<Amr>
+<Word name="7/direksiyon 8/geç" positionX="750" positionY="100"/>
+<Word name="6/oğul" positionX="650" positionY="200"/>
+<Connection from="7/direksiyon 8/geç" to="6/oğul" with="ARG0"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="6/oğul" to="o" with="poss"/>
+<Word name="3/yorgun 4/ol" positionX="750" positionY="200"/>
+<Connection from="7/direksiyon 8/geç" to="3/yorgun 4/ol" with="cause"/>
+<Word name="1/baba" positionX="650" positionY="300"/>
+<Connection from="3/yorgun 4/ol" to="1/baba" with="ARG0"/>
+<Connection from="1/baba" to="o" with="poss"/>
+<Word name="2/çok" positionX="750" positionY="300"/>
+<Connection from="3/yorgun 4/ol" to="2/çok" with="degree"/>
+</Amr>

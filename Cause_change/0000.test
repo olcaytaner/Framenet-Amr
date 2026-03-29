@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/tahrif 6/et" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="5/tahrif 6/et" to="onlar" with="ARG0"/>
+<Word name="4/fresk" positionX="750" positionY="200"/>
+<Connection from="5/tahrif 6/et" to="4/fresk" with="ARG1"/>
+<Word name="1/kilise" positionX="650" positionY="300"/>
+<Connection from="4/fresk" to="1/kilise" with="location"/>
+<Word name="have-degree-91" positionX="750" positionY="300"/>
+<Connection from="4/fresk" to="have-degree-91" with="ARG1-of"/>
+<Word name="3/güzel" positionX="650" positionY="400"/>
+<Connection from="have-degree-91" to="3/güzel" with="ARG2"/>
+<Word name="2/birbiri" positionX="750" positionY="400"/>
+<Connection from="have-degree-91" to="2/birbiri" with="ARG4"/>
+</Amr>

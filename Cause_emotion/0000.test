@@ -1,0 +1,16 @@
+<Amr>
+<Word name="5/haz 6/ver" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/haz 6/ver" to="o" with="ARG0"/>
+<Word name="3/hediye" positionX="750" positionY="200"/>
+<Connection from="5/haz 6/ver" to="3/hediye" with="instrument"/>
+<Word name="2/al" positionX="650" positionY="300"/>
+<Connection from="3/hediye" to="2/al" with="ARG1-of"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="2/al" to="o" with="poss"/>
+<Word name="1/anne" positionX="650" positionY="400"/>
+<Connection from="2/al" to="1/anne" with="ARG2"/>
+<Connection from="1/anne" to="o" with="poss"/>
+<Word name="4/o" positionX="850" positionY="200"/>
+<Connection from="5/haz 6/ver" to="4/o" with="ARG1"/>
+</Amr>

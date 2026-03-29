@@ -1,0 +1,18 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="4/beğendir" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="4/beğendir" with="ARG1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="4/beğendir" to="-" with="polarity"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="4/beğendir" to="biz" with="ARG0"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="4/beğendir" to="o" with="ARG0"/>
+<Word name="2/yap" positionX="850" positionY="300"/>
+<Connection from="4/beğendir" to="2/yap" with="concession"/>
+<Connection from="2/yap" to="biz" with="ARG0"/>
+<Word name="1/ne" positionX="850" positionY="400"/>
+<Connection from="2/yap" to="1/ne" with="ARG1"/>
+<Word name="3/adam" positionX="950" positionY="300"/>
+<Connection from="4/beğendir" to="3/adam" with="ARG1"/>
+</Amr>

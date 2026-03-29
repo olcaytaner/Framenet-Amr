@@ -1,0 +1,19 @@
+<Amr>
+<Word name="5/kafa 6/dank 7/et" positionX="750" positionY="100"/>
+<Word name="thing" positionX="650" positionY="200"/>
+<Connection from="5/kafa 6/dank 7/et" to="thing" with="ARG0"/>
+<Word name="1/ol" positionX="550" positionY="300"/>
+<Connection from="thing" to="1/ol" with="ARG1-of"/>
+<Word name="4/ancak" positionX="750" positionY="200"/>
+<Connection from="5/kafa 6/dank 7/et" to="4/ancak" with="time"/>
+<Word name="person" positionX="850" positionY="200"/>
+<Connection from="5/kafa 6/dank 7/et" to="person" with="ARG1"/>
+<Word name="name" positionX="750" positionY="300"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="Adnan" positionX="650" positionY="400"/>
+<Connection from="name" to="Adnan" with="op1"/>
+<Word name="Bey" positionX="750" positionY="400"/>
+<Connection from="name" to="Bey" with="op2"/>
+<Word name="-" positionX="850" positionY="300"/>
+<Connection from="person" to="-" with="wiki"/>
+</Amr>

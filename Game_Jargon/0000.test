@@ -1,0 +1,19 @@
+<Amr>
+<Word name="6/taş 7/sür" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/taş 7/sür" to="o" with="ARG0"/>
+<Word name="3/nefes 4/al" positionX="750" positionY="200"/>
+<Connection from="6/taş 7/sür" to="3/nefes 4/al" with="prep-after"/>
+<Word name="ARG0" positionX="650" positionY="300"/>
+<Connection from="3/nefes 4/al" to="ARG0" with=" o"/>
+<Word name="1/derin" positionX="750" positionY="300"/>
+<Connection from="3/nefes 4/al" to="1/derin" with="manner"/>
+<Word name=":destination" positionX="850" positionY="200"/>
+<Connection from="6/taş 7/sür" to=":destination"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="" to="-" with="wiki"/>
+<Word name="name" positionX="850" positionY="300"/>
+<Connection from="" to="name" with="name"/>
+<Word name="H7" positionX="750" positionY="400"/>
+<Connection from="name" to="H7"/>
+</Amr>

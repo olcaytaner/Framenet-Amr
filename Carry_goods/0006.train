@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/kaldır" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="4/kaldır" to="o" with="ARG0"/>
+<Word name="3/piyasa" positionX="750" positionY="200"/>
+<Connection from="4/kaldır" to="3/piyasa" with="ARG2"/>
+<Word name="ilaç" positionX="850" positionY="200"/>
+<Connection from="4/kaldır" to="ilaç" with="ARG1"/>
+<Word name="1/bu" positionX="750" positionY="300"/>
+<Connection from="ilaç" to="1/bu" with="mod"/>
+</Amr>

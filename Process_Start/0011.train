@@ -1,0 +1,26 @@
+<Amr>
+<Word name="10/sıfır 11/başla" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="10/sıfır 11/başla" to="onlar" with="ARG0"/>
+<Word name="2/tiyatro" positionX="750" positionY="200"/>
+<Connection from="10/sıfır 11/başla" to="2/tiyatro" with="cause"/>
+<Word name="direction" positionX="650" positionY="300"/>
+<Connection from="2/tiyatro" to="direction" with="mod"/>
+<Word name="Batı" positionX="550" positionY="400"/>
+<Connection from="direction" to="Batı" with="wiki"/>
+<Word name="name" positionX="650" positionY="400"/>
+<Connection from="direction" to="name" with="name"/>
+<Word name="1/batı" positionX="550" positionY="500"/>
+<Connection from="name" to="1/batı" with="op1"/>
+<Word name="have-degree-91" positionX="750" positionY="300"/>
+<Connection from="2/tiyatro" to="have-degree-91" with="ARG1-of"/>
+<Word name="5/yepyeni" positionX="650" positionY="400"/>
+<Connection from="have-degree-91" to="5/yepyeni" with="ARG2"/>
+<Word name="country" positionX="750" positionY="400"/>
+<Connection from="have-degree-91" to="country" with="ARG4"/>
+<Word name="Türkiye" positionX="650" positionY="500"/>
+<Connection from="country" to="Türkiye" with="wiki"/>
+<Connection from="country" to="name" with="name"/>
+<Word name="3/türkiye" positionX="650" positionY="600"/>
+<Connection from="name" to="3/türkiye" with="op1"/>
+</Amr>

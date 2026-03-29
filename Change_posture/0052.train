@@ -1,0 +1,24 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/dur" positionX="650" positionY="200"/>
+<Connection from="and" to="3/dur" with="op1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="3/dur" to="-" with="polarity"/>
+<Word name="imperative" positionX="650" positionY="300"/>
+<Connection from="3/dur" to="imperative" with="mode"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="3/dur" to="o" with="ARG0"/>
+<Word name="1/yan 2/yat" positionX="850" positionY="300"/>
+<Connection from="3/dur" to="1/yan 2/yat" with="prep-after"/>
+<Connection from="1/yan 2/yat" to="o" with="ARG0"/>
+<Word name="7/incit" positionX="750" positionY="200"/>
+<Connection from="and" to="7/incit" with="op2"/>
+<Word name="sen" positionX="650" positionY="300"/>
+<Connection from="7/incit" to="sen" with="ARG0"/>
+<Word name="6/yer" positionX="750" positionY="300"/>
+<Connection from="7/incit" to="6/yer" with="ARG1"/>
+<Word name="sen" positionX="650" positionY="400"/>
+<Connection from="6/yer" to="sen" with="poss"/>
+<Word name="1" positionX="750" positionY="400"/>
+<Connection from="6/yer" to="1" with="quant"/>
+</Amr>

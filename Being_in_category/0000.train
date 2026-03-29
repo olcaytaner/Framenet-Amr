@@ -1,0 +1,28 @@
+<Amr>
+<Word name="11/eşdeğer 12/ol" positionX="750" positionY="100"/>
+<Word name="monetary-quantity" positionX="650" positionY="200"/>
+<Connection from="11/eşdeğer 12/ol" to="monetary-quantity" with="ARG0"/>
+<Word name="1" positionX="550" positionY="300"/>
+<Connection from="monetary-quantity" to="1" with="quant"/>
+<Word name="3/dolar" positionX="650" positionY="300"/>
+<Connection from="monetary-quantity" to="3/dolar" with="unit"/>
+<Word name="country" positionX="550" positionY="400"/>
+<Connection from="3/dolar" to="country" with="mod"/>
+<Word name="Amerika" positionX="450" positionY="500"/>
+<Connection from="country" to="Amerika" with="wiki"/>
+<Word name="name" positionX="550" positionY="500"/>
+<Connection from="country" to="name" with="name"/>
+<Word name="2/amerikan" positionX="450" positionY="600"/>
+<Connection from="name" to="2/amerikan" with="op1"/>
+<Word name="monetary-quantity" positionX="750" positionY="200"/>
+<Connection from="11/eşdeğer 12/ol" to="monetary-quantity" with="ARG1"/>
+<Word name="1600000" positionX="650" positionY="300"/>
+<Connection from="monetary-quantity" to="1600000" with="quant"/>
+<Word name="10/lira" positionX="750" positionY="300"/>
+<Connection from="monetary-quantity" to="10/lira" with="unit"/>
+<Connection from="10/lira" to="country" with="mod"/>
+<Word name="Türkiye" positionX="550" positionY="500"/>
+<Connection from="country" to="Türkiye" with="wiki"/>
+<Word name="9/türk" positionX="450" positionY="600"/>
+<Connection from="Türkiye" to="9/türk" with="op1"/>
+</Amr>

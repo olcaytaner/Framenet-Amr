@@ -1,0 +1,17 @@
+<Amr>
+<Word name="9/söz 10/aç" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="9/söz 10/aç" to="biz" with="ARG0"/>
+<Word name="5/onlar" positionX="750" positionY="200"/>
+<Connection from="9/söz 10/aç" to="5/onlar" with="ARG1"/>
+<Word name="even-if" positionX="850" positionY="200"/>
+<Connection from="9/söz 10/aç" to="even-if" with="concession"/>
+<Word name="8/ol" positionX="750" positionY="300"/>
+<Connection from="even-if" to="8/ol" with="op1"/>
+<Word name="6/kısaca" positionX="650" positionY="400"/>
+<Connection from="8/ol" to="6/kısaca" with="manner"/>
+<Word name="3/gönder" positionX="950" positionY="200"/>
+<Connection from="9/söz 10/aç" to="3/gönder" with="cause"/>
+<Word name="onlar" positionX="850" positionY="300"/>
+<Connection from="3/gönder" to="onlar" with="ARG0"/>
+</Amr>

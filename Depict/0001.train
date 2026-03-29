@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/robot 4/resim 5/çiz" positionX="750" positionY="100"/>
+<Word name="1/polis" positionX="650" positionY="200"/>
+<Connection from="3/robot 4/resim 5/çiz" to="1/polis" with="ARG0"/>
+<Word name="2/sanık" positionX="750" positionY="200"/>
+<Connection from="3/robot 4/resim 5/çiz" to="2/sanık" with="ARG1"/>
+</Amr>

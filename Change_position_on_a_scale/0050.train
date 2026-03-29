@@ -1,0 +1,18 @@
+<Amr>
+<Word name="gerek" positionX="750" positionY="100"/>
+<Word name="7/gaz 8/bas" positionX="650" positionY="200"/>
+<Connection from="gerek" to="7/gaz 8/bas" with="ARG1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="7/gaz 8/bas" to="biz" with="ARG0"/>
+<Word name="6/proje" positionX="650" positionY="300"/>
+<Connection from="7/gaz 8/bas" to="6/proje" with="location"/>
+<Word name="4/yakala" positionX="750" positionY="200"/>
+<Connection from="gerek" to="4/yakala" with="cause"/>
+<Connection from="4/yakala" to="biz" with="ARG0"/>
+<Word name="3/tarih" positionX="750" positionY="300"/>
+<Connection from="4/yakala" to="3/tarih" with="ARG1"/>
+<Word name="2/ver" positionX="650" positionY="400"/>
+<Connection from="3/tarih" to="2/ver" with="ARG1-of"/>
+<Word name="1/biz" positionX="550" positionY="500"/>
+<Connection from="2/ver" to="1/biz" with="ARG2"/>
+</Amr>

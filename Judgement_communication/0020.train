@@ -1,0 +1,9 @@
+<Amr>
+<Word name="6/cephe 7/al" positionX="750" positionY="100"/>
+<Word name="2/olay" positionX="650" positionY="200"/>
+<Connection from="6/cephe 7/al" to="2/olay" with="prep-after"/>
+<Word name="1/bu" positionX="550" positionY="300"/>
+<Connection from="2/olay" to="1/bu" with="mod"/>
+<Word name="4/herkes" positionX="750" positionY="200"/>
+<Connection from="6/cephe 7/al" to="4/herkes" with="ARG0"/>
+</Amr>

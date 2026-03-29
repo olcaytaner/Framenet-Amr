@@ -1,0 +1,16 @@
+<Amr>
+<Word name="5/götür" positionX="750" positionY="100"/>
+<Word name="1/arkadaş" positionX="650" positionY="200"/>
+<Connection from="5/götür" to="1/arkadaş" with="ARG0"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/arkadaş" to="o" with="poss"/>
+<Word name="3/çevir" positionX="750" positionY="200"/>
+<Connection from="5/götür" to="3/çevir" with="prep-after"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="3/çevir" to="o" with="ARG0"/>
+<Word name="2/biz" positionX="750" positionY="300"/>
+<Connection from="3/çevir" to="2/biz" with="ARG1"/>
+<Word name="4/ev" positionX="850" positionY="200"/>
+<Connection from="5/götür" to="4/ev" with="ARG2"/>
+<Connection from="4/ev" to="o" with="poss"/>
+</Amr>

@@ -1,0 +1,21 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/de" positionX="650" positionY="200"/>
+<Connection from="and" to="3/de" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="3/de" to="o" with="ARG0"/>
+<Word name="1/eyvah" positionX="650" positionY="300"/>
+<Connection from="3/de" to="1/eyvah" with="ARG1"/>
+<Word name="4/panik" positionX="750" positionY="300"/>
+<Connection from="3/de" to="4/panik" with="manner"/>
+<Word name="8/unut" positionX="750" positionY="200"/>
+<Connection from="and" to="8/unut" with="op2"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="8/unut" to="ben" with="ARG0"/>
+<Word name="6/cüzdan" positionX="750" positionY="300"/>
+<Connection from="8/unut" to="6/cüzdan" with="ARG1"/>
+<Word name="ben" positionX="650" positionY="400"/>
+<Connection from="6/cüzdan" to="ben" with="poss"/>
+<Word name="7/ev" positionX="850" positionY="300"/>
+<Connection from="8/unut" to="7/ev" with="ARG2"/>
+</Amr>

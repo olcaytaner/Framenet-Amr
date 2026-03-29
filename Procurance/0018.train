@@ -1,0 +1,7 @@
+<Amr>
+<Word name="5/sök 6/at" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="5/sök 6/at" to="ben" with="ARG0"/>
+<Word name="1/o" positionX="750" positionY="200"/>
+<Connection from="5/sök 6/at" to="1/o" with="ARG2"/>
+</Amr>

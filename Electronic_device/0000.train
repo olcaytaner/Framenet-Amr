@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/yükle" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="6/yükle" to="biz" with="ARG0"/>
+<Word name="3/bilgi" positionX="750" positionY="200"/>
+<Connection from="6/yükle" to="3/bilgi" with="ARG1"/>
+<Word name="bilgisayar" positionX="650" positionY="300"/>
+<Connection from="3/bilgi" to="bilgisayar" with="location "/>
+<Word name="1/bu" positionX="550" positionY="400"/>
+<Connection from="bilgisayar" to="1/bu" with="mod "/>
+<Word name="bilgisayar" positionX="850" positionY="200"/>
+<Connection from="6/yükle" to="bilgisayar" with="ARG2"/>
+<Word name="diğer" positionX="750" positionY="300"/>
+<Connection from="bilgisayar" to="diğer" with="mod"/>
+</Amr>

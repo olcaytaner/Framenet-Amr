@@ -1,0 +1,28 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="iste" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="iste" with="ARG1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="iste" to="o" with="ARG0"/>
+<Word name="an" positionX="650" positionY="300"/>
+<Connection from="iste" to="an" with="time "/>
+<Word name="1/o" positionX="550" positionY="400"/>
+<Connection from="an" to="1/o" with="mod"/>
+<Word name="6/yap" positionX="750" positionY="300"/>
+<Connection from="iste" to="6/yap" with="ARG1"/>
+<Connection from="6/yap" to="o" with="ARG0"/>
+<Word name="5/şey" positionX="750" positionY="400"/>
+<Connection from="6/yap" to="5/şey" with="ARG1"/>
+<Word name="3/pek 4/çok" positionX="650" positionY="500"/>
+<Connection from="5/şey" to="3/pek 4/çok" with="degree"/>
+<Word name="15/göz 16/takıl 17/kal" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="15/göz 16/takıl 17/kal" with="ARG2"/>
+<Word name="14/tramvay" positionX="650" positionY="300"/>
+<Connection from="15/göz 16/takıl 17/kal" to="14/tramvay" with="ARG1"/>
+<Word name="13/dön" positionX="550" positionY="400"/>
+<Connection from="14/tramvay" to="13/dön" with="ARG1-of"/>
+<Word name="10/köşe" positionX="450" positionY="500"/>
+<Connection from="13/dön" to="10/köşe" with="ARG1"/>
+<Word name="11/ağır 12/ağır" positionX="550" positionY="500"/>
+<Connection from="13/dön" to="11/ağır 12/ağır" with="manner"/>
+</Amr>

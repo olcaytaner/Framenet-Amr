@@ -1,0 +1,21 @@
+<Amr>
+<Word name="8/iğren" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="8/iğren" to="ben" with="ARG0"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="8/iğren" to="o" with="ARG0"/>
+<Word name="5/gör" positionX="850" positionY="200"/>
+<Connection from="8/iğren" to="5/gör" with="time"/>
+<Connection from="5/gör" to="ben" with="ARG0"/>
+<Word name="3/hakaret 4/et" positionX="850" positionY="300"/>
+<Connection from="5/gör" to="3/hakaret 4/et" with="ARG1"/>
+<Connection from="3/hakaret 4/et" to="o" with="ARG0"/>
+<Word name="1/anne" positionX="850" positionY="400"/>
+<Connection from="3/hakaret 4/et" to="1/anne" with="ARG1"/>
+<Word name="o" positionX="750" positionY="500"/>
+<Connection from="1/anne" to="o" with="poss"/>
+<Word name="2/bile" positionX="950" positionY="400"/>
+<Connection from="3/hakaret 4/et" to="2/bile" with="manner"/>
+<Word name="7/tamemn" positionX="950" positionY="200"/>
+<Connection from="8/iğren" to="7/tamemn" with="degree"/>
+</Amr>

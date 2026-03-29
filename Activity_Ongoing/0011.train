@@ -1,0 +1,17 @@
+<Amr>
+<Word name="8/sürünceme 9/bırak" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="8/sürünceme 9/bırak" to="onlar" with="ARG0"/>
+<Word name="3/ iş 4/düşmeyegör" positionX="750" positionY="200"/>
+<Connection from="8/sürünceme 9/bırak" to="3/ iş 4/düşmeyegör" with="time"/>
+<Word name="sen" positionX="650" positionY="300"/>
+<Connection from="3/ iş 4/düşmeyegör" to="sen" with="ARG0"/>
+<Word name="2/kurum" positionX="750" positionY="300"/>
+<Connection from="3/ iş 4/düşmeyegör" to="2/kurum" with="ARG1"/>
+<Word name="1/devlet" positionX="650" positionY="400"/>
+<Connection from="2/kurum" to="1/devlet" with="poss"/>
+<Word name="7/böyle" positionX="850" positionY="200"/>
+<Connection from="8/sürünceme 9/bırak" to="7/böyle" with="manner"/>
+<Word name="10/her 11/şey" positionX="950" positionY="200"/>
+<Connection from="8/sürünceme 9/bırak" to="10/her 11/şey" with="ARG1"/>
+</Amr>

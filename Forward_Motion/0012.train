@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/koşuş" positionX="750" positionY="100"/>
+<Word name="1/her 2/biri" positionX="650" positionY="200"/>
+<Connection from="5/koşuş" to="1/her 2/biri" with="ARG0"/>
+<Word name="onlar" positionX="550" positionY="300"/>
+<Connection from="1/her 2/biri" to="onlar" with="poss"/>
+<Word name="3/bir 4/taraf" positionX="750" positionY="200"/>
+<Connection from="5/koşuş" to="3/bir 4/taraf" with="ARG4"/>
+</Amr>

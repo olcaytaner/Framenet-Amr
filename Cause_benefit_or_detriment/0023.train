@@ -1,0 +1,17 @@
+<Amr>
+<Word name="5/ver" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/ver" to="o" with="ARG0"/>
+<Word name="1/o" positionX="750" positionY="200"/>
+<Connection from="5/ver" to="1/o" with="ARG2"/>
+<Word name="4/kolye" positionX="850" positionY="200"/>
+<Connection from="5/ver" to="4/kolye" with="ARG1"/>
+<Word name="have-degree-91" positionX="750" positionY="300"/>
+<Connection from="4/kolye" to="have-degree-91" with="ARG1-of"/>
+<Connection from="have-degree-91" to="o" with="ARG0"/>
+<Word name="sev" positionX="750" positionY="400"/>
+<Connection from="have-degree-91" to="sev" with="ARG2"/>
+<Connection from="sev" to="o" with="ARG0"/>
+<Word name="en" positionX="850" positionY="400"/>
+<Connection from="have-degree-91" to="en" with="ARG3"/>
+</Amr>

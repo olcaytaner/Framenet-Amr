@@ -1,0 +1,17 @@
+<Amr>
+<Word name="10/yalpa 11/vur" positionX="750" positionY="100"/>
+<Word name="1/kendi" positionX="650" positionY="200"/>
+<Connection from="10/yalpa 11/vur" to="1/kendi" with="ARG0"/>
+<Word name="5/iç" positionX="750" positionY="200"/>
+<Connection from="10/yalpa 11/vur" to="5/iç" with="location"/>
+<Word name="4/kürk" positionX="650" positionY="300"/>
+<Connection from="5/iç" to="4/kürk" with="poss"/>
+<Word name="2/siyah" positionX="550" positionY="400"/>
+<Connection from="4/kürk" to="2/siyah" with="mod"/>
+<Word name="3/astragan" positionX="650" positionY="400"/>
+<Connection from="4/kürk" to="3/astragan" with="mod"/>
+<Word name="o" positionX="750" positionY="400"/>
+<Connection from="4/kürk" to="o" with="poss"/>
+<Word name="sağ sol" positionX="850" positionY="200"/>
+<Connection from="10/yalpa 11/vur" to="sağ sol" with="direction"/>
+</Amr>

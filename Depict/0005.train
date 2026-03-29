@@ -1,0 +1,17 @@
+<Amr>
+<Word name="5/resimlendir" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/resimlendir" to="o" with="ARG0"/>
+<Word name="2/gör" positionX="750" positionY="200"/>
+<Connection from="5/resimlendir" to="2/gör" with="ARG1"/>
+<Word name="o"=0" positionX="650" positionY="300"/>
+<Connection from="2/gör" to="o:ARG=0"/>
+<Word name="1/ora" positionX="750" positionY="300"/>
+<Connection from="2/gör" to="1/ora" with="location"/>
+<Word name="4/sonra" positionX="850" positionY="200"/>
+<Connection from="5/resimlendir" to="4/sonra" with="time"/>
+<Word name="3/yıl" positionX="750" positionY="300"/>
+<Connection from="4/sonra" to="3/yıl" with="op1"/>
+<Word name="çok" positionX="650" positionY="400"/>
+<Connection from="3/yıl" to="çok" with="mod"/>
+</Amr>

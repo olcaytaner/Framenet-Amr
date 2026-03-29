@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/kabaklaş" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/kabaklaş" to="o" with="ARG0"/>
+<Word name="5/lastik" positionX="750" positionY="200"/>
+<Connection from="6/kabaklaş" to="5/lastik" with="ARG1"/>
+<Word name="3/kullanıl" positionX="850" positionY="200"/>
+<Connection from="6/kabaklaş" to="3/kullanıl" with="cause"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="3/kullanıl" to="o" with="ARG1"/>
+<Word name="2/süre" positionX="850" positionY="300"/>
+<Connection from="3/kullanıl" to="2/süre" with="duration"/>
+<Word name="1/uzun" positionX="750" positionY="400"/>
+<Connection from="2/süre" to="1/uzun" with="mod"/>
+</Amr>

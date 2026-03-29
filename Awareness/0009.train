@@ -1,0 +1,25 @@
+<Amr>
+<Word name="12/duyumsa" positionX="750" positionY="100"/>
+<Word name="4/insan" positionX="650" positionY="200"/>
+<Connection from="12/duyumsa" to="4/insan" with="ARG0"/>
+<Word name="2/yaşa" positionX="550" positionY="300"/>
+<Connection from="4/insan" to="2/yaşa" with="ARG1-of"/>
+<Word name="local-region" positionX="450" positionY="400"/>
+<Connection from="2/yaşa" to="local-region" with="location "/>
+<Word name="name" positionX="350" positionY="500"/>
+<Connection from="local-region" to="name" with="name "/>
+<Word name="1/boğaziçi" positionX="250" positionY="600"/>
+<Connection from="name" to="1/boğaziçi" with="location"/>
+<Word name="Boğaziçiwiki" positionX="450" positionY="500"/>
+<Connection from="local-region" to="Boğaziçiwiki"/>
+<Word name="6/kendi" positionX="750" positionY="200"/>
+<Connection from="12/duyumsa" to="6/kendi" with="ARG1"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="6/kendi" to="o" with="poss"/>
+<Word name="11/mekân" positionX="850" positionY="200"/>
+<Connection from="12/duyumsa" to="11/mekân" with="location"/>
+<Word name="7/kapan" positionX="750" positionY="300"/>
+<Connection from="11/mekân" to="7/kapan" with="ARG1-of"/>
+<Word name="9/bütünleş" positionX="850" positionY="300"/>
+<Connection from="11/mekân" to="9/bütünleş" with="ARG1-of"/>
+</Amr>

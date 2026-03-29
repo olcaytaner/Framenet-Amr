@@ -1,0 +1,15 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="1/pazarlık 2/giriş" positionX="650" positionY="200"/>
+<Connection from="and" to="1/pazarlık 2/giriş" with="op2"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/pazarlık 2/giriş" to="o" with="ARG0"/>
+<Word name="7/al" positionX="750" positionY="200"/>
+<Connection from="and" to="7/al" with="op1"/>
+<Connection from="7/al" to="o" with="ARG0"/>
+<Word name="4/fiyat" positionX="750" positionY="300"/>
+<Connection from="7/al" to="4/fiyat" with="ARG1"/>
+<Word name="5/iste" positionX="650" positionY="400"/>
+<Connection from="4/fiyat" to="5/iste" with="ARG1-of"/>
+<Connection from="5/iste" to="o" with="ARG0"/>
+</Amr>

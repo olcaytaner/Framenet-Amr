@@ -1,0 +1,13 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/devam 3/et" positionX="650" positionY="200"/>
+<Connection from="and" to="2/devam 3/et" with="op1"/>
+<Word name="siz" positionX="550" positionY="300"/>
+<Connection from="2/devam 3/et" to="siz" with="ARG0"/>
+<Word name="imperative" positionX="650" positionY="300"/>
+<Connection from="2/devam 3/et" to="imperative" with="mode"/>
+<Word name="1/lütfen" positionX="750" positionY="300"/>
+<Connection from="2/devam 3/et" to="1/lütfen" with="mod"/>
+<Word name="7/alıkoy" positionX="750" positionY="200"/>
+<Connection from="and" to="7/alıkoy" with="op2"/>
+</Amr>

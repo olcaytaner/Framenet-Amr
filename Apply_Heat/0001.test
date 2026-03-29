@@ -1,0 +1,10 @@
+<Amr>
+<Word name="5/dağla" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="5/dağla" to="onlar" with="ARG0"/>
+<Word name="2/yara" positionX="750" positionY="200"/>
+<Connection from="5/dağla" to="2/yara" with="ARG1"/>
+<Word name="3/dik" positionX="850" positionY="200"/>
+<Connection from="5/dağla" to="3/dik" with="prep-instead-of"/>
+<Connection from="3/dik" to="onlar" with="ARG0"/>
+</Amr>

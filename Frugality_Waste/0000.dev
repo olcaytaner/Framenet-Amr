@@ -1,0 +1,23 @@
+<Amr>
+<Word name="5/israf 6/kaç" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="5/israf 6/kaç" to="-" with="polarity"/>
+<Word name="imperative" positionX="750" positionY="200"/>
+<Connection from="5/israf 6/kaç" to="imperative" with="mode"/>
+<Word name="sen" positionX="850" positionY="200"/>
+<Connection from="5/israf 6/kaç" to="sen" with="ARG0"/>
+<Word name="temporal-quantity" positionX="950" positionY="200"/>
+<Connection from="5/israf 6/kaç" to="temporal-quantity" with="duration"/>
+<Word name="3/proje" positionX="850" positionY="300"/>
+<Connection from="temporal-quantity" to="3/proje" with="unit"/>
+<Word name="1/bütün" positionX="750" positionY="400"/>
+<Connection from="3/proje" to="1/bütün" with="mod"/>
+<Word name="2/bu" positionX="850" positionY="400"/>
+<Connection from="3/proje" to="2/bu" with="mod"/>
+<Word name="7/lütfen" positionX="1050" positionY="200"/>
+<Connection from="5/israf 6/kaç" to="7/lütfen" with="polite"/>
+<Word name="8/mümkün" positionX="1150" positionY="200"/>
+<Connection from="5/israf 6/kaç" to="8/mümkün" with="condition"/>
+<Word name="o" positionX="1050" positionY="300"/>
+<Connection from="8/mümkün" to="o" with="ARG0"/>
+</Amr>

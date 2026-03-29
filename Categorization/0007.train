@@ -1,0 +1,12 @@
+<Amr>
+<Word name="10/mal 11/et" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="10/mal 11/et" to="biz" with="ARG0"/>
+<Word name="2/al" positionX="750" positionY="200"/>
+<Connection from="10/mal 11/et" to="2/al" with="cond"/>
+<Connection from="2/al" to="biz" with="ARG0"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="2/al" to="o" with="ARG1"/>
+<Word name="amr-unknown" positionX="850" positionY="300"/>
+<Connection from="2/al" to="amr-unknown" with="ARG2"/>
+</Amr>

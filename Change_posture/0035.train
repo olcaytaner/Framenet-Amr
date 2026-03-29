@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/indir" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/indir" to="o" with="ARG0"/>
+<Word name="5/tabak" positionX="750" positionY="200"/>
+<Connection from="6/indir" to="5/tabak" with="ARG1"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="5/tabak" to="o" with="poss"/>
+<Word name="4/uzan" positionX="850" positionY="200"/>
+<Connection from="6/indir" to="4/uzan" with="prep-by"/>
+<Word name="2/tepe" positionX="750" positionY="300"/>
+<Connection from="4/uzan" to="2/tepe" with="ARG1"/>
+<Word name="1/dolap" positionX="650" positionY="400"/>
+<Connection from="2/tepe" to="1/dolap" with="poss"/>
+</Amr>

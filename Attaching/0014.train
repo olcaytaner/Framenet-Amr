@@ -1,0 +1,17 @@
+<Amr>
+<Word name="11/kenetlen" positionX="750" positionY="100"/>
+<Word name="3/dış" positionX="650" positionY="200"/>
+<Connection from="11/kenetlen" to="3/dış" with="location"/>
+<Word name="1/atmosfer" positionX="550" positionY="300"/>
+<Connection from="3/dış" to="1/atmosfer" with="poss"/>
+<Word name="2/hemen" positionX="650" positionY="300"/>
+<Connection from="3/dış" to="2/hemen" with="mod"/>
+<Word name="5/uzay 6/aracı" positionX="750" positionY="200"/>
+<Connection from="11/kenetlen" to="5/uzay 6/aracı" with="ARG0"/>
+<Word name="2" positionX="650" positionY="300"/>
+<Connection from="5/uzay 6/aracı" to="2" with="quant"/>
+<Word name="8/alış 9/veriş" positionX="850" positionY="200"/>
+<Connection from="11/kenetlen" to="8/alış 9/veriş" with="cause"/>
+<Word name="7/malzeme" positionX="750" positionY="300"/>
+<Connection from="8/alış 9/veriş" to="7/malzeme" with="poss"/>
+</Amr>

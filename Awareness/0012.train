@@ -1,0 +1,19 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="4/de" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="4/de" with="ARG1"/>
+<Word name="şöför" positionX="550" positionY="300"/>
+<Connection from="4/de" to="şöför" with="ARG0"/>
+<Word name="bir şey" positionX="650" positionY="300"/>
+<Connection from="4/de" to="bir şey" with="ARG1"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="4/de" to="-" with="polarity"/>
+<Word name="8/idrak 9/et" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="8/idrak 9/et" with="ARG2"/>
+<Word name="6/mürebbiye" positionX="650" positionY="300"/>
+<Connection from="8/idrak 9/et" to="6/mürebbiye" with="ARG0"/>
+<Word name="thing" positionX="750" positionY="300"/>
+<Connection from="8/idrak 9/et" to="thing" with="ARG1"/>
+<Word name="7/ol" positionX="650" positionY="400"/>
+<Connection from="thing" to="7/ol" with="ARG1-of"/>
+</Amr>

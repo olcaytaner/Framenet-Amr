@@ -1,0 +1,19 @@
+<Amr>
+<Word name="7/tüket" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="7/tüket" to="o" with="ARG0"/>
+<Word name="3/miras" positionX="750" positionY="200"/>
+<Connection from="7/tüket" to="3/miras" with="ARG1"/>
+<Word name="2/kal" positionX="650" positionY="300"/>
+<Connection from="3/miras" to="2/kal" with="ARG1-of"/>
+<Word name="1/baba" positionX="550" positionY="400"/>
+<Connection from="2/kal" to="1/baba" with="ARG2"/>
+<Word name="o" positionX="450" positionY="500"/>
+<Connection from="1/baba" to="o" with="poss"/>
+<Word name="temporal-quantity" positionX="850" positionY="200"/>
+<Connection from="7/tüket" to="temporal-quantity" with="duration"/>
+<Word name="5/sene" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="5/sene" with="unit"/>
+<Word name="4/2" positionX="850" positionY="300"/>
+<Connection from="temporal-quantity" to="4/2" with="quant"/>
+</Amr>

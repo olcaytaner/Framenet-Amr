@@ -1,0 +1,17 @@
+<Amr>
+<Word name="9/bir 10/düşünce 11/al" positionX="750" positionY="100"/>
+<Word name="de" positionX="650" positionY="200"/>
+<Connection from="9/bir 10/düşünce 11/al" to="de" with="prep-while"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="de" to="o" with="ARG0"/>
+<Word name="mümkün" positionX="650" positionY="300"/>
+<Connection from="de" to="mümkün" with="ARG1"/>
+<Word name="6/kazan" positionX="550" positionY="400"/>
+<Connection from="mümkün" to="6/kazan" with="ARG1"/>
+<Word name="-" positionX="450" positionY="500"/>
+<Connection from="6/kazan" to="-" with="polarity"/>
+<Word name="ben" positionX="550" positionY="500"/>
+<Connection from="6/kazan" to="ben" with="ARG0"/>
+<Word name="8/çocuk" positionX="750" positionY="200"/>
+<Connection from="9/bir 10/düşünce 11/al" to="8/çocuk" with="ARG1"/>
+</Amr>

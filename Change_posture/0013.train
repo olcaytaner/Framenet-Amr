@@ -1,0 +1,14 @@
+<Amr>
+<Word name="6/kır" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/kır" to="o" with="ARG0"/>
+<Word name="5/sandalye" positionX="750" positionY="200"/>
+<Connection from="6/kır" to="5/sandalye" with="ARG1"/>
+<Word name="3/göç" positionX="850" positionY="200"/>
+<Connection from="6/kır" to="3/göç" with="cause"/>
+<Connection from="3/göç" to="o" with="ARG0"/>
+<Word name="1/öyle" positionX="850" positionY="300"/>
+<Connection from="3/göç" to="1/öyle" with="degree"/>
+<Word name="2/bir" positionX="950" positionY="300"/>
+<Connection from="3/göç" to="2/bir" with="manner"/>
+</Amr>

@@ -1,0 +1,14 @@
+<Amr>
+<Word name="12/şahit 13/ol" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="12/şahit 13/ol" to="onlar" with="ARG0"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="12/şahit 13/ol" to="and" with="ARG1"/>
+<Word name="iki parmak üst 10/oynat" positionX="650" positionY="300"/>
+<Connection from="and" to="iki parmak üst 10/oynat" with="op2"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="iki parmak üst 10/oynat" to="o" with="ARG0"/>
+<Connection from="iki parmak üst 10/oynat" to="and" with="ARG1"/>
+<Word name="6/memur" positionX="550" positionY="500"/>
+<Connection from="and" to="6/memur" with="op1"/>
+</Amr>

@@ -1,0 +1,14 @@
+<Amr>
+<Word name="5/yap" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/yap" to="o" with="ARG0"/>
+<Word name="4/resim" positionX="750" positionY="200"/>
+<Connection from="5/yap" to="4/resim" with="ARG1"/>
+<Word name="2/bak" positionX="850" positionY="200"/>
+<Connection from="5/yap" to="2/bak" with="prep-by"/>
+<Connection from="2/bak" to="o" with="ARG0"/>
+<Word name="1/model" positionX="850" positionY="300"/>
+<Connection from="2/bak" to="1/model" with="ARG1"/>
+<Word name="3/sakince" positionX="950" positionY="200"/>
+<Connection from="5/yap" to="3/sakince" with="manner"/>
+</Amr>

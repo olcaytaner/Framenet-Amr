@@ -1,0 +1,15 @@
+<Amr>
+<Word name="7/külçe 8/gibi 9/otur" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="7/külçe 8/gibi 9/otur" to="o" with="ARG0"/>
+<Word name="2/yorgun" positionX="750" positionY="200"/>
+<Connection from="7/külçe 8/gibi 9/otur" to="2/yorgun" with="cause"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="2/yorgun" to="o" with="domain"/>
+<Word name="1/öylesine" positionX="750" positionY="300"/>
+<Connection from="2/yorgun" to="1/öylesine" with="degree"/>
+<Word name="sonra" positionX="850" positionY="300"/>
+<Connection from="2/yorgun" to="sonra" with="time"/>
+<Word name="6/gel" positionX="750" positionY="400"/>
+<Connection from="sonra" to="6/gel" with="op1"/>
+</Amr>

@@ -1,0 +1,15 @@
+<Amr>
+<Word name="4/zihin 5/topla" positionX="750" positionY="100"/>
+<Word name="person" positionX="650" positionY="200"/>
+<Connection from="4/zihin 5/topla" to="person" with="ARG0"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="name" positionX="650" positionY="300"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/Vehibe" positionX="550" positionY="400"/>
+<Connection from="name" to="1/Vehibe" with="op1"/>
+<Word name="3/önce" positionX="750" positionY="200"/>
+<Connection from="4/zihin 5/topla" to="3/önce" with="time"/>
+<Word name="2/ben" positionX="650" positionY="300"/>
+<Connection from="3/önce" to="2/ben" with="op1"/>
+</Amr>

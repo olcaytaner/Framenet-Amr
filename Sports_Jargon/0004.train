@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/hakemlik 5/yap" positionX="750" positionY="100"/>
+<Word name="3/oğlan" positionX="650" positionY="200"/>
+<Connection from="4/hakemlik 5/yap" to="3/oğlan" with="ARG0"/>
+<Word name="1/bilek" positionX="550" positionY="300"/>
+<Connection from="3/oğlan" to="1/bilek" with="poss-of"/>
+<Word name="2/incin" positionX="450" positionY="400"/>
+<Connection from="1/bilek" to="2/incin" with="ARG0-of"/>
+</Amr>

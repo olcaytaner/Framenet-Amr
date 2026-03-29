@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/top 6/dik" positionX="750" positionY="100"/>
+<Word name="2/çocuk" positionX="650" positionY="200"/>
+<Connection from="5/top 6/dik" to="2/çocuk" with="ARG0"/>
+<Word name="1/sinirlen" positionX="550" positionY="300"/>
+<Connection from="2/çocuk" to="1/sinirlen" with="ARG0-of"/>
+<Word name="3/var 4/güç" positionX="750" positionY="200"/>
+<Connection from="5/top 6/dik" to="3/var 4/güç" with="manner"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="3/var 4/güç" to="o" with="poss"/>
+<Word name="7/birden" positionX="850" positionY="200"/>
+<Connection from="5/top 6/dik" to="7/birden" with="manner"/>
+</Amr>

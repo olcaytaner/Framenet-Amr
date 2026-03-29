@@ -1,0 +1,19 @@
+<Amr>
+<Word name="7/kötü 8/kötü 9/düşün" positionX="750" positionY="100"/>
+<Word name="beri" positionX="650" positionY="200"/>
+<Connection from="7/kötü 8/kötü 9/düşün" to="beri" with="time"/>
+<Word name="gün" positionX="550" positionY="300"/>
+<Connection from="beri" to="gün" with="op1"/>
+<Word name="o" positionX="450" positionY="400"/>
+<Connection from="gün" to="o" with="mod"/>
+<Word name="4/durmadan" positionX="750" positionY="200"/>
+<Connection from="7/kötü 8/kötü 9/düşün" to="4/durmadan" with="manner"/>
+<Word name="thing" positionX="850" positionY="200"/>
+<Connection from="7/kötü 8/kötü 9/düşün" to="thing" with="ARG1"/>
+<Word name="mümkün" positionX="750" positionY="300"/>
+<Connection from="thing" to="mümkün" with="ARG0-of"/>
+<Word name="5/baş 6/gel" positionX="650" positionY="400"/>
+<Connection from="mümkün" to="5/baş 6/gel" with="ARG1"/>
+<Word name="o" positionX="550" positionY="500"/>
+<Connection from="5/baş 6/gel" to="o" with="ARG2"/>
+</Amr>

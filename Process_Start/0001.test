@@ -1,0 +1,19 @@
+<Amr>
+<Word name="7/aç" positionX="750" positionY="100"/>
+<Word name="person" positionX="650" positionY="200"/>
+<Connection from="7/aç" to="person" with="ARG0"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="name" positionX="650" positionY="300"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/aysu" positionX="550" positionY="400"/>
+<Connection from="name" to="1/aysu" with="op1"/>
+<Word name="2/hanım" positionX="650" positionY="400"/>
+<Connection from="name" to="2/hanım" with="op1"/>
+<Word name="3/toplantı" positionX="750" positionY="200"/>
+<Connection from="7/aç" to="3/toplantı" with="ARG1"/>
+<Word name="5/konuşma" positionX="850" positionY="200"/>
+<Connection from="7/aç" to="5/konuşma" with="instrument"/>
+<Word name="bir" positionX="750" positionY="300"/>
+<Connection from="5/konuşma" to="bir" with="quant"/>
+</Amr>

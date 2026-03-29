@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/mümkün 7/görün" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="6/mümkün 7/görün" to="-" with="polarity"/>
+<Word name="3/kar 4/et" positionX="750" positionY="200"/>
+<Connection from="6/mümkün 7/görün" to="3/kar 4/et" with="ARG1"/>
+<Word name="2/böyle" positionX="850" positionY="200"/>
+<Connection from="6/mümkün 7/görün" to="2/böyle" with="prep-while"/>
+<Word name="1/piyasa" positionX="750" positionY="300"/>
+<Connection from="2/böyle" to="1/piyasa" with="domain"/>
+<Word name="5/pek" positionX="950" positionY="200"/>
+<Connection from="6/mümkün 7/görün" to="5/pek" with="degree"/>
+</Amr>

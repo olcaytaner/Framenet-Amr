@@ -1,0 +1,14 @@
+<Amr>
+<Word name="9/cevap 10/ver" positionX="750" positionY="100"/>
+<Word name="1/polis" positionX="650" positionY="200"/>
+<Connection from="9/cevap 10/ver" to="1/polis" with="ARG0"/>
+<Word name="5/ateş 6/et" positionX="750" positionY="200"/>
+<Connection from="9/cevap 10/ver" to="5/ateş 6/et" with="ARG1"/>
+<Word name="4/zanlı" positionX="650" positionY="300"/>
+<Connection from="5/ateş 6/et" to="4/zanlı" with="ARG0"/>
+<Word name="3/katil" positionX="550" positionY="400"/>
+<Connection from="4/zanlı" to="3/katil" with="mod"/>
+<Word name="7/kurşun 8/at" positionX="850" positionY="200"/>
+<Connection from="9/cevap 10/ver" to="7/kurşun 8/at" with="prep-by"/>
+<Connection from="7/kurşun 8/at" to="1/polis" with="ARG0"/>
+</Amr>

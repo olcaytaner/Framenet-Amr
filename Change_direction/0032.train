@@ -1,0 +1,5 @@
+<Amr>
+<Word name="22/ters 23/yüz 24/geri 25/dön" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="22/ters 23/yüz 24/geri 25/dön" to="biz" with="ARG0"/>
+</Amr>

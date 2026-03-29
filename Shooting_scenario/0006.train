@@ -1,0 +1,9 @@
+<Amr>
+<Word name="6/kubur 7/sık" positionX="750" positionY="100"/>
+<Word name="1/adam" positionX="650" positionY="200"/>
+<Connection from="6/kubur 7/sık" to="1/adam" with="ARG0"/>
+<Word name="4/deneme 5/tahtası" positionX="750" positionY="200"/>
+<Connection from="6/kubur 7/sık" to="4/deneme 5/tahtası" with="direction"/>
+<Word name="3/poligon" positionX="650" positionY="300"/>
+<Connection from="4/deneme 5/tahtası" to="3/poligon" with="location"/>
+</Amr>

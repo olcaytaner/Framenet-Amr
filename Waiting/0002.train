@@ -1,0 +1,19 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/rahat 5/et" positionX="650" positionY="200"/>
+<Connection from="and" to="4/rahat 5/et" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="4/rahat 5/et" to="o" with="ARG0"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="4/rahat 5/et" to="o" with="ARG1"/>
+<Word name="1/baş 2/dikil" positionX="750" positionY="300"/>
+<Connection from="4/rahat 5/et" to="1/baş 2/dikil" with="prep-while"/>
+<Word name="3/o" positionX="650" positionY="400"/>
+<Connection from="1/baş 2/dikil" to="3/o" with="ARG0"/>
+<Word name="8/dur" positionX="750" positionY="200"/>
+<Connection from="and" to="8/dur" with="op2"/>
+<Word name="7/mızmızlan" positionX="650" positionY="300"/>
+<Connection from="8/dur" to="7/mızmızlan" with="prep-by"/>
+<Connection from="7/mızmızlan" to="o" with="ARG0"/>
+<Connection from="8/dur" to="o" with="ARG0"/>
+</Amr>

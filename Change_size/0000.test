@@ -1,0 +1,19 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/kas" positionX="650" positionY="200"/>
+<Connection from="and" to="4/kas" with="op1"/>
+<Word name="1/bu" positionX="550" positionY="300"/>
+<Connection from="4/kas" to="1/bu" with="ARG1"/>
+<Word name="2/da" positionX="650" positionY="300"/>
+<Connection from="4/kas" to="2/da" with="mod"/>
+<Word name="3/artık" positionX="750" positionY="300"/>
+<Connection from="4/kas" to="3/artık" with="time"/>
+<Word name="mümkün" positionX="750" positionY="200"/>
+<Connection from="and" to="mümkün" with="op2"/>
+<Word name="değiştir" positionX="650" positionY="300"/>
+<Connection from="mümkün" to="değiştir" with="ARG1"/>
+<Word name="biz" positionX="550" positionY="400"/>
+<Connection from="değiştir" to="biz" with="ARG0"/>
+<Word name="o" positionX="650" positionY="400"/>
+<Connection from="değiştir" to="o" with="ARG1"/>
+</Amr>

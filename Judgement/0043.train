@@ -1,0 +1,23 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/tap" positionX="650" positionY="200"/>
+<Connection from="and" to="4/tap" with="op1"/>
+<Word name="person" positionX="550" positionY="300"/>
+<Connection from="4/tap" to="person" with="ARG0"/>
+<Word name="county" positionX="450" positionY="400"/>
+<Connection from="person" to="county" with="mod"/>
+<Word name="Bucak" positionX="350" positionY="500"/>
+<Connection from="county" to="Bucak" with="wiki"/>
+<Word name="name" positionX="450" positionY="500"/>
+<Connection from="county" to="name" with="name"/>
+<Word name="2/bucak" positionX="350" positionY="600"/>
+<Connection from="name" to="2/bucak" with="op1"/>
+<Word name="1/bütün" positionX="550" positionY="400"/>
+<Connection from="person" to="1/bütün" with="mod"/>
+<Word name="3/ben" positionX="650" positionY="300"/>
+<Connection from="4/tap" to="3/ben" with="ARG1"/>
+<Word name="6/bil" positionX="750" positionY="200"/>
+<Connection from="and" to="6/bil" with="op2"/>
+<Word name="sen" positionX="650" positionY="300"/>
+<Connection from="6/bil" to="sen" with="ARG0"/>
+</Amr>

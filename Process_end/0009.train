@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/nesil 7/tüken" positionX="750" positionY="100"/>
+<Word name="canlı" positionX="650" positionY="200"/>
+<Connection from="6/nesil 7/tüken" to="canlı" with="ARG0"/>
+<Word name="birçok" positionX="550" positionY="300"/>
+<Connection from="canlı" to="birçok" with="time"/>
+<Word name="yaşa" positionX="650" positionY="300"/>
+<Connection from="canlı" to="yaşa" with="ARG0-of"/>
+<Word name="önce" positionX="550" positionY="400"/>
+<Connection from="yaşa" to="önce" with="time"/>
+<Word name="şimdi" positionX="450" positionY="500"/>
+<Connection from="önce" to="şimdi" with="op1"/>
+<Word name="değişik" positionX="750" positionY="300"/>
+<Connection from="canlı" to="değişik" with="mod"/>
+</Amr>

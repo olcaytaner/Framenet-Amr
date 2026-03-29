@@ -1,0 +1,24 @@
+<Amr>
+<Word name="6/bloke 7/et" positionX="750" positionY="100"/>
+<Word name="person" positionX="650" positionY="200"/>
+<Connection from="6/bloke 7/et" to="person" with="ARG0"/>
+<Word name="amerika" positionX="550" positionY="300"/>
+<Connection from="person" to="amerika" with="wiki"/>
+<Word name="name" positionX="650" positionY="300"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/amerika" positionX="550" positionY="400"/>
+<Connection from="name" to="1/amerika" with="op1"/>
+<Word name="5/operasyon" positionX="750" positionY="200"/>
+<Connection from="6/bloke 7/et" to="5/operasyon" with="ARG1"/>
+<Word name="country" positionX="650" positionY="300"/>
+<Connection from="5/operasyon" to="country" with="poss"/>
+<Word name="Irak" positionX="550" positionY="400"/>
+<Connection from="country" to="Irak" with="wiki"/>
+<Connection from="country" to="name" with="name"/>
+<Word name="2/ırak" positionX="550" positionY="500"/>
+<Connection from="name" to="2/ırak" with="op1"/>
+<Word name="4/ticari" positionX="750" positionY="300"/>
+<Connection from="5/operasyon" to="4/ticari" with="mod"/>
+<Word name="3/tüm" positionX="650" positionY="400"/>
+<Connection from="4/ticari" to="3/tüm" with="mod"/>
+</Amr>

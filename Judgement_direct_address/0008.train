@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/hesap 4/sor" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/hesap 4/sor" to="o" with="ARG0"/>
+<Word name="2/herif" positionX="750" positionY="200"/>
+<Connection from="3/hesap 4/sor" to="2/herif" with="ARG1"/>
+<Word name="1/o" positionX="650" positionY="300"/>
+<Connection from="2/herif" to="1/o" with="mod"/>
+</Amr>

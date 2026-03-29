@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/dolaş" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="5/dolaş" to="biz" with="ARG0"/>
+<Word name="1/baba" positionX="750" positionY="200"/>
+<Connection from="5/dolaş" to="1/baba" with="ARG0"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="1/baba" to="ben" with="poss"/>
+<Word name="date-entity" positionX="850" positionY="200"/>
+<Connection from="5/dolaş" to="date-entity" with="time"/>
+<Word name="2/pazar" positionX="750" positionY="300"/>
+<Connection from="date-entity" to="2/pazar" with="weekday"/>
+</Amr>

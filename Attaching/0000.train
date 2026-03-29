@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/mandalla" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="5/mandalla" to="ben" with="ARG0"/>
+<Word name="4/kapı" positionX="750" positionY="200"/>
+<Connection from="5/mandalla" to="4/kapı" with="ARG1"/>
+<Word name="2/aç" positionX="650" positionY="300"/>
+<Connection from="4/kapı" to="2/aç" with="ARG1-of"/>
+<Word name="rüzgar" positionX="550" positionY="400"/>
+<Connection from="2/aç" to="rüzgar" with="cause"/>
+</Amr>

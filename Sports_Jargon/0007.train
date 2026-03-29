@@ -1,0 +1,13 @@
+<Amr>
+<Word name="9/kırmızı 10/kart 11/gör" positionX="750" positionY="100"/>
+<Word name="6/savunma 7/oyuncu" positionX="650" positionY="200"/>
+<Connection from="9/kırmızı 10/kart 11/gör" to="6/savunma 7/oyuncu" with="ARG0"/>
+<Word name="4/tekme 5/at" positionX="550" positionY="300"/>
+<Connection from="6/savunma 7/oyuncu" to="4/tekme 5/at" with="ARG0-of"/>
+<Word name="3/kaleci" positionX="450" positionY="400"/>
+<Connection from="4/tekme 5/at" to="3/kaleci" with="ARG1"/>
+<Word name="2/takım" positionX="350" positionY="500"/>
+<Connection from="3/kaleci" to="2/takım" with="poss"/>
+<Word name="1/karşı" positionX="250" positionY="600"/>
+<Connection from="2/takım" to="1/karşı" with="mod"/>
+</Amr>

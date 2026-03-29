@@ -1,0 +1,13 @@
+<Amr>
+<Word name="7/açıkla" positionX="750" positionY="100"/>
+<Word name="1/bilim 2/insan" positionX="650" positionY="200"/>
+<Connection from="7/açıkla" to="1/bilim 2/insan" with="ARG0"/>
+<Word name="thing" positionX="750" positionY="200"/>
+<Connection from="7/açıkla" to="thing" with="ARG1"/>
+<Word name="6/gerek" positionX="650" positionY="300"/>
+<Connection from="thing" to="6/gerek" with="ARG1-of"/>
+<Word name="5/yap" positionX="550" positionY="400"/>
+<Connection from="6/gerek" to="5/yap" with="ARG1"/>
+<Word name="3/virüs" positionX="450" positionY="500"/>
+<Connection from="5/yap" to="3/virüs" with="prep-against"/>
+</Amr>

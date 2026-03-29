@@ -1,0 +1,20 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="kol gir" positionX="650" positionY="200"/>
+<Connection from="and" to="kol gir" with="op1"/>
+<Word name="prenses" positionX="550" positionY="300"/>
+<Connection from="kol gir" to="prenses" with="ARG0"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="kol gir" to="ben" with="ARG1"/>
+<Word name="5/sürükle" positionX="750" positionY="200"/>
+<Connection from="and" to="5/sürükle" with="op2"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="5/sürükle" to="o" with="ARG0"/>
+<Connection from="5/sürükle" to="ben" with="ARG1"/>
+<Word name="3/götür" positionX="850" positionY="200"/>
+<Connection from="and" to="3/götür" with="op3"/>
+<Connection from="3/götür" to="o" with="ARG0"/>
+<Connection from="3/götür" to="ben" with="ARG1"/>
+<Word name="büfe" positionX="950" positionY="300"/>
+<Connection from="3/götür" to="büfe" with="ARG4"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/isle" positionX="750" positionY="100"/>
+<Word name="2/malzeme" positionX="650" positionY="200"/>
+<Connection from="4/isle" to="2/malzeme" with="ARG1"/>
+<Word name="1/burada" positionX="550" positionY="300"/>
+<Connection from="2/malzeme" to="1/burada" with="location"/>
+<Word name="3/önce" positionX="750" positionY="200"/>
+<Connection from="4/isle" to="3/önce" with="manner"/>
+</Amr>

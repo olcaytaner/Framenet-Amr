@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/didikle" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/didikle" to="o" with="ARG0"/>
+<Word name="4/kaynak" positionX="750" positionY="200"/>
+<Connection from="5/didikle" to="4/kaynak" with="ARG1"/>
+<Word name="1/konu" positionX="650" positionY="300"/>
+<Connection from="4/kaynak" to="1/konu" with="poss"/>
+<Word name="bütün" positionX="750" positionY="300"/>
+<Connection from="4/kaynak" to="bütün" with="mod"/>
+</Amr>

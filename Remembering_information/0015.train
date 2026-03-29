@@ -1,0 +1,17 @@
+<Amr>
+<Word name="7/göz 8/ön 9/ol" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="7/göz 8/ön 9/ol" to="ben" with="ARG2"/>
+<Word name="5/gir" positionX="750" positionY="200"/>
+<Connection from="7/göz 8/ön 9/ol" to="5/gir" with="ARG1"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="5/gir" to="o" with="ARG0"/>
+<Word name="4/içeri" positionX="750" positionY="300"/>
+<Connection from="5/gir" to="4/içeri" with="ARG1"/>
+<Word name="3/kapı" positionX="650" positionY="400"/>
+<Connection from="4/içeri" to="3/kapı" with="mod"/>
+<Word name="2/aç" positionX="550" positionY="500"/>
+<Connection from="3/kapı" to="2/aç" with="mode"/>
+<Word name="6/hâlâ:manner 1/hızla:manner" positionX="850" positionY="200"/>
+<Connection from="7/göz 8/ön 9/ol" to="6/hâlâ:manner 1/hızla:manner"/>
+</Amr>

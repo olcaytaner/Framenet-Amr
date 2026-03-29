@@ -1,0 +1,19 @@
+<Amr>
+<Word name="11/alış" positionX="750" positionY="100"/>
+<Word name="7/adam" positionX="650" positionY="200"/>
+<Connection from="11/alış" to="7/adam" with="ARG0"/>
+<Word name="6/adet /edin" positionX="550" positionY="300"/>
+<Connection from="7/adam" to="6/adet /edin" with="ARG0-of"/>
+<Word name="4/git" positionX="450" positionY="400"/>
+<Connection from="6/adet /edin" to="4/git" with="ARG1-of"/>
+<Word name="3/meyhane" positionX="350" positionY="500"/>
+<Connection from="4/git" to="3/meyhane" with="ARG1"/>
+<Word name="1/gece" positionX="450" positionY="500"/>
+<Connection from="4/git" to="1/gece" with="time"/>
+<Word name="2/arkadaş" positionX="550" positionY="500"/>
+<Connection from="4/git" to="2/arkadaş" with="accompanier"/>
+<Word name="7/alkol" positionX="750" positionY="200"/>
+<Connection from="11/alış" to="7/alkol" with="ARG1"/>
+<Word name="8//iyi 9/iyi" positionX="850" positionY="200"/>
+<Connection from="11/alış" to="8//iyi 9/iyi" with=" manner"/>
+</Amr>

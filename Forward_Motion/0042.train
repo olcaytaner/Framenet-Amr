@@ -1,0 +1,21 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/evli" positionX="650" positionY="200"/>
+<Connection from="and" to="4/evli" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="4/evli" to="o" with="domain "/>
+<Word name="1/sözde" positionX="650" positionY="300"/>
+<Connection from="4/evli" to="1/sözde" with="manner"/>
+<Word name="temporal-quantity" positionX="750" positionY="300"/>
+<Connection from="4/evli" to="temporal-quantity" with="duration"/>
+<Word name="3/ay" positionX="650" positionY="400"/>
+<Connection from="temporal-quantity" to="3/ay" with="unit"/>
+<Word name="6" positionX="750" positionY="400"/>
+<Connection from="temporal-quantity" to="6" with="quant"/>
+<Word name="7/gelin 8/gibi 9/süzül" positionX="750" positionY="200"/>
+<Connection from="and" to="7/gelin 8/gibi 9/süzül" with="op2"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="7/gelin 8/gibi 9/süzül" to="o" with="ARG0"/>
+<Word name="6/hala" positionX="750" positionY="300"/>
+<Connection from="7/gelin 8/gibi 9/süzül" to="6/hala" with="manner"/>
+</Amr>

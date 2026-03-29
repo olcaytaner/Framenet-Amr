@@ -1,0 +1,19 @@
+<Amr>
+<Word name="6/küçül" positionX="750" positionY="100"/>
+<Word name="3/yıka" positionX="650" positionY="200"/>
+<Connection from="6/küçül" to="3/yıka" with="time"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="3/yıka" to="ben" with="ARG0"/>
+<Word name="onlar" positionX="650" positionY="300"/>
+<Connection from="3/yıka" to="onlar" with="ARG1"/>
+<Word name="2/ısı" positionX="750" positionY="300"/>
+<Connection from="3/yıka" to="2/ısı" with="instrument"/>
+<Word name="1/yüksek" positionX="650" positionY="400"/>
+<Connection from="2/ısı" to="1/yüksek" with="degree"/>
+<Word name="5/kıyafet" positionX="750" positionY="200"/>
+<Connection from="6/küçül" to="5/kıyafet" with="ARG0"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="5/kıyafet" to="ben" with="poss"/>
+<Word name="bütün" positionX="750" positionY="300"/>
+<Connection from="5/kıyafet" to="bütün" with="mod"/>
+</Amr>

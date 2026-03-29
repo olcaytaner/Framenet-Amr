@@ -1,0 +1,22 @@
+<Amr>
+<Word name="10/çık" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="10/çık" to="o" with="ARG0"/>
+<Word name="4/evir" positionX="750" positionY="200"/>
+<Connection from="10/çık" to="4/evir" with="cause"/>
+<Connection from="4/evir" to="o" with="ARG0"/>
+<Word name="1/kil" positionX="750" positionY="300"/>
+<Connection from="4/evir" to="1/kil" with="ARG1"/>
+<Word name="2/öyle" positionX="850" positionY="300"/>
+<Connection from="4/evir" to="2/öyle" with="degree"/>
+<Word name="3/bir" positionX="950" positionY="300"/>
+<Connection from="4/evir" to="3/bir" with="manner"/>
+<Word name="9/heykel" positionX="850" positionY="200"/>
+<Connection from="10/çık" to="9/heykel" with="ARG1"/>
+<Word name="7/muhteşem" positionX="750" positionY="300"/>
+<Connection from="9/heykel" to="7/muhteşem" with="mod"/>
+<Word name="1" positionX="850" positionY="300"/>
+<Connection from="9/heykel" to="1" with="quant"/>
+<Word name="6/orta" positionX="950" positionY="200"/>
+<Connection from="10/çık" to="6/orta" with="ARG2"/>
+</Amr>

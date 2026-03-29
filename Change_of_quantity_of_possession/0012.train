@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/yürürlük 5/kalk" positionX="750" positionY="100"/>
+<Word name="2/kanun" positionX="650" positionY="200"/>
+<Connection from="4/yürürlük 5/kalk" to="2/kanun" with="ARG1"/>
+<Word name="1/bu" positionX="550" positionY="300"/>
+<Connection from="2/kanun" to="1/bu"/>
+<Word name="3/artık" positionX="750" positionY="200"/>
+<Connection from="4/yürürlük 5/kalk" to="3/artık" with="time"/>
+</Amr>

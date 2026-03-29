@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/konservele" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="4/konservele" to="biz" with="ARG0"/>
+<Word name="time" positionX="750" positionY="200"/>
+<Connection from="4/konservele" to="time" with="date-entity"/>
+<Word name="1/yaz" positionX="650" positionY="300"/>
+<Connection from="time" to="1/yaz" with="season"/>
+<Word name="2/son" positionX="550" positionY="400"/>
+<Connection from="1/yaz" to="2/son" with="mod"/>
+<Word name="3/domates" positionX="850" positionY="200"/>
+<Connection from="4/konservele" to="3/domates" with="ARG1"/>
+</Amr>

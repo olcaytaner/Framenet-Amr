@@ -1,0 +1,11 @@
+<Amr>
+<Word name="7/sat" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="7/sat" to="biz" with="ARG0"/>
+<Word name="5/kâr 6/koy" positionX="750" positionY="200"/>
+<Connection from="7/sat" to="5/kâr 6/koy" with="prep-by"/>
+<Word name="percentage-entity" positionX="650" positionY="300"/>
+<Connection from="5/kâr 6/koy" to="percentage-entity" with="ARG2"/>
+<Word name="20" positionX="550" positionY="400"/>
+<Connection from="percentage-entity" to="20" with="value"/>
+</Amr>

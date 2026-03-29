@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/kemikleş" positionX="750" positionY="100"/>
+<Word name="1/jöle" positionX="650" positionY="200"/>
+<Connection from="5/kemikleş" to="1/jöle" with="ARG1"/>
+<Word name="2/açık 3/kal" positionX="750" positionY="200"/>
+<Connection from="5/kemikleş" to="2/açık 3/kal" with="cause"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="2/açık 3/kal" to="o" with="ARG0"/>
+</Amr>

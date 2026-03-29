@@ -1,0 +1,5 @@
+<Amr>
+<Word name="2/el 3/koy" positionX="750" positionY="100"/>
+<Word name="1/banka" positionX="650" positionY="200"/>
+<Connection from="2/el 3/koy" to="1/banka" with="ARG1"/>
+</Amr>

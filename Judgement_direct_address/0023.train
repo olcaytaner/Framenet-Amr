@@ -1,0 +1,16 @@
+<Amr>
+<Word name="8/kal" positionX="750" positionY="100"/>
+<Word name="3/çıkış" positionX="650" positionY="200"/>
+<Connection from="8/kal" to="3/çıkış" with="cause"/>
+<Word name="1/öyle" positionX="550" positionY="300"/>
+<Connection from="3/çıkış" to="1/öyle" with="mod"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="3/çıkış" to="o" with="ARG0"/>
+<Word name="çok" positionX="750" positionY="300"/>
+<Connection from="3/çıkış" to="çok" with="degree"/>
+<Word name="6/herkes" positionX="750" positionY="200"/>
+<Connection from="8/kal" to="6/herkes" with="ARG0"/>
+<Word name="7/don" positionX="850" positionY="200"/>
+<Connection from="8/kal" to="7/don" with="prep-after"/>
+<Connection from="7/don" to="o" with="ARG0"/>
+</Amr>

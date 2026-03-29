@@ -1,0 +1,9 @@
+<Amr>
+<Word name="7/sön" positionX="750" positionY="100"/>
+<Word name="1/öfke" positionX="650" positionY="200"/>
+<Connection from="7/sön" to="1/öfke" with="ARG0"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/öfke" to="o" with="poss"/>
+<Word name="3/yaz 4/fırtına 5/gibi" positionX="750" positionY="200"/>
+<Connection from="7/sön" to="3/yaz 4/fırtına 5/gibi" with="mod"/>
+</Amr>

@@ -1,0 +1,25 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="6/yol 7/al" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="6/yol 7/al" with="ARG1"/>
+<Word name="siz" positionX="550" positionY="300"/>
+<Connection from="6/yol 7/al" to="siz" with="ARG0"/>
+<Word name="2/araba" positionX="650" positionY="300"/>
+<Connection from="6/yol 7/al" to="2/araba" with="instrument"/>
+<Word name="1/bu" positionX="550" positionY="400"/>
+<Connection from="2/araba" to="1/bu" with="mod"/>
+<Word name="rate-entity-91" positionX="750" positionY="300"/>
+<Connection from="6/yol 7/al" to="rate-entity-91" with="ARG1"/>
+<Word name="distance-quantity" positionX="650" positionY="400"/>
+<Connection from="rate-entity-91" to="distance-quantity" with="ARG1"/>
+<Word name="kilometre" positionX="550" positionY="500"/>
+<Connection from="distance-quantity" to="kilometre" with="unit"/>
+<Word name="200" positionX="650" positionY="500"/>
+<Connection from="distance-quantity" to="200" with="quantity"/>
+<Word name="temporal-quantity" positionX="750" positionY="400"/>
+<Connection from="rate-entity-91" to="temporal-quantity" with="ARG2"/>
+<Word name="hour" positionX="650" positionY="500"/>
+<Connection from="temporal-quantity" to="hour" with="unit"/>
+<Word name="1" positionX="750" positionY="500"/>
+<Connection from="temporal-quantity" to="1" with="quant"/>
+</Amr>

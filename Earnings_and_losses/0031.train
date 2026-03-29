@@ -1,0 +1,12 @@
+<Amr>
+<Word name="18/bir 19/köşe 20/koy" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="18/bir 19/köşe 20/koy" to="o" with="ARG0"/>
+<Word name="11/para" positionX="750" positionY="200"/>
+<Connection from="18/bir 19/köşe 20/koy" to="11/para" with="ARG1"/>
+<Word name="and" positionX="650" positionY="300"/>
+<Connection from="11/para" to="and" with="ARG1-of"/>
+<Word name="3/dişi 4/tırnak 5/art" positionX="550" positionY="400"/>
+<Connection from="and" to="3/dişi 4/tırnak 5/art" with="op1"/>
+<Connection from="3/dişi 4/tırnak 5/art" to="o" with="ARG0"/>
+</Amr>

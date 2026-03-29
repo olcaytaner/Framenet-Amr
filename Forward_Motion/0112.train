@@ -1,0 +1,17 @@
+<Amr>
+<Word name="10/kıvrıl" positionX="750" positionY="100"/>
+<Word name="3/gör" positionX="650" positionY="200"/>
+<Connection from="10/kıvrıl" to="3/gör" with="conj-as-if"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="3/gör" to="-" with="polarity"/>
+<Word name="1/ben" positionX="650" positionY="300"/>
+<Connection from="3/gör" to="1/ben" with="ARG0"/>
+<Word name="2/o" positionX="750" positionY="300"/>
+<Connection from="3/gör" to="2/o" with="ARG1"/>
+<Word name="5/göz 7/dik" positionX="750" positionY="200"/>
+<Connection from="10/kıvrıl" to="5/göz 7/dik" with="prep"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="5/göz 7/dik" to="ben" with="ARG0"/>
+<Word name="6/ileri" positionX="750" positionY="300"/>
+<Connection from="5/göz 7/dik" to="6/ileri" with="ARG1"/>
+</Amr>

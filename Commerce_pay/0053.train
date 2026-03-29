@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/ziyan 6/zebil 7/ol" positionX="750" positionY="100"/>
+<Word name="4/para" positionX="650" positionY="200"/>
+<Connection from="5/ziyan 6/zebil 7/ol" to="4/para" with="ARG1"/>
+<Word name="1/dükkan" positionX="550" positionY="300"/>
+<Connection from="4/para" to="1/dükkan" with="source"/>
+<Word name="3/kira" positionX="450" positionY="400"/>
+<Connection from="1/dükkan" to="3/kira" with="mod"/>
+</Amr>

@@ -1,0 +1,23 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="5/otur" positionX="650" positionY="200"/>
+<Connection from="and" to="5/otur" with="op1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="5/otur" to="biz" with="ARG0"/>
+<Word name="1/iki" positionX="450" positionY="400"/>
+<Connection from="biz" to="1/iki" with="quant"/>
+<Word name="2/birden" positionX="350" positionY="500"/>
+<Connection from="1/iki" to="2/birden" with="manner"/>
+<Word name="3/iş 4/baş" positionX="650" positionY="300"/>
+<Connection from="5/otur" to="3/iş 4/baş" with="ARG1"/>
+<Word name="9/bit" positionX="750" positionY="200"/>
+<Connection from="and" to="9/bit" with="op2"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="9/bit" to="o" with="ARG0"/>
+<Word name="temporal-quantity" positionX="750" positionY="300"/>
+<Connection from="9/bit" to="temporal-quantity" with="duration"/>
+<Word name="2" positionX="650" positionY="400"/>
+<Connection from="temporal-quantity" to="2" with="quant"/>
+<Word name="8/gün" positionX="750" positionY="400"/>
+<Connection from="temporal-quantity" to="8/gün" with="unit"/>
+</Amr>

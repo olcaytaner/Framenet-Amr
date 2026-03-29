@@ -1,0 +1,20 @@
+<Amr>
+<Word name="8/yüz" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="8/yüz" to="o" with="ARG0"/>
+<Word name="3/kuvvetlendir" positionX="750" positionY="200"/>
+<Connection from="8/yüz" to="3/kuvvetlendir" with="cause"/>
+<Connection from="3/kuvvetlendir" to="o" with="ARG0"/>
+<Word name="2/kas" positionX="750" positionY="300"/>
+<Connection from="3/kuvvetlendir" to="2/kas" with="ARG1"/>
+<Word name="1/bel" positionX="650" positionY="400"/>
+<Connection from="2/kas" to="1/bel" with="mod"/>
+<Word name="o" positionX="750" positionY="400"/>
+<Connection from="2/kas" to="o" with="poss"/>
+<Word name="rate-entity-91" positionX="850" positionY="200"/>
+<Connection from="8/yüz" to="rate-entity-91" with="frequency"/>
+<Word name="6/gün" positionX="750" positionY="300"/>
+<Connection from="rate-entity-91" to="6/gün" with="ARG4"/>
+<Word name="7/okul" positionX="950" positionY="200"/>
+<Connection from="8/yüz" to="7/okul" with="location"/>
+</Amr>

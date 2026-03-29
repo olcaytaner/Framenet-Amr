@@ -1,0 +1,31 @@
+<Amr>
+<Word name="13/kullan" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="13/kullan" to="ben" with="ARG0"/>
+<Word name="9/sen" positionX="750" positionY="200"/>
+<Connection from="13/kullan" to="9/sen" with="ARG1"/>
+<Word name="7/taksite 8/bağla" positionX="850" positionY="200"/>
+<Connection from="13/kullan" to="7/taksite 8/bağla" with="prep-after"/>
+<Connection from="7/taksite 8/bağla" to="ben" with="ARG0"/>
+<Word name="monetary-quantity" positionX="850" positionY="300"/>
+<Connection from="7/taksite 8/bağla" to="monetary-quantity" with="ARG1"/>
+<Word name="3" positionX="750" positionY="400"/>
+<Connection from="monetary-quantity" to="3" with="quant"/>
+<Word name="6/papel" positionX="850" positionY="400"/>
+<Connection from="monetary-quantity" to="6/papel" with="unit"/>
+<Word name="3/maaş" positionX="950" positionY="300"/>
+<Connection from="7/taksite 8/bağla" to="3/maaş" with="source"/>
+<Word name="ben" positionX="850" positionY="400"/>
+<Connection from="3/maaş" to="ben" with="poss"/>
+<Word name="2/musahhih" positionX="950" positionY="400"/>
+<Connection from="3/maaş" to="2/musahhih" with="mod"/>
+<Word name="temporal-quantity" positionX="1050" positionY="300"/>
+<Connection from="7/taksite 8/bağla" to="temporal-quantity" with="frequency"/>
+<Word name="1" positionX="950" positionY="400"/>
+<Connection from="temporal-quantity" to="1" with="quant"/>
+<Word name="4/hafta" positionX="1050" positionY="400"/>
+<Connection from="temporal-quantity" to="4/hafta" with="unit"/>
+<Word name="11/şamaroğlanı" positionX="950" positionY="200"/>
+<Connection from="13/kullan" to="11/şamaroğlanı" with="manner"/>
+<Connection from="11/şamaroğlanı" to="1" with="quant"/>
+</Amr>

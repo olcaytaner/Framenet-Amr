@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/isticar 5/et" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="4/isticar 5/et" to="biz" with="ARG0"/>
+<Word name="ev" positionX="750" positionY="200"/>
+<Connection from="4/isticar 5/et" to="ev" with="ARG1"/>
+<Word name="yeni" positionX="650" positionY="300"/>
+<Connection from="ev" to="yeni" with="mod"/>
+</Amr>

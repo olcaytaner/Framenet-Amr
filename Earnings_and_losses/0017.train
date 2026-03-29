@@ -1,0 +1,13 @@
+<Amr>
+<Word name="8/tahsil 9/et" positionX="750" positionY="100"/>
+<Word name="1/devlet" positionX="650" positionY="200"/>
+<Connection from="8/tahsil 9/et" to="1/devlet" with="ARG0"/>
+<Word name="5/et" positionX="750" positionY="200"/>
+<Connection from="8/tahsil 9/et" to="5/et"/>
+<Word name="2/ne 3/yap 4/et" positionX="850" positionY="200"/>
+<Connection from="8/tahsil 9/et" to="2/ne 3/yap 4/et"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="2/ne 3/yap 4/et" to="o" with="ARG0"/>
+<Word name="7/vergi" positionX="950" positionY="200"/>
+<Connection from="8/tahsil 9/et" to="7/vergi" with="ARG1"/>
+</Amr>

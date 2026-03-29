@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/küçült" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/küçült" to="o" with="ARG0"/>
+<Word name="2/kaybetme" positionX="750" positionY="200"/>
+<Connection from="5/küçült" to="2/kaybetme" with="purpose"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="2/kaybetme" to="ben" with="ARG0"/>
+<Word name="1/itibar" positionX="750" positionY="300"/>
+<Connection from="2/kaybetme" to="1/itibar" with="ARG1"/>
+<Word name="4/yaş" positionX="850" positionY="200"/>
+<Connection from="5/küçült" to="4/yaş" with="ARG1"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="4/yaş" to="o" with="poss"/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/asgari 6/indir" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="5/asgari 6/indir" to="biz" with="ARG0"/>
+<Word name="4/zarar" positionX="750" positionY="200"/>
+<Connection from="5/asgari 6/indir" to="4/zarar" with="ARG1"/>
+<Word name="2/kriz" positionX="650" positionY="300"/>
+<Connection from="4/zarar" to="2/kriz" with="cause"/>
+<Word name="1/bu" positionX="550" positionY="400"/>
+<Connection from="2/kriz" to="1/bu" with="mod"/>
+</Amr>

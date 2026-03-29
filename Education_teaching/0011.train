@@ -1,0 +1,5 @@
+<Amr>
+<Word name="2/oku 3/sök" positionX="750" positionY="100"/>
+<Word name="person" positionX="650" positionY="200"/>
+<Connection from="2/oku 3/sök" to="person" with="ARG0"/>
+</Amr>

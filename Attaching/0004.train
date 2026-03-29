@@ -1,0 +1,16 @@
+<Amr>
+<Word name="6/lehimle" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="6/lehimle" to="ben" with="ARG0"/>
+<Word name="1/metal" positionX="750" positionY="200"/>
+<Connection from="6/lehimle" to="1/metal" with="ARG1"/>
+<Word name="ölç" positionX="850" positionY="200"/>
+<Connection from="6/lehimle" to="ölç" with="prep-after"/>
+<Word name="onlar" positionX="750" positionY="300"/>
+<Connection from="ölç" to="onlar" with="ARG1"/>
+<Connection from="ölç" to="ben" with="ARG0"/>
+<Word name="3/kontrol 4/et" positionX="950" positionY="200"/>
+<Connection from="6/lehimle" to="3/kontrol 4/et" with="prep-after"/>
+<Connection from="3/kontrol 4/et" to="ben" with="ARG0"/>
+<Connection from="3/kontrol 4/et" to="onlar" with="ARG1"/>
+</Amr>

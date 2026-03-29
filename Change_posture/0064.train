@@ -1,0 +1,11 @@
+<Amr>
+<Word name="6/kızdır" positionX="750" positionY="100"/>
+<Word name="1/beşlik 2/simit 3/gibi 4/kur" positionX="650" positionY="200"/>
+<Connection from="6/kızdır" to="1/beşlik 2/simit 3/gibi 4/kur" with="ARG0"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/beşlik 2/simit 3/gibi 4/kur" to="o" with="ARG0"/>
+<Word name="5/öğretmen" positionX="750" positionY="200"/>
+<Connection from="6/kızdır" to="5/öğretmen" with="ARG1"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="5/öğretmen" to="o" with="poss"/>
+</Amr>

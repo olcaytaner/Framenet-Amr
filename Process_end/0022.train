@@ -1,0 +1,20 @@
+<Amr>
+<Word name="8/tamamla" positionX="750" positionY="100"/>
+<Word name="2/genç" positionX="650" positionY="200"/>
+<Connection from="8/tamamla" to="2/genç" with="ARG0"/>
+<Word name="1/bu" positionX="550" positionY="300"/>
+<Connection from="2/genç" to="1/bu" with="mod"/>
+<Word name="önce" positionX="750" positionY="200"/>
+<Connection from="8/tamamla" to="önce" with="time"/>
+<Word name="6/gel" positionX="650" positionY="300"/>
+<Connection from="önce" to="6/gel" with="op1"/>
+<Word name="yaş" positionX="550" positionY="400"/>
+<Connection from="6/gel" to="yaş" with="ARG1"/>
+<Word name="30" positionX="450" positionY="500"/>
+<Connection from="yaş" to="30" with="quant"/>
+<Connection from="8/tamamla" to="yaş" with="ARG1"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="yaş" to="o" with="poss"/>
+<Word name="60" positionX="850" positionY="300"/>
+<Connection from="yaş" to="60" with="quant"/>
+</Amr>

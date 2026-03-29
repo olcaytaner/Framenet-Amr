@@ -1,0 +1,16 @@
+<Amr>
+<Word name="5/üt" positionX="750" positionY="100"/>
+<Word name="imperative" positionX="650" positionY="200"/>
+<Connection from="5/üt" to="imperative" with="mode"/>
+<Word name="sen" positionX="750" positionY="200"/>
+<Connection from="5/üt" to="sen" with="ARG0"/>
+<Word name="2/tüy" positionX="850" positionY="200"/>
+<Connection from="5/üt" to="2/tüy" with="ARG1"/>
+<Word name="1/tavuk" positionX="750" positionY="300"/>
+<Connection from="2/tüy" to="1/tavuk" with="poss"/>
+<Word name="4/önce" positionX="950" positionY="200"/>
+<Connection from="5/üt" to="4/önce" with="time"/>
+<Word name="3/haşla" positionX="850" positionY="300"/>
+<Connection from="4/önce" to="3/haşla" with="op1"/>
+<Connection from="3/haşla" to="sen" with="ARG0"/>
+</Amr>

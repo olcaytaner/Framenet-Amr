@@ -1,0 +1,13 @@
+<Amr>
+<Word name="7/sardır" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="7/sardır" to="o" with="ARG0"/>
+<Word name="6/film" positionX="750" positionY="200"/>
+<Connection from="7/sardır" to="6/film" with="ARG1"/>
+<Word name="3/bilim 5/kurgu" positionX="650" positionY="300"/>
+<Connection from="6/film" to="3/bilim 5/kurgu" with="mod"/>
+<Word name="2/ara" positionX="850" positionY="200"/>
+<Connection from="7/sardır" to="2/ara" with="time"/>
+<Word name="1/bu" positionX="750" positionY="300"/>
+<Connection from="2/ara" to="1/bu" with="mod"/>
+</Amr>

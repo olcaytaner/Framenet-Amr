@@ -1,0 +1,17 @@
+<Amr>
+<Word name="7/dayandır" positionX="750" positionY="100"/>
+<Word name="1/o" positionX="650" positionY="200"/>
+<Connection from="7/dayandır" to="1/o" with="ARG1"/>
+<Word name="6/koşul" positionX="750" positionY="200"/>
+<Connection from="7/dayandır" to="6/koşul" with="ARG2"/>
+<Word name="5/o" positionX="650" positionY="300"/>
+<Connection from="6/koşul" to="5/o"/>
+<Word name="4/daha" positionX="850" positionY="200"/>
+<Connection from="7/dayandır" to="4/daha" with="quant"/>
+<Word name="temporal-quantity" positionX="750" positionY="300"/>
+<Connection from="4/daha" to="temporal-quantity" with="op1"/>
+<Word name="sene" positionX="650" positionY="400"/>
+<Connection from="temporal-quantity" to="sene" with="unit"/>
+<Word name="2" positionX="750" positionY="400"/>
+<Connection from="temporal-quantity" to="2" with="quant"/>
+</Amr>

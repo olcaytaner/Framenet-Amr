@@ -1,0 +1,15 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/eski" positionX="650" positionY="200"/>
+<Connection from="and" to="4/eski" with="op1"/>
+<Word name="2/kazak" positionX="550" positionY="300"/>
+<Connection from="4/eski" to="2/kazak" with="ARG1"/>
+<Word name="1/bu" positionX="450" positionY="400"/>
+<Connection from="2/kazak" to="1/bu"/>
+<Word name="3/çok" positionX="650" positionY="300"/>
+<Connection from="4/eski" to="3/çok" with="degree"/>
+<Word name="6/renk 7/yitir" positionX="750" positionY="200"/>
+<Connection from="and" to="6/renk 7/yitir" with="op2"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="6/renk 7/yitir" to="o" with="ARG1"/>
+</Amr>

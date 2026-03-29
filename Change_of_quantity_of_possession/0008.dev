@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/puan 7/al" positionX="750" positionY="100"/>
+<Word name="2/sporcu" positionX="650" positionY="200"/>
+<Connection from="6/puan 7/al" to="2/sporcu" with="ARG0"/>
+<Word name="1/genç" positionX="550" positionY="300"/>
+<Connection from="2/sporcu" to="1/genç" with="mod"/>
+<Word name="game" positionX="750" positionY="200"/>
+<Connection from="6/puan 7/al" to="game" with="location"/>
+<Word name="Olimpiyat_Oyunları:wiki " positionX="650" positionY="300"/>
+<Connection from="game" to="Olimpiyat_Oyunları:wiki "/>
+<Word name="name" positionX="750" positionY="300"/>
+<Connection from="game" to="name" with="name"/>
+<Word name="3/olimpiyatlar" positionX="650" positionY="400"/>
+<Connection from="name" to="3/olimpiyatlar" with="op1"/>
+</Amr>

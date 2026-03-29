@@ -1,0 +1,17 @@
+<Amr>
+<Word name="5/ezber 6/ol" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/ezber 6/ol" to="o" with="ARG0"/>
+<Word name="4/şiir" positionX="750" positionY="200"/>
+<Connection from="5/ezber 6/ol" to="4/şiir" with="ARG1"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="4/şiir" to="o" with="poss"/>
+<Word name="have-degree-91" positionX="750" positionY="300"/>
+<Connection from="4/şiir" to="have-degree-91" with="ARG1-of"/>
+<Word name="tane" positionX="850" positionY="300"/>
+<Connection from="4/şiir" to="tane" with="ARG2"/>
+<Word name="1/en 2/az" positionX="950" positionY="300"/>
+<Connection from="4/şiir" to="1/en 2/az" with=" ARG3"/>
+<Word name="3/yirmi" positionX="1050" positionY="300"/>
+<Connection from="4/şiir" to="3/yirmi" with="ARG4"/>
+</Amr>

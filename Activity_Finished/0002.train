@@ -1,0 +1,11 @@
+<Amr>
+<Word name="8/gün 9/dol" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="8/gün 9/dol" to="o" with="ARG0"/>
+<Word name="3/ofla 4/pufla" positionX="750" positionY="200"/>
+<Connection from="8/gün 9/dol" to="3/ofla 4/pufla" with="manner"/>
+<Word name="6/git 7/git" positionX="850" positionY="200"/>
+<Connection from="8/gün 9/dol" to="6/git 7/git" with="manner"/>
+<Word name="5/iş" positionX="750" positionY="300"/>
+<Connection from="6/git 7/git" to="5/iş" with="ARG1"/>
+</Amr>

@@ -1,0 +1,21 @@
+<Amr>
+<Word name="9/gör" positionX="750" positionY="100"/>
+<Word name="sen" positionX="650" positionY="200"/>
+<Connection from="9/gör" to="sen" with="ARG0"/>
+<Word name="8/bucak" positionX="750" positionY="200"/>
+<Connection from="9/gör" to="8/bucak" with="ARG1"/>
+<Word name="6/dünya" positionX="650" positionY="300"/>
+<Connection from="8/bucak" to="6/dünya" with="ARG0"/>
+<Word name="amr-unknown" positionX="750" positionY="300"/>
+<Connection from="8/bucak" to="amr-unknown" with="mod"/>
+<Word name="4/patlat" positionX="850" positionY="200"/>
+<Connection from="9/gör" to="4/patlat" with="condition"/>
+<Word name="ben" positionX="750" positionY="300"/>
+<Connection from="4/patlat" to="ben" with="ARG0"/>
+<Word name="1/bu" positionX="850" positionY="300"/>
+<Connection from="4/patlat" to="1/bu" with="ARG1"/>
+<Word name="3/kafa" positionX="950" positionY="300"/>
+<Connection from="4/patlat" to="3/kafa" with="location"/>
+<Word name="2/sen" positionX="850" positionY="400"/>
+<Connection from="3/kafa" to="2/sen" with="poss"/>
+</Amr>

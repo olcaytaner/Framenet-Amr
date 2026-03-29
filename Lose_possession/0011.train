@@ -1,0 +1,32 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name=" 5/al" positionX="650" positionY="200"/>
+<Connection from="and" to=" 5/al" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from=" 5/al" to="ben" with="ARG0"/>
+<Word name="4/tavır" positionX="650" positionY="300"/>
+<Connection from=" 5/al" to="4/tavır" with="ARG1"/>
+<Word name="2/yanlış" positionX="550" positionY="400"/>
+<Connection from="4/tavır" to="2/yanlış" with="mod"/>
+<Word name="1/çok" positionX="450" positionY="500"/>
+<Connection from="2/yanlış" to="1/çok" with="degree"/>
+<Word name="3/bir" positionX="650" positionY="400"/>
+<Connection from="4/tavır" to="3/bir" with="mod"/>
+<Word name="9/kaptır" positionX="750" positionY="200"/>
+<Connection from="and" to="9/kaptır" with="op2"/>
+<Connection from="9/kaptır" to="ben" with="ARG0"/>
+<Word name="person" positionX="750" positionY="300"/>
+<Connection from="9/kaptır" to="person" with="ARG1"/>
+<Word name="-" positionX="650" positionY="400"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="name" positionX="750" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="8/okan" positionX="650" positionY="500"/>
+<Connection from="name" to="8/okan" with="op1"/>
+<Word name="thing" positionX="850" positionY="300"/>
+<Connection from="9/kaptır" to="thing" with="ARG2"/>
+<Word name="7/el" positionX="750" positionY="400"/>
+<Connection from="thing" to="7/el" with="location"/>
+<Word name="ben" positionX="650" positionY="500"/>
+<Connection from="7/el" to="ben" with="poss"/>
+</Amr>

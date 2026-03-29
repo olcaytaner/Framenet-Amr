@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/kolay 6/bul" positionX="750" positionY="100"/>
+<Word name="1/er" positionX="650" positionY="200"/>
+<Connection from="5/kolay 6/bul" to="1/er" with="ARG0"/>
+<Word name="yakala" positionX="750" positionY="200"/>
+<Connection from="5/kolay 6/bul" to="yakala" with="ARG1"/>
+<Word name="onlar" positionX="650" positionY="300"/>
+<Connection from="yakala" to="onlar" with="ARG0"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="yakala" to="o" with="ARG1"/>
+<Word name="da" positionX="850" positionY="300"/>
+<Connection from="yakala" to="da" with="mod"/>
+</Amr>

@@ -1,0 +1,19 @@
+<Amr>
+<Word name="öner" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="öner" to="ben" with="ARG0"/>
+<Word name="7/incele" positionX="750" positionY="200"/>
+<Connection from="öner" to="7/incele" with="ARG1"/>
+<Connection from="7/incele" to="ben" with="ARG0"/>
+<Word name="4/al.prep-after" positionX="750" positionY="300"/>
+<Connection from="7/incele" to="4/al.prep-after"/>
+<Connection from="4/al.prep-after" to="ben" with="ARG0"/>
+<Word name="2/dosya" positionX="750" positionY="400"/>
+<Connection from="4/al.prep-after" to="2/dosya" with="ARG1"/>
+<Word name="1/bu" positionX="650" positionY="500"/>
+<Connection from="2/dosya" to="1/bu" with="mod"/>
+<Word name="3/yan" positionX="850" positionY="400"/>
+<Connection from="4/al.prep-after" to="3/yan" with="ARG4"/>
+<Word name="5/uzun 6/uzun" positionX="850" positionY="300"/>
+<Connection from="7/incele" to="5/uzun 6/uzun" with="manner"/>
+</Amr>

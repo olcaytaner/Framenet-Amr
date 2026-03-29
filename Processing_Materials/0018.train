@@ -1,0 +1,15 @@
+<Amr>
+<Word name="8/varakla" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="8/varakla" to="biz" with="ARG0"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="8/varakla" to="and" with="ARG1"/>
+<Word name="1/ayna" positionX="650" positionY="300"/>
+<Connection from="and" to="1/ayna" with="op1"/>
+<Word name="3/avize" positionX="750" positionY="300"/>
+<Connection from="and" to="3/avize" with="op2"/>
+<Word name="6/istek" positionX="850" positionY="200"/>
+<Connection from="8/varakla" to="6/istek" with="cause"/>
+<Word name="4/ev 5/sahip" positionX="750" positionY="300"/>
+<Connection from="6/istek" to="4/ev 5/sahip" with="poss"/>
+</Amr>

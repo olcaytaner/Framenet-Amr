@@ -1,0 +1,19 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="5/yap" positionX="650" positionY="200"/>
+<Connection from="and" to="5/yap" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="5/yap" to="o" with="ARG0"/>
+<Word name="4/sevgili" positionX="650" positionY="300"/>
+<Connection from="5/yap" to="4/sevgili" with="ARG1"/>
+<Word name="2/gizli" positionX="750" positionY="300"/>
+<Connection from="5/yap" to="2/gizli" with="manner"/>
+<Word name="1/herkes" positionX="650" positionY="400"/>
+<Connection from="2/gizli" to="1/herkes" with="ARG1"/>
+<Word name="6/kendi" positionX="850" positionY="300"/>
+<Connection from="5/yap" to="6/kendi" with="beneficiary"/>
+<Word name="9/para 10/yedir" positionX="750" positionY="200"/>
+<Connection from="and" to="9/para 10/yedir" with="op2"/>
+<Word name="8/o" positionX="650" positionY="300"/>
+<Connection from="9/para 10/yedir" to="8/o" with="ARG1"/>
+</Amr>

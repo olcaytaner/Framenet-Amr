@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/sez" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="5/sez" to="ben" with="ARG0"/>
+<Word name="3/çık" positionX="750" positionY="200"/>
+<Connection from="5/sez" to="3/çık" with="ARG1"/>
+<Word name="2/sorun" positionX="650" positionY="300"/>
+<Connection from="3/çık" to="2/sorun" with="ARG1"/>
+<Word name="1/bu" positionX="550" positionY="400"/>
+<Connection from="2/sorun" to="1/bu" with="mod"/>
+<Word name="4/önce" positionX="850" positionY="200"/>
+<Connection from="5/sez" to="4/önce" with="time"/>
+<Word name="şimdi" positionX="750" positionY="300"/>
+<Connection from="4/önce" to="şimdi" with="op1"/>
+</Amr>

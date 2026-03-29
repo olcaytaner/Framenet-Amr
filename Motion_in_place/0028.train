@@ -1,0 +1,15 @@
+<Amr>
+<Word name="8/titreş" positionX="750" positionY="100"/>
+<Word name="9/hurma" positionX="650" positionY="200"/>
+<Connection from="8/titreş" to="9/hurma" with="ARG1"/>
+<Word name="benze" positionX="550" positionY="300"/>
+<Connection from="9/hurma" to="benze" with="ARG0-of"/>
+<Word name="3/yelpazele" positionX="450" positionY="400"/>
+<Connection from="benze" to="3/yelpazele" with="ARG1"/>
+<Word name="o" positionX="350" positionY="500"/>
+<Connection from="3/yelpazele" to="o" with="ARG0"/>
+<Word name="2/fıçı" positionX="450" positionY="500"/>
+<Connection from="3/yelpazele" to="2/fıçı" with="ARG1"/>
+<Word name="1/şarap" positionX="350" positionY="600"/>
+<Connection from="2/fıçı" to="1/şarap" with="poss"/>
+</Amr>

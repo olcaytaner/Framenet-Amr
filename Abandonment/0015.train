@@ -1,0 +1,27 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="5/arka 6/bırak" positionX="650" positionY="200"/>
+<Connection from="and" to="5/arka 6/bırak" with="op1"/>
+<Word name="imperative" positionX="550" positionY="300"/>
+<Connection from="5/arka 6/bırak" to="imperative" with="mode"/>
+<Word name="sen" positionX="650" positionY="300"/>
+<Connection from="5/arka 6/bırak" to="sen" with="ARG0"/>
+<Word name="4/şey" positionX="750" positionY="300"/>
+<Connection from="5/arka 6/bırak" to="4/şey" with="ARG1"/>
+<Word name="2/üz" positionX="650" positionY="400"/>
+<Connection from="4/şey" to="2/üz" with="ARG0-0f"/>
+<Word name="1/sen" positionX="550" positionY="500"/>
+<Connection from="2/üz" to="1/sen" with="ARG1"/>
+<Word name="3/her" positionX="750" positionY="400"/>
+<Connection from="4/şey" to="3/her" with="mod"/>
+<Word name="11/adım 12/at" positionX="750" positionY="200"/>
+<Connection from="and" to="11/adım 12/at" with="op2"/>
+<Connection from="11/adım 12/at" to="imperative" with="mode"/>
+<Connection from="11/adım 12/at" to="sen" with="ARG0"/>
+<Word name="10/hayat" positionX="850" positionY="300"/>
+<Connection from="11/adım 12/at" to="10/hayat" with="ARG1"/>
+<Word name="8/yeni" positionX="750" positionY="400"/>
+<Connection from="10/hayat" to="8/yeni" with="mod"/>
+<Word name="9/bir" positionX="850" positionY="400"/>
+<Connection from="10/hayat" to="9/bir" with="mod"/>
+</Amr>

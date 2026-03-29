@@ -1,0 +1,10 @@
+<Amr>
+<Word name="2/hikayele" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="2/hikayele" to="o" with="ARG0"/>
+<Word name="thing" positionX="750" positionY="200"/>
+<Connection from="2/hikayele" to="thing" with="ARG1"/>
+<Word name="1/yaşa" positionX="650" positionY="300"/>
+<Connection from="thing" to="1/yaşa" with="ARG1-of"/>
+<Connection from="1/yaşa" to="o" with="ARG0"/>
+</Amr>

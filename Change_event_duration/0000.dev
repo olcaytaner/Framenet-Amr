@@ -1,0 +1,17 @@
+<Amr>
+<Word name="6/zaman 7/tanı" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="6/zaman 7/tanı" to="ben" with="ARG0"/>
+<Word name="have-degree-91" positionX="750" positionY="200"/>
+<Connection from="6/zaman 7/tanı" to="have-degree-91" with="ARG1"/>
+<Word name="5/daha" positionX="650" positionY="300"/>
+<Connection from="have-degree-91" to="5/daha" with="ARG3"/>
+<Word name="4/biraz" positionX="550" positionY="400"/>
+<Connection from="5/daha" to="4/biraz" with="mod"/>
+<Word name="3/o" positionX="850" positionY="200"/>
+<Connection from="6/zaman 7/tanı" to="3/o" with="ARG2"/>
+<Word name="1/borç" positionX="950" positionY="200"/>
+<Connection from="6/zaman 7/tanı" to="1/borç" with="cause"/>
+<Word name="o" positionX="850" positionY="300"/>
+<Connection from="1/borç" to="o" with="poss"/>
+</Amr>

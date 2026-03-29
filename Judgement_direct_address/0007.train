@@ -1,0 +1,16 @@
+<Amr>
+<Word name="7/ihtar 8/et" positionX="750" positionY="100"/>
+<Word name="3/hata 4/et" positionX="650" positionY="200"/>
+<Connection from="7/ihtar 8/et" to="3/hata 4/et" with="cond"/>
+<Word name="koca" positionX="550" positionY="300"/>
+<Connection from="3/hata 4/et" to="koca" with="ARG0"/>
+<Word name="o" positionX="450" positionY="400"/>
+<Connection from="koca" to="o" with="poss"/>
+<Word name="5/karı" positionX="750" positionY="200"/>
+<Connection from="7/ihtar 8/et" to="5/karı" with="ARG0"/>
+<Connection from="5/karı" to="o" with="poss"/>
+<Word name="o" positionX="850" positionY="200"/>
+<Connection from="7/ihtar 8/et" to="o" with="ARG1"/>
+<Word name="6/elbette" positionX="950" positionY="200"/>
+<Connection from="7/ihtar 8/et" to="6/elbette" with="mod"/>
+</Amr>

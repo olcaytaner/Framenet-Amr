@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/eri" positionX="750" positionY="100"/>
+<Word name="1/plastik" positionX="650" positionY="200"/>
+<Connection from="4/eri" to="1/plastik" with="ARG1"/>
+<Word name="3/su" positionX="750" positionY="200"/>
+<Connection from="4/eri" to="3/su" with="location"/>
+<Word name="2/kaynar" positionX="650" positionY="300"/>
+<Connection from="3/su" to="2/kaynar" with="mod"/>
+</Amr>

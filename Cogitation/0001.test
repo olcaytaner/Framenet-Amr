@@ -1,0 +1,10 @@
+<Amr>
+<Word name="3/koyu 4/koyu 5/düşün" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/koyu 4/koyu 5/düşün" to="o" with="ARG0"/>
+<Word name="place" positionX="750" positionY="200"/>
+<Connection from="3/koyu 4/koyu 5/düşün" to="place" with="ARG1"/>
+<Word name="2/git" positionX="650" positionY="300"/>
+<Connection from="place" to="2/git" with="ARG1-of"/>
+<Connection from="2/git" to="o" with="ARG0"/>
+</Amr>

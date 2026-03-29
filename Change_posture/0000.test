@@ -1,0 +1,11 @@
+<Amr>
+<Word name="7/önemli" positionX="750" positionY="100"/>
+<Word name="1/sırtüstü 2/yat" positionX="650" positionY="200"/>
+<Connection from="7/önemli" to="1/sırtüstü 2/yat" with="domain "/>
+<Word name="4/sağlık" positionX="750" positionY="200"/>
+<Connection from="7/önemli" to="4/sağlık" with="cause"/>
+<Word name="3/omurga" positionX="650" positionY="300"/>
+<Connection from="4/sağlık" to="3/omurga" with="mod"/>
+<Word name="6/oldukça" positionX="850" positionY="200"/>
+<Connection from="7/önemli" to="6/oldukça" with="manner"/>
+</Amr>

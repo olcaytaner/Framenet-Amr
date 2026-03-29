@@ -1,0 +1,11 @@
+<Amr>
+<Word name="10/geri 11/püskürt" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="10/geri 11/püskürt" to="biz" with="ARG0"/>
+<Word name="1/düşman" positionX="750" positionY="200"/>
+<Connection from="10/geri 11/püskürt" to="1/düşman" with="ARG1"/>
+<Word name="6/hâlimizle" positionX="850" positionY="200"/>
+<Connection from="10/geri 11/püskürt" to="6/hâlimizle" with="instrument"/>
+<Word name="4/kanat 5/kırık" positionX="750" positionY="300"/>
+<Connection from="6/hâlimizle" to="4/kanat 5/kırık" with="mod"/>
+</Amr>

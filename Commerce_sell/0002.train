@@ -1,0 +1,26 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="9/bırak" positionX="650" positionY="200"/>
+<Connection from="and" to="9/bırak" with="op2"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="9/bırak" to="ben" with="ARG0"/>
+<Word name="6/sen" positionX="650" positionY="300"/>
+<Connection from="9/bırak" to="6/sen" with="ARG2"/>
+<Word name="monetary-quantity" positionX="750" positionY="300"/>
+<Connection from="9/bırak" to="monetary-quantity" with="ARG3"/>
+<Word name="kuruş" positionX="650" positionY="400"/>
+<Connection from="monetary-quantity" to="kuruş" with="unit"/>
+<Word name="10" positionX="750" positionY="400"/>
+<Connection from="monetary-quantity" to="10" with="value"/>
+<Word name="4/ver" positionX="750" positionY="200"/>
+<Connection from="and" to="4/ver" with="op1"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="4/ver" to="biz" with="ARG0"/>
+<Word name="1/başka" positionX="750" positionY="300"/>
+<Connection from="4/ver" to="1/başka" with="ARG2"/>
+<Connection from="4/ver" to="monetary-quantity" with="ARG3"/>
+<Word name="lira" positionX="750" positionY="400"/>
+<Connection from="monetary-quantity" to="lira" with="unit"/>
+<Word name="12" positionX="850" positionY="400"/>
+<Connection from="monetary-quantity" to="12" with="value"/>
+</Amr>

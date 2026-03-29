@@ -1,0 +1,22 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/dön" positionX="650" positionY="200"/>
+<Connection from="and" to="4/dön" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="4/dön" to="o" with="ARG0"/>
+<Word name="1/yatak" positionX="650" positionY="300"/>
+<Connection from="4/dön" to="1/yatak" with="ARG2"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="1/yatak" to="o" with="poss"/>
+<Word name="kadar" positionX="750" positionY="300"/>
+<Connection from="4/dön" to="kadar" with="time"/>
+<Word name="date-entity" positionX="650" positionY="400"/>
+<Connection from="kadar" to="date-entity" with="op1"/>
+<Word name="sabah" positionX="550" positionY="500"/>
+<Connection from="date-entity" to="sabah" with="dayperiod"/>
+<Word name="6/uyu" positionX="750" positionY="200"/>
+<Connection from="and" to="6/uyu" with="op2"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="6/uyu" to="-" with="polarity"/>
+<Connection from="6/uyu" to="o" with="ARG0"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/istihraç 6/et" positionX="750" positionY="100"/>
+<Word name="1/o" positionX="650" positionY="200"/>
+<Connection from="5/istihraç 6/et" to="1/o" with="ARG0"/>
+<Word name="2/da" positionX="750" positionY="200"/>
+<Connection from="5/istihraç 6/et" to="2/da" with="mod"/>
+<Word name="4/gör" positionX="850" positionY="200"/>
+<Connection from="5/istihraç 6/et" to="4/gör" with="time"/>
+<Word name="3/belge" positionX="750" positionY="300"/>
+<Connection from="4/gör" to="3/belge" with="ARG1"/>
+<Word name="o" positionX="850" positionY="300"/>
+<Connection from="4/gör" to="o" with="ARG0"/>
+</Amr>

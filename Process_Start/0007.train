@@ -1,0 +1,15 @@
+<Amr>
+<Word name="8/başla" positionX="750" positionY="100"/>
+<Word name="4/hayat" positionX="650" positionY="200"/>
+<Connection from="8/başla" to="4/hayat" with="ARG1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="4/hayat" to="o" with=".poss"/>
+<Word name="3/evlen" positionX="650" positionY="300"/>
+<Connection from="4/hayat" to="3/evlen" with="mod"/>
+<Word name="5/da" positionX="750" positionY="300"/>
+<Connection from="4/hayat" to="5/da" with="mod"/>
+<Word name="7/başarılı" positionX="750" positionY="200"/>
+<Connection from="8/başla" to="7/başarılı" with="manner"/>
+<Word name="6/oldukça" positionX="650" positionY="300"/>
+<Connection from="7/başarılı" to="6/oldukça" with="degree"/>
+</Amr>

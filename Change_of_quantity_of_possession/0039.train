@@ -1,0 +1,14 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/el 3/tut" positionX="650" positionY="200"/>
+<Connection from="and" to="2/el 3/tut" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="2/el 3/tut" to="ben" with="ARG0"/>
+<Word name="temporal-quantity" positionX="650" positionY="300"/>
+<Connection from="2/el 3/tut" to="temporal-quantity" with="duration"/>
+<Word name="1/gün" positionX="550" positionY="400"/>
+<Connection from="temporal-quantity" to="1/gün" with="unit"/>
+<Word name="/dur" positionX="750" positionY="200"/>
+<Connection from="and" to="/dur" with="op2"/>
+<Connection from="/dur" to="ben" with="ARG0"/>
+</Amr>

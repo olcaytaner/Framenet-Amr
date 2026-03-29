@@ -1,0 +1,16 @@
+<Amr>
+<Word name="yap" positionX="750" positionY="100"/>
+<Word name="4/seyrekleş" positionX="650" positionY="200"/>
+<Connection from="yap" to="4/seyrekleş"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="4/seyrekleş" to="o" with="ARG0"/>
+<Word name="3/adım" positionX="650" positionY="300"/>
+<Connection from="4/seyrekleş" to="3/adım" with="ARG1"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="3/adım" to="o" with="poss"/>
+<Word name="2/yaklaş" positionX="750" positionY="300"/>
+<Connection from="4/seyrekleş" to="2/yaklaş" with="time"/>
+<Connection from="2/yaklaş" to="o" with="ARG0"/>
+<Word name="1/ev" positionX="750" positionY="400"/>
+<Connection from="2/yaklaş" to="1/ev" with="ARG1"/>
+</Amr>

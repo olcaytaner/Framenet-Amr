@@ -1,0 +1,21 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/az" positionX="650" positionY="200"/>
+<Connection from="and" to="4/az" with="op1"/>
+<Word name="1/domates" positionX="550" positionY="300"/>
+<Connection from="4/az" to="1/domates" with="domain"/>
+<Word name="2/ne 3/kadar" positionX="650" positionY="300"/>
+<Connection from="4/az" to="2/ne 3/kadar" with="degree"/>
+<Word name="6/baksana" positionX="750" positionY="200"/>
+<Connection from="and" to="6/baksana" with="op2"/>
+<Word name="imperative" positionX="650" positionY="300"/>
+<Connection from="6/baksana" to="imperative" with="mode"/>
+<Word name="sen" positionX="750" positionY="300"/>
+<Connection from="6/baksana" to="sen" with="ARG0"/>
+<Word name="9/büyü" positionX="850" positionY="200"/>
+<Connection from="and" to="9/büyü" with="op3"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="9/büyü" to="o" with="ARG0"/>
+<Word name="8/iyice" positionX="850" positionY="300"/>
+<Connection from="9/büyü" to="8/iyice" with="degree"/>
+</Amr>

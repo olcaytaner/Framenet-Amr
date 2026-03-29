@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/yollan" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/yollan" to="o" with="ARG0"/>
+<Word name="date-entity" positionX="750" positionY="200"/>
+<Connection from="5/yollan" to="date-entity" with="time"/>
+<Word name="sabah" positionX="650" positionY="300"/>
+<Connection from="date-entity" to="sabah" with="dayperiod"/>
+<Word name="2/erkenden" positionX="850" positionY="200"/>
+<Connection from="5/yollan" to="2/erkenden" with="manner"/>
+<Word name="3/iş" positionX="950" positionY="200"/>
+<Connection from="5/yollan" to="3/iş" with="ARG1"/>
+</Amr>

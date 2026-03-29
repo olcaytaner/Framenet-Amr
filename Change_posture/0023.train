@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/gel" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/gel" to="o" with="ARG0"/>
+<Word name="4/pozisyon" positionX="750" positionY="200"/>
+<Connection from="5/gel" to="4/pozisyon" with="ARG1"/>
+<Word name="3/otur" positionX="650" positionY="300"/>
+<Connection from="4/pozisyon" to="3/otur" with="mod"/>
+<Word name="2/kaykıl" positionX="850" positionY="200"/>
+<Connection from="5/gel" to="2/kaykıl" with="prep-by"/>
+<Word name="1/yatak" positionX="750" positionY="300"/>
+<Connection from="2/kaykıl" to="1/yatak" with="location"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="1/merak 2/et" positionX="650" positionY="200"/>
+<Connection from="and" to="1/merak 2/et" with="op1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="1/merak 2/et" to="-" with="polarity"/>
+<Word name="imperative" positionX="650" positionY="300"/>
+<Connection from="1/merak 2/et" to="imperative" with="mode"/>
+</Amr>

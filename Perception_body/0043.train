@@ -1,0 +1,17 @@
+<Amr>
+<Word name="7/karın 8/zil 9/çal" positionX="750" positionY="100"/>
+<Word name="6/çocuk" positionX="650" positionY="200"/>
+<Connection from="7/karın 8/zil 9/çal" to="6/çocuk" with="ARG0"/>
+<Word name="5/sonra" positionX="750" positionY="200"/>
+<Connection from="7/karın 8/zil 9/çal" to="5/sonra" with="time"/>
+<Word name="4/oyna" positionX="650" positionY="300"/>
+<Connection from="5/sonra" to="4/oyna" with="op1"/>
+<Word name="3/bahçe" positionX="550" positionY="400"/>
+<Connection from="4/oyna" to="3/bahçe" with="ARG2"/>
+<Word name="temporal-quantity" positionX="650" positionY="400"/>
+<Connection from="4/oyna" to="temporal-quantity" with="duration"/>
+<Word name="2/gün" positionX="550" positionY="500"/>
+<Connection from="temporal-quantity" to="2/gün" with="unit"/>
+<Word name="1/tüm" positionX="450" positionY="600"/>
+<Connection from="2/gün" to="1/tüm" with="mod"/>
+</Amr>

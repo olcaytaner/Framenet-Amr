@@ -1,0 +1,15 @@
+<Amr>
+<Word name="7/start 8/ver" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="7/start 8/ver" to="biz" with="ARG0"/>
+<Word name="5/çalışma" positionX="750" positionY="200"/>
+<Connection from="7/start 8/ver" to="5/çalışma" with="ARG1"/>
+<Word name="3/dar" positionX="850" positionY="200"/>
+<Connection from="7/start 8/ver" to="3/dar" with="cause"/>
+<Word name="1/vakit" positionX="750" positionY="300"/>
+<Connection from="3/dar" to="1/vakit" with="domain "/>
+<Word name="biz" positionX="650" positionY="400"/>
+<Connection from="1/vakit" to="biz" with="poss"/>
+<Word name="6/hemen" positionX="950" positionY="200"/>
+<Connection from="7/start 8/ver" to="6/hemen" with="manner"/>
+</Amr>

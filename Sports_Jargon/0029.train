@@ -1,0 +1,23 @@
+<Amr>
+<Word name="13/at" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="13/at" to="ben" with="ARG0"/>
+<Word name="12/gol" positionX="750" positionY="200"/>
+<Connection from="13/at" to="12/gol" with="ARG1"/>
+<Word name="10/inanılmaz" positionX="650" positionY="300"/>
+<Connection from="12/gol" to="10/inanılmaz" with="mod"/>
+<Word name="1" positionX="750" positionY="300"/>
+<Connection from="12/gol" to="1" with="quant"/>
+<Word name="9/kale" positionX="850" positionY="200"/>
+<Connection from="13/at" to="9/kale" with="ARG2"/>
+<Word name="8/takım" positionX="750" positionY="300"/>
+<Connection from="9/kale" to="8/takım" with="poss"/>
+<Word name="7/karşı" positionX="650" positionY="400"/>
+<Connection from="8/takım" to="7/karşı" with="mod"/>
+<Word name="3/ümit 4/kes" positionX="950" positionY="200"/>
+<Connection from="13/at" to="3/ümit 4/kes" with="time"/>
+<Word name="1/herkes" positionX="850" positionY="300"/>
+<Connection from="3/ümit 4/kes" to="1/herkes" with="ARG0"/>
+<Word name="2/maç" positionX="950" positionY="300"/>
+<Connection from="3/ümit 4/kes" to="2/maç" with="ARG1"/>
+</Amr>

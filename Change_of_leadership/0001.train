@@ -1,0 +1,15 @@
+<Amr>
+<Word name="4/devir" positionX="750" positionY="100"/>
+<Word name="2/askeriye" positionX="650" positionY="200"/>
+<Connection from="4/devir" to="2/askeriye" with="ARG0"/>
+<Word name="3/devlet" positionX="750" positionY="200"/>
+<Connection from="4/devir" to="3/devlet" with="ARG1"/>
+<Word name="country" positionX="850" positionY="200"/>
+<Connection from="4/devir" to="country" with="location"/>
+<Word name="Venezuela" positionX="750" positionY="300"/>
+<Connection from="country" to="Venezuela" with="wiki"/>
+<Word name="name" positionX="850" positionY="300"/>
+<Connection from="country" to="name" with="name"/>
+<Word name="1/venezuela" positionX="750" positionY="400"/>
+<Connection from="name" to="1/venezuela" with="op1"/>
+</Amr>

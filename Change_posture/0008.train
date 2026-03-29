@@ -1,0 +1,16 @@
+<Amr>
+<Word name="7/çöm" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="7/çöm" to="o" with="ARG0"/>
+<Word name="6/köşe" positionX="750" positionY="200"/>
+<Connection from="7/çöm" to="6/köşe" with="location"/>
+<Word name="4/bul" positionX="850" positionY="200"/>
+<Connection from="7/çöm" to="4/bul" with="cause"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="4/bul" to="-" with="polarity"/>
+<Connection from="4/bul" to="o" with="ARG0"/>
+<Word name="3/yer" positionX="950" positionY="300"/>
+<Connection from="4/bul" to="3/yer" with="ARG1"/>
+<Word name="1/otur" positionX="850" positionY="400"/>
+<Connection from="3/yer" to="1/otur" with="ARG1-of"/>
+</Amr>

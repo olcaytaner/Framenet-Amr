@@ -1,0 +1,33 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/şaşkın" positionX="650" positionY="200"/>
+<Connection from="and" to="3/şaşkın" with="op1"/>
+<Word name="person" positionX="550" positionY="300"/>
+<Connection from="3/şaşkın" to="person" with="domain"/>
+<Word name="-" positionX="450" positionY="400"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="name" positionX="550" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/rabia" positionX="450" positionY="500"/>
+<Connection from="name" to="1/rabia" with="op1"/>
+<Word name="2/biraz" positionX="650" positionY="300"/>
+<Connection from="3/şaşkın" to="2/biraz" with="degree"/>
+<Word name="12/seyret" positionX="750" positionY="200"/>
+<Connection from="and" to="12/seyret" with="op2"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="12/seyret" to="o" with="ARG0"/>
+<Word name="11/buluş" positionX="750" positionY="300"/>
+<Connection from="12/seyret" to="11/buluş" with="ARG1"/>
+<Word name="9/taze" positionX="650" positionY="400"/>
+<Connection from="11/buluş" to="9/taze" with="ARG0"/>
+<Word name="6/arkadaş 7/ol" positionX="550" positionY="500"/>
+<Connection from="9/taze" to="6/arkadaş 7/ol" with="ARG1-of"/>
+<Word name="5/salapurya" positionX="650" positionY="500"/>
+<Connection from="9/taze" to="5/salapurya" with="location"/>
+<Word name="7/çocuklu" positionX="750" positionY="500"/>
+<Connection from="9/taze" to="7/çocuklu" with="mod"/>
+<Word name="10/koca.ARG1" positionX="750" positionY="400"/>
+<Connection from="11/buluş" to="10/koca.ARG1"/>
+<Word name="o" positionX="650" positionY="500"/>
+<Connection from="10/koca.ARG1" to="o" with="poss"/>
+</Amr>

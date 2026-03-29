@@ -1,0 +1,35 @@
+<Amr>
+<Word name="12/göster" positionX="750" positionY="100"/>
+<Word name="animal" positionX="650" positionY="200"/>
+<Connection from="12/göster" to="animal"/>
+<Word name="name" positionX="550" positionY="300"/>
+<Connection from="animal" to="name" with="name"/>
+<Word name="fino" positionX="450" positionY="400"/>
+<Connection from="name" to="fino" with="op1"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="animal" to="-" with="wiki"/>
+<Word name="4/gör" positionX="750" positionY="200"/>
+<Connection from="12/göster" to="4/gör" with="time"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="4/gör" to="o" with="ARG0"/>
+<Word name="3/ben" positionX="750" positionY="300"/>
+<Connection from="4/gör" to="3/ben" with="ARG1"/>
+<Word name="6/kıvır" positionX="850" positionY="200"/>
+<Connection from="12/göster" to="6/kıvır" with="prep-after"/>
+<Connection from="6/kıvır" to="o" with="ARG0"/>
+<Word name="5/kuyruk" positionX="850" positionY="300"/>
+<Connection from="6/kıvır" to="5/kuyruk" with="ARG1"/>
+<Word name="o" positionX="750" positionY="400"/>
+<Connection from="5/kuyruk" to="o" with="poss"/>
+<Word name="9/havla" positionX="950" positionY="200"/>
+<Connection from="12/göster" to="9/havla" with="manner"/>
+<Connection from="9/havla" to="o" with="ARG0"/>
+<Word name="çok" positionX="950" positionY="300"/>
+<Connection from="9/havla" to="çok" with="degree"/>
+<Word name="düşman" positionX="1050" positionY="300"/>
+<Connection from="9/havla" to="düşman" with="manner"/>
+<Word name="11/diş" positionX="1050" positionY="200"/>
+<Connection from="12/göster" to="11/diş" with="ARG1"/>
+<Word name="10/beyaz" positionX="950" positionY="300"/>
+<Connection from="11/diş" to="10/beyaz" with="mod"/>
+</Amr>

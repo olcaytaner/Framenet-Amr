@@ -1,0 +1,19 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/ayak 4/vur" positionX="650" positionY="200"/>
+<Connection from="and" to="3/ayak 4/vur" with="op1"/>
+<Word name="1/ayakkabı" positionX="550" positionY="300"/>
+<Connection from="3/ayak 4/vur" to="1/ayakkabı" with="ARG1"/>
+<Word name="8/var" positionX="750" positionY="200"/>
+<Connection from="and" to="8/var" with="op2"/>
+<Word name="amr-unknown" positionX="650" positionY="300"/>
+<Connection from="8/var" to="amr-unknown" with="polarity"/>
+<Word name="sen" positionX="750" positionY="300"/>
+<Connection from="8/var" to="sen" with="ARG0"/>
+<Word name="6/yan" positionX="850" positionY="300"/>
+<Connection from="8/var" to="6/yan" with="location"/>
+<Word name="sen" positionX="750" positionY="400"/>
+<Connection from="6/yan" to="sen" with="op1"/>
+<Word name="7/bant" positionX="950" positionY="300"/>
+<Connection from="8/var" to="7/bant" with="ARG1"/>
+</Amr>

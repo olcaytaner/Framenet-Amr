@@ -1,0 +1,14 @@
+<Amr>
+<Word name="7/koru" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="7/koru" to="o" with="ARG0"/>
+<Word name="5/ruh 6/hal" positionX="750" positionY="200"/>
+<Connection from="7/koru" to="5/ruh 6/hal" with="ARG1"/>
+<Word name="2/iç 3/gir" positionX="650" positionY="300"/>
+<Connection from="5/ruh 6/hal" to="2/iç 3/gir" with="ARG1-of"/>
+<Connection from="2/iç 3/gir" to="o" with="ARG0"/>
+<Word name="1/yıllarca" positionX="650" positionY="400"/>
+<Connection from="2/iç 3/gir" to="1/yıllarca" with="manner"/>
+<Word name="4/depresif" positionX="750" positionY="300"/>
+<Connection from="5/ruh 6/hal" to="4/depresif" with="mod"/>
+</Amr>

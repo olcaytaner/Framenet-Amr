@@ -1,0 +1,21 @@
+<Amr>
+<Word name="5/temas 6/bulun" positionX="750" positionY="100"/>
+<Word name="siz" positionX="650" positionY="200"/>
+<Connection from="5/temas 6/bulun" to="siz" with="ARG0"/>
+<Word name="önce" positionX="750" positionY="200"/>
+<Connection from="5/temas 6/bulun" to="önce" with="time"/>
+<Word name="şimdi" positionX="650" positionY="300"/>
+<Connection from="önce" to="şimdi" with="op1"/>
+<Word name="temporal-quantity" positionX="750" positionY="300"/>
+<Connection from="önce" to="temporal-quantity" with="duration "/>
+<Word name="gün" positionX="650" positionY="400"/>
+<Connection from="temporal-quantity" to="gün" with="unit"/>
+<Word name="birkaç" positionX="750" positionY="400"/>
+<Connection from="temporal-quantity" to="birkaç" with="quant"/>
+<Word name="4/biri" positionX="850" positionY="200"/>
+<Connection from="5/temas 6/bulun" to="4/biri" with="ARG1"/>
+<Word name="3/hasta" positionX="750" positionY="300"/>
+<Connection from="4/biri" to="3/hasta" with="mod"/>
+<Word name="amr-unknown" positionX="950" positionY="200"/>
+<Connection from="5/temas 6/bulun" to="amr-unknown" with="polarity"/>
+</Amr>

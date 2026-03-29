@@ -1,0 +1,14 @@
+<Amr>
+<Word name="7/hayra 8/yor" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="7/hayra 8/yor" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="7/hayra 8/yor" to="o" with="ARG0"/>
+<Word name="1/asıl 2/bak" positionX="850" positionY="200"/>
+<Connection from="7/hayra 8/yor" to="1/asıl 2/bak" with="cond"/>
+<Word name="5/rüya 6/gör" positionX="950" positionY="200"/>
+<Connection from="7/hayra 8/yor" to="5/rüya 6/gör" with="cond"/>
+<Connection from="5/rüya 6/gör" to="o" with="ARG0"/>
+<Word name="3/aktör 4/ol" positionX="950" positionY="300"/>
+<Connection from="5/rüya 6/gör" to="3/aktör 4/ol" with="ARG1"/>
+</Amr>

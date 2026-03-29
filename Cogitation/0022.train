@@ -1,0 +1,8 @@
+<Amr>
+<Word name="6/tart" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/tart" to="o" with="ARG0"/>
+<Word name="2/yakalan" positionX="750" positionY="200"/>
+<Connection from="6/tart" to="2/yakalan" with="cond"/>
+<Connection from="2/yakalan" to="o" with="ARG0"/>
+</Amr>

@@ -1,0 +1,15 @@
+<Amr>
+<Word name="4/ayak 5/dolaş" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="4/ayak 5/dolaş" to="o" with="ARG0"/>
+<Word name="2/buluşma" positionX="750" positionY="200"/>
+<Connection from="4/ayak 5/dolaş" to="2/buluşma" with="time"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="2/buluşma" to="biz" with="poss"/>
+<Word name="ordinal-entity" positionX="750" positionY="300"/>
+<Connection from="2/buluşma" to="ordinal-entity" with="ord"/>
+<Word name="1" positionX="650" positionY="400"/>
+<Connection from="ordinal-entity" to="1" with="value"/>
+<Word name="3/telaş" positionX="850" positionY="200"/>
+<Connection from="4/ayak 5/dolaş" to="3/telaş" with="cause"/>
+</Amr>

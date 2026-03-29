@@ -1,0 +1,5 @@
+<Amr>
+<Word name="öner" positionX="750" positionY="100"/>
+<Word name="9/tayin 10/et" positionX="650" positionY="200"/>
+<Connection from="öner" to="9/tayin 10/et"/>
+</Amr>

@@ -1,0 +1,12 @@
+<Amr>
+<Word name="3/tozlaş" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/tozlaş" to="o" with="ARG1"/>
+<Word name="1/dokun" positionX="750" positionY="200"/>
+<Connection from="3/tozlaş" to="1/dokun" with="time"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="1/dokun" to="o" with="ARG0"/>
+<Word name="2/dağıl" positionX="850" positionY="200"/>
+<Connection from="3/tozlaş" to="2/dağıl" with="prep-after"/>
+<Connection from="2/dağıl" to="o" with="ARG0"/>
+</Amr>

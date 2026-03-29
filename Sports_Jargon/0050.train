@@ -1,0 +1,25 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="5/savun" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="5/savun" with="op1"/>
+<Word name="onlar" positionX="550" positionY="300"/>
+<Connection from="5/savun" to="onlar" with="ARG0"/>
+<Word name="1/maç" positionX="650" positionY="300"/>
+<Connection from="5/savun" to="1/maç" with="duration"/>
+<Word name="4/güzel" positionX="750" positionY="300"/>
+<Connection from="5/savun" to="4/güzel" with="manner"/>
+<Word name="3/çok" positionX="650" positionY="400"/>
+<Connection from="4/güzel" to="3/çok" with="degree"/>
+<Word name="mümkün" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="mümkün"/>
+<Word name="9/kaç" positionX="650" positionY="300"/>
+<Connection from="mümkün" to="9/kaç" with="op2"/>
+<Word name="-" positionX="550" positionY="400"/>
+<Connection from="9/kaç" to="-" with="polarity"/>
+<Connection from="9/kaç" to="onlar" with="ARG0"/>
+<Word name="7/mağlup 8/ol" positionX="750" positionY="400"/>
+<Connection from="9/kaç" to="7/mağlup 8/ol" with="ARG1"/>
+<Word name="o" positionX="650" positionY="500"/>
+<Connection from="7/mağlup 8/ol" to="o" with="ARG0"/>
+<Connection from="mümkün" to="-" with="polarity"/>
+</Amr>

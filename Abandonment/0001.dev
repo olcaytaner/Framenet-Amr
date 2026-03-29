@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/geç" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/geç" to="o" with="ARG0"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="6/geç" to="and" with="ARG1"/>
+<Word name="2/yar" positionX="650" positionY="300"/>
+<Connection from="and" to="2/yar" with="op1"/>
+<Word name="6/ser" positionX="750" positionY="300"/>
+<Connection from="and" to="6/ser" with="op2"/>
+<Word name="5/de" positionX="650" positionY="400"/>
+<Connection from="6/ser" to="5/de" with="mod"/>
+</Amr>

@@ -1,0 +1,14 @@
+<Amr>
+<Word name="6/yağ 7/yak" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/yağ 7/yak" to="o" with="ARG0"/>
+<Word name="5/tava" positionX="750" positionY="200"/>
+<Connection from="6/yağ 7/yak" to="5/tava" with="ARG2"/>
+<Word name="3/dök" positionX="850" positionY="200"/>
+<Connection from="6/yağ 7/yak" to="3/dök" with="purpose"/>
+<Connection from="3/dök" to="o" with="ARG0"/>
+<Word name="2/üzerine" positionX="850" positionY="300"/>
+<Connection from="3/dök" to="2/üzerine" with="location"/>
+<Word name="1/iskender" positionX="750" positionY="400"/>
+<Connection from="2/üzerine" to="1/iskender" with="op1"/>
+</Amr>

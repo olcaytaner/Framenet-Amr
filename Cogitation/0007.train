@@ -1,0 +1,21 @@
+<Amr>
+<Word name="6/ihtimal 7/ver" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="6/ihtimal 7/ver" to="-" with="polarity"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="6/ihtimal 7/ver" to="ben" with="ARG0"/>
+<Word name="mümkün" positionX="850" positionY="200"/>
+<Connection from="6/ihtimal 7/ver" to="mümkün" with="ARG1"/>
+<Word name="4/yap" positionX="750" positionY="300"/>
+<Connection from="mümkün" to="4/yap" with="ARG1"/>
+<Word name="o" positionX="650" positionY="400"/>
+<Connection from="4/yap" to="o" with="ARG0"/>
+<Word name="3/şey" positionX="750" positionY="400"/>
+<Connection from="4/yap" to="3/şey" with="ARG1"/>
+<Word name="2/bir" positionX="650" positionY="500"/>
+<Connection from="3/şey" to="2/bir" with="mod"/>
+<Word name="1/böyle" positionX="750" positionY="500"/>
+<Connection from="3/şey" to="1/böyle" with="mod"/>
+<Word name="5/hiç" positionX="950" positionY="200"/>
+<Connection from="6/ihtimal 7/ver" to="5/hiç" with="degree"/>
+</Amr>

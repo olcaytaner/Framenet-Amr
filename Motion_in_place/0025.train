@@ -1,0 +1,17 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="6/çık" positionX="650" positionY="200"/>
+<Connection from="and" to="6/çık" with="op1"/>
+<Word name="1/hasta" positionX="550" positionY="300"/>
+<Connection from="6/çık" to="1/hasta" with="ARG0"/>
+<Word name="ses" positionX="650" positionY="300"/>
+<Connection from="6/çık" to="ses" with="ARG1"/>
+<Word name="benze" positionX="550" positionY="400"/>
+<Connection from="ses" to="benze" with="ARG0-of"/>
+<Word name="2/aksır" positionX="450" positionY="500"/>
+<Connection from="benze" to="2/aksır" with="ARG1"/>
+<Word name="8/çene 9/at" positionX="750" positionY="200"/>
+<Connection from="and" to="8/çene 9/at" with="op2"/>
+<Word name="o.ARG0" positionX="650" positionY="300"/>
+<Connection from="8/çene 9/at" to="o.ARG0"/>
+</Amr>

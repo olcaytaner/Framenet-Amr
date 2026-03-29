@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/cep 7/doldur" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/cep 7/doldur" to="o" with="ARG0"/>
+<Word name="5/it" positionX="750" positionY="200"/>
+<Connection from="6/cep 7/doldur" to="5/it" with="prep-after"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="5/it" to="o" with="ARG"/>
+<Word name="1/dünya" positionX="750" positionY="300"/>
+<Connection from="5/it" to="1/dünya" with="ARG1"/>
+<Word name="4/çılgınlık" positionX="850" positionY="300"/>
+<Connection from="5/it" to="4/çılgınlık" with="ARG2"/>
+<Word name="3/tüketim" positionX="750" positionY="400"/>
+<Connection from="4/çılgınlık" to="3/tüketim" with="poss"/>
+</Amr>

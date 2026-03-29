@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/bantla" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="3/bantla" to="ben" with="ARG0"/>
+<Word name="1/koli" positionX="750" positionY="200"/>
+<Connection from="3/bantla" to="1/koli" with="ARG1"/>
+<Word name="tüm" positionX="650" positionY="300"/>
+<Connection from="1/koli" to="tüm" with="quant"/>
+</Amr>

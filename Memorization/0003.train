@@ -1,0 +1,17 @@
+<Amr>
+<Word name="8/ezbere 9/bil" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="8/ezbere 9/bil" to="o" with="ARG0"/>
+<Word name="location" positionX="750" positionY="200"/>
+<Connection from="8/ezbere 9/bil" to="location" with="ARG1"/>
+<Word name="1/yol" positionX="650" positionY="300"/>
+<Connection from="location" to="1/yol" with="op1"/>
+<Word name="and" positionX="550" positionY="400"/>
+<Connection from="1/yol" to="and" with="mod"/>
+<Word name="3/kayalık" positionX="450" positionY="500"/>
+<Connection from="and" to="3/kayalık" with="op1"/>
+<Word name="6/kumsal" positionX="550" positionY="500"/>
+<Connection from="and" to="6/kumsal" with="op2"/>
+<Word name="7/hep" positionX="850" positionY="200"/>
+<Connection from="8/ezbere 9/bil" to="7/hep" with="frequency"/>
+</Amr>

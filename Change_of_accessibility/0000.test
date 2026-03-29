@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/yan 5/yaklaş" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="4/yan 5/yaklaş" to="-" with="polarity"/>
+<Word name="onlar" positionX="750" positionY="200"/>
+<Connection from="4/yan 5/yaklaş" to="onlar" with="ARG0"/>
+<Word name="1/gazeteci" positionX="850" positionY="200"/>
+<Connection from="4/yan 5/yaklaş" to="1/gazeteci" with="ARG1"/>
+<Word name="2/dahi" positionX="750" positionY="300"/>
+<Connection from="1/gazeteci" to="2/dahi" with="mod"/>
+</Amr>

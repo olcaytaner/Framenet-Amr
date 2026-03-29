@@ -1,0 +1,42 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="9/otur" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="9/otur" with="ARG1"/>
+<Word name="sen" positionX="550" positionY="300"/>
+<Connection from="9/otur" to="sen" with="ARG0"/>
+<Word name="imperative" positionX="650" positionY="300"/>
+<Connection from="9/otur" to="imperative" with="mode"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="9/otur" to="-" with="polarity"/>
+<Word name="benze" positionX="850" positionY="300"/>
+<Connection from="9/otur" to="benze" with="manner"/>
+<Word name="o" positionX="750" positionY="400"/>
+<Connection from="benze" to="o" with="ARG0"/>
+<Word name="çocuk" positionX="850" positionY="400"/>
+<Connection from="benze" to="çocuk" with="ARG1"/>
+<Word name="küçük" positionX="750" positionY="500"/>
+<Connection from="çocuk" to="küçük" with="mod"/>
+<Word name="dip" positionX="950" positionY="300"/>
+<Connection from="9/otur" to="dip" with="ARG2"/>
+<Word name="diz" positionX="850" positionY="400"/>
+<Connection from="dip" to="diz" with="poss"/>
+<Word name="anne" positionX="750" positionY="500"/>
+<Connection from="diz" to="anne" with="poss"/>
+<Word name="sen" positionX="650" positionY="600"/>
+<Connection from="anne" to="sen" with="poss"/>
+<Word name="and" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="and" with="ARG2"/>
+<Word name="git" positionX="650" positionY="300"/>
+<Connection from="and" to="git" with="op1"/>
+<Connection from="git" to="sen" with="ARG0"/>
+<Word name="start al" positionX="750" positionY="300"/>
+<Connection from="and" to="start al" with="op2"/>
+<Connection from="start al" to="sen" with="ARG0"/>
+<Word name="öğren" positionX="750" positionY="400"/>
+<Connection from="start al" to="öğren" with="ARG2"/>
+<Word name="ora" positionX="650" positionY="500"/>
+<Connection from="öğren" to="ora" with="location "/>
+<Connection from="öğren" to="sen" with="ARG0"/>
+<Word name="bir şey" positionX="850" positionY="500"/>
+<Connection from="öğren" to="bir şey" with="ARG1"/>
+</Amr>

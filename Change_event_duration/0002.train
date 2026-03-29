@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/sürüklen" positionX="750" positionY="100"/>
+<Word name="2/iş" positionX="650" positionY="200"/>
+<Connection from="6/sürüklen" to="2/iş" with="ARG0"/>
+<Word name="1/mahkeme" positionX="550" positionY="300"/>
+<Connection from="2/iş" to="1/mahkeme" with="mod"/>
+<Word name="temporal-quantity" positionX="750" positionY="200"/>
+<Connection from="6/sürüklen" to="temporal-quantity" with="duration"/>
+<Word name="5" positionX="650" positionY="300"/>
+<Connection from="temporal-quantity" to="5" with="quant"/>
+<Word name="4/yıl" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="4/yıl" with="unit"/>
+</Amr>

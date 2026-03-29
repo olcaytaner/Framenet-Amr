@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/pis 4/pis 5/bak" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/pis 4/pis 5/bak" to="o" with="ARG0"/>
+<Word name="person " positionX="750" positionY="200"/>
+<Connection from="3/pis 4/pis 5/bak" to="person "/>
+<Word name="1/gel 2/geç" positionX="650" positionY="300"/>
+<Connection from="person " to="1/gel 2/geç" with="ARG0-of"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="ol" positionX="750" positionY="100"/>
+<Word name="amr-unknown" positionX="650" positionY="200"/>
+<Connection from="ol" to="amr-unknown" with="ARG0"/>
+<Word name="3/karıştır" positionX="750" positionY="200"/>
+<Connection from="ol" to="3/karıştır" with="ARG1"/>
+<Word name="sen" positionX="650" positionY="300"/>
+<Connection from="3/karıştır" to="sen" with="ARG0"/>
+<Word name="5/çekmece" positionX="750" positionY="300"/>
+<Connection from="3/karıştır" to="5/çekmece" with="ARG1"/>
+<Word name="4/o" positionX="650" positionY="400"/>
+<Connection from="5/çekmece" to="4/o" with="mod"/>
+</Amr>

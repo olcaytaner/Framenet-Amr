@@ -1,0 +1,17 @@
+<Amr>
+<Word name="6/pişir" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="6/pişir" to="ben" with="ARG0"/>
+<Word name="date-entity" positionX="750" positionY="200"/>
+<Connection from="6/pişir" to="date-entity" with="time"/>
+<Word name="1/akşam" positionX="650" positionY="300"/>
+<Connection from="date-entity" to="1/akşam" with="dayperiod"/>
+<Word name="and" positionX="850" positionY="200"/>
+<Connection from="6/pişir" to="and" with="ARG1"/>
+<Word name="5/bezelye" positionX="750" positionY="300"/>
+<Connection from="and" to="5/bezelye" with="op1"/>
+<Word name="3/çorba" positionX="850" positionY="300"/>
+<Connection from="and" to="3/çorba" with="op2"/>
+<Word name="2/dolap" positionX="950" positionY="300"/>
+<Connection from="and" to="2/dolap" with="location"/>
+</Amr>

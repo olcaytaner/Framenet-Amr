@@ -1,0 +1,12 @@
+<Amr>
+<Word name="4/fotoğraf 5/çek" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="4/fotoğraf 5/çek" to="o" with="ARG0"/>
+<Word name="2/gez" positionX="750" positionY="200"/>
+<Connection from="4/fotoğraf 5/çek" to="2/gez" with="prep-while"/>
+<Connection from="2/gez" to="o" with="ARG0"/>
+<Word name="1/müze" positionX="750" positionY="300"/>
+<Connection from="2/gez" to="1/müze" with="ARG1"/>
+<Word name="sayısız" positionX="850" positionY="200"/>
+<Connection from="4/fotoğraf 5/çek" to="sayısız" with="degree"/>
+</Amr>

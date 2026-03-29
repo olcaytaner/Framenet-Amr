@@ -1,0 +1,11 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/bit" positionX="650" positionY="200"/>
+<Connection from="and" to="4/bit" with="op1"/>
+<Word name="2/iş" positionX="550" positionY="300"/>
+<Connection from="4/bit" to="2/iş" with="ARG1"/>
+<Word name="1/bu" positionX="450" positionY="400"/>
+<Connection from="2/iş" to="1/bu" with="mod"/>
+<Word name="3/de" positionX="650" positionY="300"/>
+<Connection from="4/bit" to="3/de" with="manner"/>
+</Amr>

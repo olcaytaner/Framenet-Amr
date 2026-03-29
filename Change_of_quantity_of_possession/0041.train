@@ -1,0 +1,16 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="1/spor 2/yap" positionX="650" positionY="200"/>
+<Connection from="and" to="1/spor 2/yap"/>
+<Word name=":polarity" positionX="550" positionY="300"/>
+<Connection from="1/spor 2/yap" to=":polarity"/>
+<Word name="ARG0" positionX="650" positionY="300"/>
+<Connection from="1/spor 2/yap" to="ARG0" with="ben"/>
+<Word name="temporal-quantity" positionX="750" positionY="300"/>
+<Connection from="1/spor 2/yap" to="temporal-quantity" with="duration"/>
+<Word name="3/ay" positionX="650" positionY="400"/>
+<Connection from="temporal-quantity" to="3/ay" with="unit"/>
+<Word name="6/form 7/düş" positionX="750" positionY="200"/>
+<Connection from="and" to="6/form 7/düş"/>
+<Connection from="6/form 7/düş" to="ARG0" with="ben"/>
+</Amr>

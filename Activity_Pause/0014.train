@@ -1,0 +1,19 @@
+<Amr>
+<Word name="6/kal" positionX="750" positionY="100"/>
+<Word name="1/adam" positionX="650" positionY="200"/>
+<Connection from="6/kal" to="1/adam" with="ARG0"/>
+<Word name="temporal-quantity" positionX="750" positionY="200"/>
+<Connection from="6/kal" to="temporal-quantity" with="duration "/>
+<Word name="ay" positionX="650" positionY="300"/>
+<Connection from="temporal-quantity" to="ay" with="unit"/>
+<Word name="birçok" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="birçok" with="quant"/>
+<Word name="5/aşama" positionX="850" positionY="200"/>
+<Connection from="6/kal" to="5/aşama" with="ARG1"/>
+<Word name="3/proje" positionX="750" positionY="300"/>
+<Connection from="5/aşama" to="3/proje" with="poss"/>
+<Word name="ordinal-entity" positionX="850" positionY="300"/>
+<Connection from="5/aşama" to="ordinal-entity" with="ord"/>
+<Word name="2" positionX="750" positionY="400"/>
+<Connection from="ordinal-entity" to="2" with="value"/>
+</Amr>

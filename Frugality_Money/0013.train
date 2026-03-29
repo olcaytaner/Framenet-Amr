@@ -1,0 +1,22 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/bak" positionX="650" positionY="200"/>
+<Connection from="and" to="2/bak" with="op1"/>
+<Word name="imperative" positionX="550" positionY="300"/>
+<Connection from="2/bak" to="imperative" with="mode"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="2/bak" to="biz" with="ARG0"/>
+<Word name="1/hadi" positionX="750" positionY="300"/>
+<Connection from="2/bak" to="1/hadi" with="manner"/>
+<Word name="3/babalık" positionX="850" positionY="300"/>
+<Connection from="2/bak" to="3/babalık"/>
+<Word name="expressive" positionX="750" positionY="400"/>
+<Connection from="3/babalık" to="expressive" with="mode"/>
+<Word name="5/sökül" positionX="750" positionY="200"/>
+<Connection from="and" to="5/sökül" with="op2"/>
+<Connection from="5/sökül" to="imperative" with="mode"/>
+<Word name="sen" positionX="750" positionY="300"/>
+<Connection from="5/sökül" to="sen" with="ARG0"/>
+<Word name="6/para" positionX="850" positionY="300"/>
+<Connection from="5/sökül" to="6/para" with="ARG1"/>
+</Amr>

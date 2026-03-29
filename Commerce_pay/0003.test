@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/yatır" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/yatır" to="o" with="ARG0"/>
+<Word name="1/banka" positionX="750" positionY="200"/>
+<Connection from="5/yatır" to="1/banka" with="ARG2"/>
+<Word name="4/para" positionX="850" positionY="200"/>
+<Connection from="5/yatır" to="4/para" with="ARG1"/>
+<Word name="0.5" positionX="750" positionY="300"/>
+<Connection from="4/para" to="0.5" with="quant"/>
+<Word name="ikramiye" positionX="850" positionY="300"/>
+<Connection from="4/para" to="ikramiye" with="poss"/>
+</Amr>

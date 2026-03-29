@@ -1,0 +1,15 @@
+<Amr>
+<Word name="9/taban 10/yağla" positionX="750" positionY="100"/>
+<Word name="thing" positionX="650" positionY="200"/>
+<Connection from="9/taban 10/yağla" to="thing" with="domain"/>
+<Word name="iyi" positionX="550" positionY="300"/>
+<Connection from="thing" to="iyi" with="mod"/>
+<Word name="en" positionX="450" positionY="400"/>
+<Connection from="iyi" to="en" with="degree"/>
+<Word name="8/at" positionX="750" positionY="200"/>
+<Connection from="9/taban 10/yağla" to="8/at" with="prep-after"/>
+<Word name="and" positionX="650" positionY="300"/>
+<Connection from="8/at" to="and" with="ARG1"/>
+<Word name="6/tabanca" positionX="550" positionY="400"/>
+<Connection from="and" to="6/tabanca" with="op1"/>
+</Amr>

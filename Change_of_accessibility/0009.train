@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/izole 7/et" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="6/izole 7/et" to="onlar" with="ARG0"/>
+<Word name="5/trafo" positionX="750" positionY="200"/>
+<Connection from="6/izole 7/et" to="5/trafo" with="ARG1"/>
+<Word name="2/ihtimal " positionX="850" positionY="200"/>
+<Connection from="6/izole 7/et" to="2/ihtimal " with="cause"/>
+<Word name="2/kaçak" positionX="750" positionY="300"/>
+<Connection from="2/ihtimal " to="2/kaçak" with="mod"/>
+<Word name="1/elektrik" positionX="650" positionY="400"/>
+<Connection from="2/kaçak" to="1/elektrik" with="mod"/>
+</Amr>

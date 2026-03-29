@@ -1,0 +1,15 @@
+<Amr>
+<Word name="7/çak" positionX="750" positionY="100"/>
+<Word name="1/ay" positionX="650" positionY="200"/>
+<Connection from="7/çak" to="1/ay" with="mode expressive"/>
+<Word name="4/kadın" positionX="750" positionY="200"/>
+<Connection from="7/çak" to="4/kadın" with="ARG0"/>
+<Word name="3/bu" positionX="650" positionY="300"/>
+<Connection from="4/kadın" to="3/bu" with="mod"/>
+<Word name="5/ingilizce" positionX="850" positionY="200"/>
+<Connection from="7/çak" to="5/ingilizce" with="ARG1"/>
+<Word name="6/de" positionX="950" positionY="200"/>
+<Connection from="7/çak" to="6/de" with="mod"/>
+<Word name="amr-unknown" positionX="1050" positionY="200"/>
+<Connection from="7/çak" to="amr-unknown" with="plurality"/>
+</Amr>

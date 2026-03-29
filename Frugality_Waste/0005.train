@@ -1,0 +1,18 @@
+<Amr>
+<Word name="7/gâvur 8/et" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="7/gâvur 8/et" to="o" with="ARG0"/>
+<Word name="3/para" positionX="750" positionY="200"/>
+<Connection from="7/gâvur 8/et" to="3/para" with="ARG1"/>
+<Word name="2/kazan" positionX="650" positionY="300"/>
+<Connection from="3/para" to="2/kazan" with="ARG1-of"/>
+<Connection from="2/kazan" to="o" with="ARG0"/>
+<Word name="1/piyango" positionX="650" positionY="400"/>
+<Connection from="2/kazan" to="1/piyango" with="source"/>
+<Word name="temporal-quantity" positionX="850" positionY="200"/>
+<Connection from="7/gâvur 8/et" to="temporal-quantity" with="duration"/>
+<Word name="4/2" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="4/2" with="quant"/>
+<Word name="5/sene" positionX="850" positionY="300"/>
+<Connection from="temporal-quantity" to="5/sene" with="unit"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="3/şey" positionX="750" positionY="100"/>
+<Word name="7/deyim" positionX="650" positionY="200"/>
+<Connection from="3/şey" to="7/deyim" with="domain"/>
+<Word name="4/aklı 5/köşe 6/geç" positionX="550" positionY="300"/>
+<Connection from="7/deyim" to="4/aklı 5/köşe 6/geç" with="mod"/>
+<Word name="-polarity" positionX="450" positionY="400"/>
+<Connection from="4/aklı 5/köşe 6/geç" to="-polarity"/>
+<Word name="2/yaz" positionX="750" positionY="200"/>
+<Connection from="3/şey" to="2/yaz" with="mod"/>
+<Word name="1/bura" positionX="650" positionY="300"/>
+<Connection from="2/yaz" to="1/bura" with="location"/>
+</Amr>

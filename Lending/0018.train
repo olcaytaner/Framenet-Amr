@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/borç 4/kapat" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/borç 4/kapat" to="o" with="ARG0"/>
+<Word name="2/aylık" positionX="750" positionY="200"/>
+<Connection from="3/borç 4/kapat" to="2/aylık" with="instrument"/>
+<Word name="ordinal-entity" positionX="650" positionY="300"/>
+<Connection from="2/aylık" to="ordinal-entity" with="ord"/>
+<Word name="1" positionX="550" positionY="400"/>
+<Connection from="ordinal-entity" to="1" with="value"/>
+</Amr>

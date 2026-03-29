@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/can 7/yan" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/can 7/yan" to="o" with="ARG0"/>
+<Word name="4/değ" positionX="750" positionY="200"/>
+<Connection from="6/can 7/yan" to="4/değ" with="time"/>
+<Word name="1/eli" positionX="650" positionY="300"/>
+<Connection from="4/değ" to="1/eli" with="op1"/>
+<Word name="3/kenar" positionX="750" positionY="300"/>
+<Connection from="4/değ" to="3/kenar" with="ARG1"/>
+<Word name="2/tavan" positionX="650" positionY="400"/>
+<Connection from="3/kenar" to="2/tavan" with="mod"/>
+<Word name="5/çok" positionX="850" positionY="200"/>
+<Connection from="6/can 7/yan" to="5/çok" with="degree"/>
+</Amr>

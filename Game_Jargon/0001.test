@@ -1,0 +1,25 @@
+<Amr>
+<Word name="10/konuş" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="10/konuş" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="10/konuş" to="o" with="ARG0"/>
+<Word name="ben" positionX="850" positionY="200"/>
+<Connection from="10/konuş" to="ben" with="ARG1"/>
+<Word name="4/yen" positionX="950" positionY="200"/>
+<Connection from="10/konuş" to="4/yen" with="cause"/>
+<Word name="ben" positionX="850" positionY="300"/>
+<Connection from="4/yen" to="ben" with="ARG0"/>
+<Word name="o" positionX="950" positionY="300"/>
+<Connection from="4/yen" to="o" with="ARG1"/>
+<Word name="1/tavla" positionX="1050" positionY="300"/>
+<Connection from="4/yen" to="1/tavla" with="ARG2"/>
+<Word name="2/öyle 3/bir" positionX="1150" positionY="300"/>
+<Connection from="4/yen" to="2/öyle 3/bir" with="degree"/>
+<Word name="temporal-quantity" positionX="1050" positionY="200"/>
+<Connection from="10/konuş" to="temporal-quantity" with="duration"/>
+<Word name="7/iki" positionX="950" positionY="300"/>
+<Connection from="temporal-quantity" to="7/iki" with="quant"/>
+<Word name="8/saat" positionX="1050" positionY="300"/>
+<Connection from="temporal-quantity" to="8/saat" with="unit"/>
+</Amr>

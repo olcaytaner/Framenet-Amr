@@ -1,0 +1,16 @@
+<Amr>
+<Word name="5/kızdır" positionX="750" positionY="100"/>
+<Word name="imperative" positionX="650" positionY="200"/>
+<Connection from="5/kızdır" to="imperative" with="mode"/>
+<Word name="sen" positionX="750" positionY="200"/>
+<Connection from="5/kızdır" to="sen" with="ARG0"/>
+<Word name="4/yağ" positionX="850" positionY="200"/>
+<Connection from="5/kızdır" to="4/yağ" with="ARG1"/>
+<Word name="3/önce" positionX="950" positionY="200"/>
+<Connection from="5/kızdır" to="3/önce" with="time"/>
+<Word name="2/koy" positionX="850" positionY="300"/>
+<Connection from="3/önce" to="2/koy" with="op1"/>
+<Connection from="2/koy" to="sen" with="ARG0"/>
+<Word name="1/soğan" positionX="850" positionY="400"/>
+<Connection from="2/koy" to="1/soğan" with="ARG1"/>
+</Amr>

@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/dil 6/sok" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/dil 6/sok" to="o" with="ARG0"/>
+<Word name="1/kız" positionX="750" positionY="200"/>
+<Connection from="5/dil 6/sok" to="1/kız" with="ARG1"/>
+<Word name="2/resmen" positionX="850" positionY="200"/>
+<Connection from="5/dil 6/sok" to="2/resmen" with="mod"/>
+<Word name="temporal-quantity" positionX="950" positionY="200"/>
+<Connection from="5/dil 6/sok" to="temporal-quantity" with="duration"/>
+<Word name="gün" positionX="850" positionY="300"/>
+<Connection from="temporal-quantity" to="gün" with="unit"/>
+<Word name="tüm" positionX="950" positionY="300"/>
+<Connection from="temporal-quantity" to="tüm" with="quant"/>
+</Amr>

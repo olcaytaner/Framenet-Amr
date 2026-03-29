@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/takdir 7/et" positionX="750" positionY="100"/>
+<Word name="5/herkes" positionX="650" positionY="200"/>
+<Connection from="6/takdir 7/et" to="5/herkes" with="ARG0"/>
+<Word name="4/çaba" positionX="750" positionY="200"/>
+<Connection from="6/takdir 7/et" to="4/çaba" with="ARG1"/>
+<Word name="3/iç" positionX="650" positionY="300"/>
+<Connection from="4/çaba" to="3/iç" with="time"/>
+<Word name="2/süreç" positionX="550" positionY="400"/>
+<Connection from="3/iç" to="2/süreç" with="op1"/>
+<Word name="1/bu" positionX="450" positionY="500"/>
+<Connection from="2/süreç" to="1/bu" with="mod"/>
+</Amr>

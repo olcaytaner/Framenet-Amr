@@ -1,0 +1,17 @@
+<Amr>
+<Word name="6/dondur" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="6/dondur" to="ben" with="ARG0"/>
+<Word name="2/sebep" positionX="750" positionY="200"/>
+<Connection from="6/dondur" to="2/sebep" with="cause"/>
+<Word name="1/ailevi" positionX="650" positionY="300"/>
+<Connection from="2/sebep" to="1/ailevi" with="mod"/>
+<Word name="3/okul" positionX="850" positionY="200"/>
+<Connection from="6/dondur" to="3/okul" with="ARG1"/>
+<Word name="temporal-quantity" positionX="950" positionY="200"/>
+<Connection from="6/dondur" to="temporal-quantity" with="duration"/>
+<Word name="dönem" positionX="850" positionY="300"/>
+<Connection from="temporal-quantity" to="dönem" with="unit"/>
+<Word name="1" positionX="950" positionY="300"/>
+<Connection from="temporal-quantity" to="1" with="quant"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="9/git" positionX="650" positionY="200"/>
+<Connection from="and" to="9/git" with="op1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="9/git" to="biz" with="ARG0"/>
+<Word name="7/yemek 8/ye" positionX="650" positionY="300"/>
+<Connection from="9/git" to="7/yemek 8/ye" with="ARG4"/>
+</Amr>

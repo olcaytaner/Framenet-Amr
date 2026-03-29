@@ -1,0 +1,12 @@
+<Amr>
+<Word name="2/kalk" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="2/kalk" to="o" with="ARG0"/>
+<Word name="1/masa" positionX="750" positionY="200"/>
+<Connection from="2/kalk" to="1/masa" with="source"/>
+<Word name="5/oyna" positionX="850" positionY="200"/>
+<Connection from="2/kalk" to="5/oyna" with="cause"/>
+<Connection from="5/oyna" to="o" with="ARG0"/>
+<Word name="4/küçük" positionX="850" positionY="300"/>
+<Connection from="5/oyna" to="4/küçük" with="manner"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="7/para 8/yatır" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="7/para 8/yatır" to="ben" with="ARG0"/>
+<Word name="1/ garanti 2/ol" positionX="750" positionY="200"/>
+<Connection from="7/para 8/yatır" to="1/ garanti 2/ol" with="cause"/>
+</Amr>

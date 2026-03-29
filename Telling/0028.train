@@ -1,0 +1,18 @@
+<Amr>
+<Word name="6/kaydet" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/kaydet" to="o" with="ARG0"/>
+<Word name="mümkün" positionX="750" positionY="200"/>
+<Connection from="6/kaydet" to="mümkün" with="ARG1"/>
+<Word name="5/güven" positionX="650" positionY="300"/>
+<Connection from="mümkün" to="5/güven" with="ARG1"/>
+<Word name="-" positionX="550" positionY="400"/>
+<Connection from="5/güven" to="-" with="polarity"/>
+<Connection from="5/güven" to="o" with="ARG0"/>
+<Word name="artık" positionX="750" positionY="400"/>
+<Connection from="5/güven" to="artık" with="manner"/>
+<Word name="3/o" positionX="850" positionY="400"/>
+<Connection from="5/güven" to="3/o" with="ARG1"/>
+<Word name="4/asla" positionX="950" positionY="400"/>
+<Connection from="5/güven" to="4/asla" with="manner"/>
+</Amr>

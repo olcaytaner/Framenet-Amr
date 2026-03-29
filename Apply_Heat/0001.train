@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/ateş 6/vur" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/ateş 6/vur" to="o" with="ARG0"/>
+<Word name="3/üst" positionX="750" positionY="200"/>
+<Connection from="5/ateş 6/vur" to="3/üst" with="location"/>
+<Word name="2/ocak" positionX="650" positionY="300"/>
+<Connection from="3/üst" to="2/ocak" with="op1"/>
+<Word name="1/taş" positionX="550" positionY="400"/>
+<Connection from="2/ocak" to="1/taş" with="mod"/>
+<Word name="4/güveç" positionX="850" positionY="200"/>
+<Connection from="5/ateş 6/vur" to="4/güveç" with="ARG1"/>
+</Amr>

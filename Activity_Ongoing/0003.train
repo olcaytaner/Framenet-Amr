@@ -1,0 +1,10 @@
+<Amr>
+<Word name="10/devam 11/et" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="10/devam 11/et" to="o" with="ARG0"/>
+<Word name="4/koş" positionX="750" positionY="200"/>
+<Connection from="10/devam 11/et" to="4/koş" with="prep-while"/>
+<Connection from="4/koş" to="o" with="ARG0"/>
+<Word name="3/tahsil" positionX="750" positionY="300"/>
+<Connection from="4/koş" to="3/tahsil" with="ARG4"/>
+</Amr>

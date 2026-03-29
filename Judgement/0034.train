@@ -1,0 +1,5 @@
+<Amr>
+<Word name="yap" positionX="750" positionY="100"/>
+<Word name="4/telle 5/pullan" positionX="650" positionY="200"/>
+<Connection from="yap" to="4/telle 5/pullan"/>
+</Amr>

@@ -1,0 +1,17 @@
+<Amr>
+<Word name="5/haşla" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/haşla" to="o" with="ARG0"/>
+<Word name="temporal-quantity" positionX="750" positionY="200"/>
+<Connection from="5/haşla" to="temporal-quantity" with="duration"/>
+<Word name="sabah" positionX="650" positionY="300"/>
+<Connection from="temporal-quantity" to="sabah" with="dayperiod"/>
+<Word name="bu" positionX="550" positionY="400"/>
+<Connection from="sabah" to="bu" with="mod"/>
+<Word name="person" positionX="850" positionY="200"/>
+<Connection from="5/haşla" to="person" with="ARG1"/>
+<Word name="bütün" positionX="750" positionY="300"/>
+<Connection from="person" to="bütün" with="mod"/>
+<Word name="gecik" positionX="850" positionY="300"/>
+<Connection from="person" to="gecik" with="ARG0-of"/>
+</Amr>

@@ -1,0 +1,12 @@
+<Amr>
+<Word name="ora sen bura ben dolaş" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="ora sen bura ben dolaş" to="o" with="ARG0"/>
+<Word name="2/bit" positionX="750" positionY="200"/>
+<Connection from="ora sen bura ben dolaş" to="2/bit" with="time"/>
+<Word name="1/okul" positionX="650" positionY="300"/>
+<Connection from="2/bit" to="1/okul" with="ARG1"/>
+<Word name="4/dur" positionX="850" positionY="200"/>
+<Connection from="ora sen bura ben dolaş" to="4/dur" with="prep-without"/>
+<Connection from="4/dur" to="o" with="ARG0"/>
+</Amr>

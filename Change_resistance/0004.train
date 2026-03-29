@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/destekle" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="6/destekle" to="biz" with="ARG0"/>
+<Word name="3/dayan" positionX="750" positionY="200"/>
+<Connection from="6/destekle" to="3/dayan" with="cause"/>
+<Word name="imperative" positionX="650" positionY="300"/>
+<Connection from="3/dayan" to="imperative" with="mode"/>
+<Word name="1/ağaç" positionX="750" positionY="300"/>
+<Connection from="3/dayan" to="1/ağaç" with="ARG0"/>
+<Word name="2/rüzgar" positionX="850" positionY="300"/>
+<Connection from="3/dayan" to="2/rüzgar" with="ARG1"/>
+<Word name="5/tahta" positionX="850" positionY="200"/>
+<Connection from="6/destekle" to="5/tahta" with="instrument"/>
+</Amr>

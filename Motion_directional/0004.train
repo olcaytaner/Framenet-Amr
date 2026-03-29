@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/dön" positionX="750" positionY="100"/>
+<Word name="1/dişli" positionX="650" positionY="200"/>
+<Connection from="6/dön" to="1/dişli" with="ARG0"/>
+<Word name="4/katkı 5/bulun" positionX="550" positionY="300"/>
+<Connection from="1/dişli" to="4/katkı 5/bulun" with="prep-by"/>
+<Word name="onlar" positionX="450" positionY="400"/>
+<Connection from="4/katkı 5/bulun" to="onlar" with="ARG0"/>
+<Word name="kirli" positionX="550" positionY="400"/>
+<Connection from="4/katkı 5/bulun" to="kirli" with="ARG1"/>
+<Word name="hava" positionX="450" positionY="500"/>
+<Connection from="kirli" to="hava" with="poss"/>
+</Amr>

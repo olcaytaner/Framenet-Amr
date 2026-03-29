@@ -1,0 +1,7 @@
+<Amr>
+<Word name="6/anla" positionX="750" positionY="100"/>
+<Word name="1/sonunda" positionX="650" positionY="200"/>
+<Connection from="6/anla" to="1/sonunda" with="time "/>
+<Word name="2/herkes" positionX="750" positionY="200"/>
+<Connection from="6/anla" to="2/herkes" with="ARG0"/>
+</Amr>

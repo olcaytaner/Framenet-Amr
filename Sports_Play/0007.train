@@ -1,0 +1,29 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="7/konakla" positionX="650" positionY="200"/>
+<Connection from="and" to="7/konakla" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="7/konakla" to="o" with="ARG0"/>
+<Word name="rate-entity-91" positionX="650" positionY="300"/>
+<Connection from="7/konakla" to="rate-entity-91" with="frequency"/>
+<Word name="date-entity" positionX="550" positionY="400"/>
+<Connection from="rate-entity-91" to="date-entity" with="ARG4"/>
+<Word name="2/yaz" positionX="450" positionY="500"/>
+<Connection from="date-entity" to="2/yaz" with="season"/>
+<Word name="temporal-quantity" positionX="750" positionY="300"/>
+<Connection from="7/konakla" to="temporal-quantity" with="duration"/>
+<Word name="4/hafta" positionX="650" positionY="400"/>
+<Connection from="temporal-quantity" to="4/hafta" with="unit"/>
+<Word name="3/birkaç" positionX="550" positionY="500"/>
+<Connection from="4/hafta" to="3/birkaç" with="mod"/>
+<Word name="6/sahil" positionX="850" positionY="300"/>
+<Connection from="7/konakla" to="6/sahil" with="location"/>
+<Word name="5/güney" positionX="750" positionY="400"/>
+<Connection from="6/sahil" to="5/güney" with="mod"/>
+<Word name="11/yüz" positionX="750" positionY="200"/>
+<Connection from="and" to="11/yüz" with="op2"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="11/yüz" to="ben" with="ARG0"/>
+<Word name="9/bol 10/bol" positionX="750" positionY="300"/>
+<Connection from="11/yüz" to="9/bol 10/bol" with="manner"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/mahrum 7/et" positionX="750" positionY="100"/>
+<Word name="5/ihtiyaç" positionX="650" positionY="200"/>
+<Connection from="6/mahrum 7/et" to="5/ihtiyaç" with="ARG1"/>
+<Word name="4/insani" positionX="550" positionY="300"/>
+<Connection from="5/ihtiyaç" to="4/insani" with="mod"/>
+<Word name="1/mülteci" positionX="750" positionY="200"/>
+<Connection from="6/mahrum 7/et" to="1/mülteci" with="ARG2"/>
+<Word name="3/kamp" positionX="850" positionY="200"/>
+<Connection from="6/mahrum 7/et" to="3/kamp" with="location"/>
+<Word name="2/bu" positionX="750" positionY="300"/>
+<Connection from="3/kamp" to="2/bu" with="mod"/>
+</Amr>

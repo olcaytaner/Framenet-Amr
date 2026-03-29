@@ -1,0 +1,25 @@
+<Amr>
+<Word name="14/hesap 15/et" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="14/hesap 15/et" to="ben" with="ARG0"/>
+<Word name="10/var" positionX="750" positionY="200"/>
+<Connection from="14/hesap 15/et" to="10/var" with="ARG1"/>
+<Word name="amr-unkown" positionX="650" positionY="300"/>
+<Connection from="10/var" to="amr-unkown" with="polarity"/>
+<Word name="8/takaza" positionX="750" positionY="300"/>
+<Connection from="10/var" to="8/takaza" with="ARG1"/>
+<Word name="6/alt" positionX="850" positionY="300"/>
+<Connection from="10/var" to="6/alt" with="location"/>
+<Word name="thing" positionX="750" positionY="400"/>
+<Connection from="6/alt" to="thing" with="poss"/>
+<Word name="bu" positionX="650" positionY="500"/>
+<Connection from="thing" to="bu" with="mod"/>
+<Word name="bütün" positionX="750" positionY="500"/>
+<Connection from="thing" to="bütün" with="mod"/>
+<Word name="5/söyle" positionX="850" positionY="500"/>
+<Connection from="thing" to="5/söyle" with="ARG1-of"/>
+<Word name="o" positionX="750" positionY="600"/>
+<Connection from="5/söyle" to="o" with="ARG0"/>
+<Word name="13/iyice" positionX="850" positionY="200"/>
+<Connection from="14/hesap 15/et" to="13/iyice" with="manner"/>
+</Amr>

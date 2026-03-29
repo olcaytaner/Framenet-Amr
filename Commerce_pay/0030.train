@@ -1,0 +1,13 @@
+<Amr>
+<Word name="12/iste" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="12/iste" to="onlar" with="ARG0"/>
+<Word name="9/kese 10/ağız 11/aç" positionX="750" positionY="200"/>
+<Connection from="12/iste" to="9/kese 10/ağız 11/aç" with="ARG1"/>
+<Connection from="9/kese 10/ağız 11/aç" to="onlar" with="ARG0"/>
+<Word name="al" positionX="750" positionY="300"/>
+<Connection from="9/kese 10/ağız 11/aç" to="al" with="ARG1"/>
+<Connection from="al" to="onlar" with="ARG0"/>
+<Word name="davetiye" positionX="750" positionY="400"/>
+<Connection from="al" to="davetiye" with="ARG1"/>
+</Amr>

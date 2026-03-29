@@ -1,0 +1,16 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="karşılaştır" positionX="650" positionY="200"/>
+<Connection from="and" to="karşılaştır" with="op1"/>
+<Word name="9/niyet 10/yok" positionX="550" positionY="300"/>
+<Connection from="karşılaştır" to="9/niyet 10/yok"/>
+<Word name="o" positionX="450" positionY="400"/>
+<Connection from="9/niyet 10/yok" to="o" with="ARG0"/>
+<Word name="de" positionX="550" positionY="400"/>
+<Connection from="9/niyet 10/yok" to="de" with="ARG1"/>
+<Connection from="de" to="o" with="ARG0"/>
+<Word name="hayır" positionX="550" positionY="500"/>
+<Connection from="de" to="hayır" with="ARG1"/>
+<Word name="de" positionX="650" positionY="400"/>
+<Connection from="9/niyet 10/yok" to="de" with="manner"/>
+</Amr>

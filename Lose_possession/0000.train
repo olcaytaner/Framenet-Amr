@@ -1,0 +1,20 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="mümkün " positionX="650" positionY="200"/>
+<Connection from="and" to="mümkün " with="op1"/>
+<Word name="2/ulaş" positionX="550" positionY="300"/>
+<Connection from="mümkün " to="2/ulaş" with="ARG1"/>
+<Word name="ben" positionX="450" positionY="400"/>
+<Connection from="2/ulaş" to="ben" with="ARG0"/>
+<Word name="1/o" positionX="550" positionY="400"/>
+<Connection from="2/ulaş" to="1/o" with="ARG1"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="mümkün " to="-" with="polarity"/>
+<Word name="mümkün" positionX="750" positionY="200"/>
+<Connection from="and" to="mümkün" with="op2"/>
+<Word name="4/iz 5/kaybet" positionX="650" positionY="300"/>
+<Connection from="mümkün" to="4/iz 5/kaybet" with="ARG1"/>
+<Connection from="4/iz 5/kaybet" to="ben" with="ARG0"/>
+<Word name="o" positionX="650" positionY="400"/>
+<Connection from="4/iz 5/kaybet" to="o" with="ARG1"/>
+</Amr>

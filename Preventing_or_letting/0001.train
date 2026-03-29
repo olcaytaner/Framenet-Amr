@@ -1,0 +1,13 @@
+<Amr>
+<Word name="7/ağız 8/bağ 9/yap" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="7/ağız 8/bağ 9/yap" to="biz" with="ARG0"/>
+<Word name="2/çık" positionX="750" positionY="200"/>
+<Connection from="7/ağız 8/bağ 9/yap" to="2/çık" with="cause"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="2/çık" to="-" with="polarity"/>
+<Word name="1/halat" positionX="750" positionY="300"/>
+<Connection from="2/çık" to="1/halat" with="ARG0"/>
+<Word name="4/sıkı" positionX="850" positionY="200"/>
+<Connection from="7/ağız 8/bağ 9/yap" to="4/sıkı" with="manner"/>
+</Amr>

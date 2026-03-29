@@ -1,0 +1,9 @@
+<Amr>
+<Word name="7/saha 8/çık" positionX="750" positionY="100"/>
+<Word name="1/milli 2/takım" positionX="650" positionY="200"/>
+<Connection from="7/saha 8/çık" to="1/milli 2/takım" with="ARG0"/>
+<Word name="date-entity" positionX="750" positionY="200"/>
+<Connection from="7/saha 8/çık" to="date-entity" with="date"/>
+<Word name="3/salı" positionX="650" positionY="300"/>
+<Connection from="date-entity" to="3/salı" with="weekday"/>
+</Amr>

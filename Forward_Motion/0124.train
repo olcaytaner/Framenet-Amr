@@ -1,0 +1,14 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/geç 4/kal" positionX="650" positionY="200"/>
+<Connection from="and" to="3/geç 4/kal" with="op1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="3/geç 4/kal" to="biz" with="ARG0"/>
+<Word name="expressive" positionX="650" positionY="300"/>
+<Connection from="3/geç 4/kal" to="expressive" with="mode"/>
+<Word name="hadi" positionX="550" positionY="400"/>
+<Connection from="expressive" to="hadi" with="value"/>
+<Word name="6/yürüyüş 7/geç" positionX="750" positionY="200"/>
+<Connection from="and" to="6/yürüyüş 7/geç" with="op2"/>
+<Connection from="6/yürüyüş 7/geç" to="biz" with="ARG0"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/alıcı 5/göz 6/bak" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="4/alıcı 5/göz 6/bak" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="4/alıcı 5/göz 6/bak" to="o" with="ARG0"/>
+<Word name="2/kadar" positionX="850" positionY="200"/>
+<Connection from="4/alıcı 5/göz 6/bak" to="2/kadar" with="time"/>
+<Word name="1/şimdi" positionX="750" positionY="300"/>
+<Connection from="2/kadar" to="1/şimdi" with="op1"/>
+<Word name="3/pek" positionX="950" positionY="200"/>
+<Connection from="4/alıcı 5/göz 6/bak" to="3/pek" with="manner"/>
+</Amr>

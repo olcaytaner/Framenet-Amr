@@ -1,0 +1,12 @@
+<Amr>
+<Word name="6/vakit 7/kazan" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/vakit 7/kazan" to="o" with="ARG0"/>
+<Word name="3/laf 4/tut" positionX="750" positionY="200"/>
+<Connection from="6/vakit 7/kazan" to="3/laf 4/tut" with="prep-by"/>
+<Connection from="3/laf 4/tut" to="o" with="ARG0"/>
+<Word name="2/taraf" positionX="750" positionY="300"/>
+<Connection from="3/laf 4/tut" to="2/taraf" with="ARG1"/>
+<Word name="1/karşı" positionX="650" positionY="400"/>
+<Connection from="2/taraf" to="1/karşı" with="mod"/>
+</Amr>

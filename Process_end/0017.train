@@ -1,0 +1,5 @@
+<Amr>
+<Word name="2/zaman 3/dol" positionX="750" positionY="100"/>
+<Word name="sınav" positionX="650" positionY="200"/>
+<Connection from="2/zaman 3/dol" to="sınav" with="ARG1"/>
+</Amr>

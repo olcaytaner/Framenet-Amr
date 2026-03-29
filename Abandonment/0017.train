@@ -1,0 +1,26 @@
+<Amr>
+<Word name="9/bırak" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="9/bırak" to="ben" with="ARG0"/>
+<Word name="7/araba" positionX="750" positionY="200"/>
+<Connection from="9/bırak" to="7/araba" with="ARG1"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="7/araba" to="ben" with="poss"/>
+<Word name="8/o" positionX="850" positionY="200"/>
+<Connection from="9/bırak" to="8/o" with="ARG2"/>
+<Word name="4/söyle" positionX="950" positionY="200"/>
+<Connection from="9/bırak" to="4/söyle" with="concession"/>
+<Word name="2/iş 3/yara" positionX="850" positionY="300"/>
+<Connection from="4/söyle" to="2/iş 3/yara" with="ARG1"/>
+<Word name="-" positionX="750" positionY="400"/>
+<Connection from="2/iş 3/yara" to="-" with="polarity"/>
+<Word name="o" positionX="850" positionY="400"/>
+<Connection from="2/iş 3/yara" to="o" with="ARG0"/>
+<Word name="1/orada" positionX="950" positionY="400"/>
+<Connection from="2/iş 3/yara" to="1/orada" with="location"/>
+<Word name="5/de" positionX="950" positionY="300"/>
+<Connection from="4/söyle" to="5/de" with="mod"/>
+<Word name="6/git" positionX="1050" positionY="200"/>
+<Connection from="9/bırak" to="6/git" with="prep-while"/>
+<Connection from="6/git" to="o" with="ARG0"/>
+</Amr>

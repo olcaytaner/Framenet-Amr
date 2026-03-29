@@ -1,0 +1,27 @@
+<Amr>
+<Word name="14/avuç 15/aç" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="14/avuç 15/aç" to="onlar" with="ARG0"/>
+<Word name="-" positionX="750" positionY="200"/>
+<Connection from="14/avuç 15/aç" to="-" with="polarity"/>
+<Word name="12/kifayet 13/et" positionX="850" positionY="200"/>
+<Connection from="14/avuç 15/aç" to="12/kifayet 13/et" with="condition"/>
+<Word name="9/kese 10/ağız 11/aç" positionX="750" positionY="300"/>
+<Connection from="12/kifayet 13/et" to="9/kese 10/ağız 11/aç" with="ARG0"/>
+<Word name="mümkün" positionX="650" positionY="400"/>
+<Connection from="9/kese 10/ağız 11/aç" to="mümkün" with="cause"/>
+<Word name="7/al" positionX="550" positionY="500"/>
+<Connection from="mümkün" to="7/al" with="ARG1"/>
+<Word name="6/davetiye" positionX="450" positionY="600"/>
+<Connection from="7/al" to="6/davetiye" with="ARG1"/>
+<Word name="4/parti" positionX="350" positionY="700"/>
+<Connection from="6/davetiye" to="4/parti" with="mod"/>
+<Word name="and" positionX="250" positionY="800"/>
+<Connection from="4/parti" to="and" with="mod"/>
+<Word name="1/balo" positionX="150" positionY="900"/>
+<Connection from="and" to="1/balo" with="op1"/>
+<Word name="2/kokteyl" positionX="250" positionY="900"/>
+<Connection from="and" to="2/kokteyl" with="op2"/>
+<Word name="1" positionX="450" positionY="700"/>
+<Connection from="6/davetiye" to="1" with="quant"/>
+</Amr>

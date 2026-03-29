@@ -1,0 +1,15 @@
+<Amr>
+<Word name="8/gerek" positionX="750" positionY="100"/>
+<Word name="6/el 7/çık" positionX="650" positionY="200"/>
+<Connection from="8/gerek" to="6/el 7/çık" with="ARG0"/>
+<Word name="yok pahası" positionX="550" positionY="300"/>
+<Connection from="6/el 7/çık" to="yok pahası" with="manner "/>
+<Word name="kısım" positionX="650" positionY="300"/>
+<Connection from="6/el 7/çık" to="kısım" with="ARG1"/>
+<Word name="quant" positionX="550" positionY="400"/>
+<Connection from="kısım" to="quant" with="1 "/>
+<Word name="thing" positionX="650" positionY="400"/>
+<Connection from="kısım" to="thing" with="poss"/>
+<Word name="eski" positionX="550" positionY="500"/>
+<Connection from="thing" to="eski" with="mod"/>
+</Amr>

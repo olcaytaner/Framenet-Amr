@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/ver" positionX="750" positionY="100"/>
+<Word name="2/kupon" positionX="650" positionY="200"/>
+<Connection from="5/ver" to="2/kupon" with="ARG0"/>
+<Word name="1/oyna" positionX="550" positionY="300"/>
+<Connection from="2/kupon" to="1/oyna" with="ARG1-of"/>
+<Word name="ben" positionX="450" positionY="400"/>
+<Connection from="1/oyna" to="ben" with="ARG0"/>
+<Word name="3/bir" positionX="750" positionY="200"/>
+<Connection from="5/ver" to="3/bir" with="ARG2"/>
+<Word name="4/bin" positionX="850" positionY="200"/>
+<Connection from="5/ver" to="4/bin" with="ARG1"/>
+</Amr>

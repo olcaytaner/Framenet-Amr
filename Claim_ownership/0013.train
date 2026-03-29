@@ -1,0 +1,13 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/yer 4/gök 5/tut" positionX="650" positionY="200"/>
+<Connection from="and" to="3/yer 4/gök 5/tut" with="op1"/>
+<Word name="1/firavun" positionX="550" positionY="300"/>
+<Connection from="3/yer 4/gök 5/tut" to="1/firavun" with="ARG0"/>
+<Word name="8/hükmet" positionX="750" positionY="200"/>
+<Connection from="and" to="8/hükmet" with="op2"/>
+<Word name="onlar" positionX="650" positionY="300"/>
+<Connection from="8/hükmet" to="onlar" with="ARG0"/>
+<Word name="7/herkes" positionX="750" positionY="300"/>
+<Connection from="8/hükmet" to="7/herkes" with="ARG1"/>
+</Amr>

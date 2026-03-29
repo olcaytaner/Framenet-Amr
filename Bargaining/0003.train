@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/kapı 4/aç" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/kapı 4/aç" to="o" with="ARG0"/>
+<Word name="monetary-quantity" positionX="750" positionY="200"/>
+<Connection from="3/kapı 4/aç" to="monetary-quantity" with="ARG1"/>
+<Word name="1/500" positionX="650" positionY="300"/>
+<Connection from="monetary-quantity" to="1/500" with="quant"/>
+<Word name="2/lira" positionX="750" positionY="300"/>
+<Connection from="monetary-quantity" to="2/lira" with="unit"/>
+</Amr>

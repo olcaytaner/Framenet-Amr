@@ -1,0 +1,11 @@
+<Amr>
+<Word name="6/hareket 7/geç" positionX="750" positionY="100"/>
+<Word name="5/sınıf" positionX="650" positionY="200"/>
+<Connection from="6/hareket 7/geç" to="5/sınıf" with="ARG0"/>
+<Word name="4/bütün" positionX="550" positionY="300"/>
+<Connection from="5/sınıf" to="4/bütün" with="mod"/>
+<Word name="2/tören" positionX="750" positionY="200"/>
+<Connection from="6/hareket 7/geç" to="2/tören" with="cayse"/>
+<Word name="1/bayram" positionX="650" positionY="300"/>
+<Connection from="2/tören" to="1/bayram" with="mod"/>
+</Amr>

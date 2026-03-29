@@ -1,0 +1,17 @@
+<Amr>
+<Word name="7/kalkış" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="7/kalkış" to="onlar" with="ARG0"/>
+<Word name="6/devrim" positionX="750" positionY="200"/>
+<Connection from="7/kalkış" to="6/devrim:ARG1 "/>
+<Word name="4/ol" positionX="650" positionY="300"/>
+<Connection from="6/devrim" to="4/ol" with="ARG1-of"/>
+<Word name="-" positionX="550" positionY="400"/>
+<Connection from="4/ol" to="-" with="polarity"/>
+<Word name="3/aldan" positionX="850" positionY="200"/>
+<Connection from="7/kalkış" to="3/aldan" with="prep-after"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="3/aldan" to="o" with="ARG0"/>
+<Word name="2/fikir" positionX="850" positionY="300"/>
+<Connection from="3/aldan" to="2/fikir" with="ARG1"/>
+</Amr>

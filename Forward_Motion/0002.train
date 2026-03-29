@@ -1,0 +1,27 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/kap" positionX="650" positionY="200"/>
+<Connection from="and" to="4/kap" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="4/kap" to="o" with="ARG0"/>
+<Word name="1/bilet" positionX="650" positionY="300"/>
+<Connection from="4/kap" to="1/bilet" with="ARG1"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="1/bilet" to="o" with="poss"/>
+<Word name="be-located-at-91" positionX="650" positionY="400"/>
+<Connection from="1/bilet" to="be-located-at-91" with="ARG1-of"/>
+<Word name="2/el" positionX="550" positionY="500"/>
+<Connection from="be-located-at-91" to="2/el" with="ARG2"/>
+<Word name="2/memur" positionX="450" positionY="600"/>
+<Connection from="2/el" to="2/memur" with="poss"/>
+<Word name="9/kaç" positionX="750" positionY="200"/>
+<Connection from="and" to="9/kaç" with="op2"/>
+<Connection from="9/kaç" to="o" with="ARG0"/>
+<Word name="7/yakalan" positionX="750" positionY="300"/>
+<Connection from="9/kaç" to="7/yakalan" with="cause"/>
+<Word name="-" positionX="650" positionY="400"/>
+<Connection from="7/yakalan" to="-" with="polarity"/>
+<Connection from="7/yakalan" to="o" with="ARG0"/>
+<Word name="6/gişe" positionX="850" positionY="400"/>
+<Connection from="7/yakalan" to="6/gişe" with="location"/>
+</Amr>

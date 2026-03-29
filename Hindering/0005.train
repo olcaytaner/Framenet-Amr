@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/çomak 6/sok" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="5/çomak 6/sok" to="onlar" with="ARG0"/>
+<Word name="amr-unknown" positionX="750" positionY="200"/>
+<Connection from="5/çomak 6/sok" to="amr-unknown" with="cause"/>
+<Word name="2/ikide 3/bir" positionX="850" positionY="200"/>
+<Connection from="5/çomak 6/sok" to="2/ikide 3/bir" with="frequency"/>
+</Amr>

@@ -1,0 +1,16 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/kıpırdan" positionX="650" positionY="200"/>
+<Connection from="and" to="2/kıpırdan" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="2/kıpırdan" to="o" with="ARG0"/>
+<Word name="1/tedirginlik" positionX="650" positionY="300"/>
+<Connection from="2/kıpırdan" to="1/tedirginlik" with="manner"/>
+<Word name="mümkün" positionX="750" positionY="200"/>
+<Connection from="and" to="mümkün" with="op1"/>
+<Word name="4/sakinleş" positionX="650" positionY="300"/>
+<Connection from="mümkün" to="4/sakinleş" with="ARG1"/>
+<Connection from="4/sakinleş" to="o" with="ARG0"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="mümkün" to="-" with="polarity"/>
+</Amr>

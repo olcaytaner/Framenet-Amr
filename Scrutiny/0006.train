@@ -1,0 +1,23 @@
+<Amr>
+<Word name="10/süzgeç 11/geçir" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="10/süzgeç 11/geçir" to="and" with="ARG0"/>
+<Word name="4/hanım" positionX="550" positionY="300"/>
+<Connection from="and" to="4/hanım" with="op2"/>
+<Word name="2/şair" positionX="650" positionY="300"/>
+<Connection from="and" to="2/şair" with="op1"/>
+<Word name="1/genç" positionX="550" positionY="400"/>
+<Connection from="2/şair" to="1/genç" with="mod"/>
+<Word name="6/an" positionX="750" positionY="200"/>
+<Connection from="10/süzgeç 11/geçir" to="6/an" with="time"/>
+<Word name="ordinal-entity" positionX="650" positionY="300"/>
+<Connection from="6/an" to="ordinal-entity" with="ord"/>
+<Word name="1" positionX="550" positionY="400"/>
+<Connection from="ordinal-entity" to="1" with="value"/>
+<Word name="7/birbirleri" positionX="850" positionY="200"/>
+<Connection from="10/süzgeç 11/geçir" to="7/birbirleri" with="ARG1"/>
+<Word name="onlar" positionX="750" positionY="300"/>
+<Connection from="7/birbirleri" to="onlar" with="poss"/>
+<Word name="8/tepe 9/ayak" positionX="950" positionY="200"/>
+<Connection from="10/süzgeç 11/geçir" to="8/tepe 9/ayak" with="manner"/>
+</Amr>

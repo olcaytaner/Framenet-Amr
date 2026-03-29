@@ -1,0 +1,15 @@
+<Amr>
+<Word name="11/sermaye 12/doğrult" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="11/sermaye 12/doğrult" to="o" with="ARG0"/>
+<Word name="2/kop" positionX="750" positionY="200"/>
+<Connection from="11/sermaye 12/doğrult" to="2/kop" with="prep-after"/>
+<Word name="1/köy" positionX="650" positionY="300"/>
+<Connection from="2/kop" to="1/köy" with="ARG2"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="2/kop" to="o" with="ARG1"/>
+<Word name="6/ol" positionX="850" positionY="200"/>
+<Connection from="11/sermaye 12/doğrult" to="6/ol" with="prep-after"/>
+<Word name="4/yabancı 5/işçi" positionX="750" positionY="300"/>
+<Connection from="6/ol" to="4/yabancı 5/işçi" with="ARG1"/>
+</Amr>

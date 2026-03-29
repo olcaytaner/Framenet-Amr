@@ -1,0 +1,25 @@
+<Amr>
+<Word name="9/şike 10/yap" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="9/şike 10/yap" to="o" with="ARG0"/>
+<Word name="3/takım" positionX="750" positionY="200"/>
+<Connection from="9/şike 10/yap" to="3/takım" with="ARG0"/>
+<Word name="and" positionX="650" positionY="300"/>
+<Connection from="3/takım" to="and" with="mod"/>
+<Word name="1/mor" positionX="550" positionY="400"/>
+<Connection from="and" to="1/mor" with="op1"/>
+<Word name="2/sarı" positionX="650" positionY="400"/>
+<Connection from="and" to="2/sarı" with="op2"/>
+<Word name="6/düşün" positionX="850" positionY="200"/>
+<Connection from="9/şike 10/yap" to="6/düşün" with="prep-by"/>
+<Connection from="6/düşün" to="o" with="ARG0"/>
+<Word name="4/orta 5/çık" positionX="850" positionY="300"/>
+<Connection from="6/düşün" to="4/orta 5/çık" with="ARG1"/>
+<Word name="-" positionX="750" positionY="400"/>
+<Connection from="4/orta 5/çık" to="-" with="polarity"/>
+<Connection from="4/orta 5/çık" to="o" with="ARG0"/>
+<Word name="8/maç" positionX="950" positionY="200"/>
+<Connection from="9/şike 10/yap" to="8/maç" with="location"/>
+<Word name="7/bu" positionX="850" positionY="300"/>
+<Connection from="8/maç" to="7/bu" with="mod"/>
+</Amr>

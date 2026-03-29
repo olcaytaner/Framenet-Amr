@@ -1,0 +1,12 @@
+<Amr>
+<Word name="3/kaygı 4/ver" positionX="750" positionY="100"/>
+<Word name="radikallik" positionX="650" positionY="200"/>
+<Connection from="3/kaygı 4/ver" to="radikallik" with="ARG0"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="radikallik" to="o" with="poss"/>
+<Word name="person" positionX="750" positionY="200"/>
+<Connection from="3/kaygı 4/ver" to="person" with="ARG1"/>
+<Word name="2/etraf" positionX="650" positionY="300"/>
+<Connection from="person" to="2/etraf" with="location"/>
+<Connection from="2/etraf" to="o" with="poss"/>
+</Amr>

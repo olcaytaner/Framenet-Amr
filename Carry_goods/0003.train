@@ -1,0 +1,13 @@
+<Amr>
+<Word name="öner" positionX="750" positionY="100"/>
+<Word name="4/el 5/alt 6/ol" positionX="650" positionY="200"/>
+<Connection from="öner" to="4/el 5/alt 6/ol" with="ARG1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="4/el 5/alt 6/ol" to="o" with="ARG0"/>
+<Word name="belge" positionX="650" positionY="300"/>
+<Connection from="4/el 5/alt 6/ol" to="belge" with="ARG1"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="belge" to="o" with="poss"/>
+<Word name="bütün" positionX="650" positionY="400"/>
+<Connection from="belge" to="bütün" with="mod"/>
+</Amr>

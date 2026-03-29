@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/alıkoy" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="5/alıkoy" to="onlar" with="ARG0"/>
+<Word name="1/asker" positionX="750" positionY="200"/>
+<Connection from="5/alıkoy" to="1/asker" with="ARG1"/>
+<Word name="temporal-quantity" positionX="850" positionY="200"/>
+<Connection from="5/alıkoy" to="temporal-quantity" with="duration"/>
+<Word name="2/3" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="2/3" with="quant"/>
+<Word name="3/ay" positionX="850" positionY="300"/>
+<Connection from="temporal-quantity" to="3/ay" with="unit"/>
+</Amr>

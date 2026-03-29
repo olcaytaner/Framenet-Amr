@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/yan" positionX="750" positionY="100"/>
+<Word name="1/deri" positionX="650" positionY="200"/>
+<Connection from="5/yan" to="1/deri" with="ARG1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/deri" to="o" with="poss"/>
+<Word name="3/güneş 4/alt" positionX="750" positionY="200"/>
+<Connection from="5/yan" to="3/güneş 4/alt" with="location "/>
+<Word name="2/kızgın" positionX="650" positionY="300"/>
+<Connection from="3/güneş 4/alt" to="2/kızgın" with="mod"/>
+</Amr>

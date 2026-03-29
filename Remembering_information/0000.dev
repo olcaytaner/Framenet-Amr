@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/yâd 5/et" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="4/yâd 5/et" to="biz" with="ARG0"/>
+<Word name="3/gün" positionX="750" positionY="200"/>
+<Connection from="4/yâd 5/et" to="3/gün" with="ARG1"/>
+<Word name="2/eski" positionX="650" positionY="300"/>
+<Connection from="3/gün" to="2/eski" with="mod"/>
+<Word name="1/otur" positionX="850" positionY="200"/>
+<Connection from="4/yâd 5/et" to="1/otur" with="prep-after"/>
+</Amr>

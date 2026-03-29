@@ -1,0 +1,13 @@
+<Amr>
+<Word name="7/ambargo 8/koy" positionX="750" positionY="100"/>
+<Word name="4/hükümet" positionX="650" positionY="200"/>
+<Connection from="7/ambargo 8/koy" to="4/hükümet" with="ARG0"/>
+<Word name="6/gemi" positionX="750" positionY="200"/>
+<Connection from="7/ambargo 8/koy" to="6/gemi" with="ARG1"/>
+<Word name="5/boğaz" positionX="650" positionY="300"/>
+<Connection from="6/gemi" to="5/boğaz" with="location"/>
+<Word name="2/gerginlik" positionX="850" positionY="200"/>
+<Connection from="7/ambargo 8/koy" to="2/gerginlik" with="cause"/>
+<Word name="1/siyasi" positionX="750" positionY="300"/>
+<Connection from="2/gerginlik" to="1/siyasi" with="mod"/>
+</Amr>

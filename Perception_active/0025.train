@@ -1,0 +1,9 @@
+<Amr>
+<Word name="ol" positionX="750" positionY="100"/>
+<Word name="amr-unknown" positionX="650" positionY="200"/>
+<Connection from="ol" to="amr-unknown" with="ARG0"/>
+<Word name="2/öküz 3/gibi 4/bak" positionX="750" positionY="200"/>
+<Connection from="ol" to="2/öküz 3/gibi 4/bak" with="ARG1"/>
+<Word name="sen" positionX="650" positionY="300"/>
+<Connection from="2/öküz 3/gibi 4/bak" to="sen" with="ARG0"/>
+</Amr>

@@ -1,0 +1,20 @@
+<Amr>
+<Word name="8/fırınla" positionX="750" positionY="100"/>
+<Word name="1/kadın" positionX="650" positionY="200"/>
+<Connection from="8/fırınla" to="1/kadın" with="ARG0"/>
+<Word name="3/tavuk" positionX="750" positionY="200"/>
+<Connection from="8/fırınla" to="3/tavuk" with="ARG1"/>
+<Word name="temporal-quantity" positionX="850" positionY="200"/>
+<Connection from="8/fırınla" to="temporal-quantity" with="duration"/>
+<Word name="2" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="2" with="quant"/>
+<Word name="7/saat" positionX="850" positionY="300"/>
+<Connection from="temporal-quantity" to="7/saat" with="unit"/>
+<Word name="5/sonra" positionX="950" positionY="200"/>
+<Connection from="8/fırınla" to="5/sonra" with="time"/>
+<Word name="4/terbiyele" positionX="850" positionY="300"/>
+<Connection from="5/sonra" to="4/terbiyele" with="op1"/>
+<Word name="o" positionX="750" positionY="400"/>
+<Connection from="4/terbiyele" to="o" with="ARG0"/>
+<Connection from="4/terbiyele" to="3/tavuk" with="ARG1"/>
+</Amr>

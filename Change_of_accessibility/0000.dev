@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/vatandaşlık 5/çık" positionX="750" positionY="100"/>
+<Word name="1/devlet" positionX="650" positionY="200"/>
+<Connection from="4/vatandaşlık 5/çık" to="1/devlet" with="ARG0"/>
+<Word name="person" positionX="750" positionY="200"/>
+<Connection from="4/vatandaşlık 5/çık" to="person" with="ARG1"/>
+<Word name="2/iltica 3/et" positionX="650" positionY="300"/>
+<Connection from="person" to="2/iltica 3/et" with="ARG0-of"/>
+</Amr>

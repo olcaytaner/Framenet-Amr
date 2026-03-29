@@ -1,0 +1,15 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="6/seç" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="6/seç" with="ARG1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="6/seç" to="-" with="polarity"/>
+<Word name="person" positionX="650" positionY="300"/>
+<Connection from="6/seç" to="person" with="ARG0"/>
+<Word name="name" positionX="550" positionY="400"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/Behlül" positionX="450" positionY="500"/>
+<Connection from="name" to="1/Behlül" with="op1"/>
+<Word name="-" positionX="650" positionY="400"/>
+<Connection from="person" to="-" with="wiki"/>
+</Amr>

@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/yatış" positionX="750" positionY="100"/>
+<Word name="1/kargaşa" positionX="650" positionY="200"/>
+<Connection from="4/yatış" to="1/kargaşa" with="ARG1"/>
+<Word name="3/ölçü" positionX="750" positionY="200"/>
+<Connection from="4/yatış" to="3/ölçü" with="mod"/>
+<Word name="2/büyük" positionX="650" positionY="300"/>
+<Connection from="3/ölçü" to="2/büyük" with="degree"/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/ay" positionX="750" positionY="100"/>
+<Word name="1/matmazel" positionX="650" positionY="200"/>
+<Connection from="4/ay" to="1/matmazel" with="ARG0"/>
+<Word name="2/olay" positionX="750" positionY="200"/>
+<Connection from="4/ay" to="2/olay" with="ARG1"/>
+<Word name="önce" positionX="850" positionY="200"/>
+<Connection from="4/ay" to="önce" with="time"/>
+<Word name="şimdi" positionX="750" positionY="300"/>
+<Connection from="önce" to="şimdi" with="op1"/>
+</Amr>

@@ -1,0 +1,19 @@
+<Amr>
+<Word name="10/gel" positionX="750" positionY="100"/>
+<Word name="9/zaman" positionX="650" positionY="200"/>
+<Connection from="10/gel" to="9/zaman" with="ARG0"/>
+<Word name="8/ser" positionX="550" positionY="300"/>
+<Connection from="9/zaman" to="8/ser"/>
+<Word name="leş" positionX="450" positionY="400"/>
+<Connection from="8/ser" to="leş" with="ARG1"/>
+<Word name="onlar" positionX="350" positionY="500"/>
+<Connection from="leş" to="onlar" with="poss"/>
+<Word name="7/kaldırım" positionX="550" positionY="400"/>
+<Connection from="8/ser" to="7/kaldırım" with="ARG2"/>
+<Word name="city" positionX="450" positionY="500"/>
+<Connection from="7/kaldırım" to="city" with="poss"/>
+<Word name="name" positionX="350" positionY="600"/>
+<Connection from="city" to="name" with="name"/>
+<Word name="5/istanbul" positionX="250" positionY="700"/>
+<Connection from="name" to="5/istanbul" with="op1"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/sancı" positionX="750" positionY="100"/>
+<Word name="5/taraf" positionX="650" positionY="200"/>
+<Connection from="6/sancı" to="5/taraf" with="ARG0"/>
+<Word name="4/sağ" positionX="550" positionY="300"/>
+<Connection from="5/taraf" to="4/sağ" with="mod"/>
+<Word name="3/karın" positionX="650" positionY="300"/>
+<Connection from="5/taraf" to="3/karın" with="mod"/>
+<Word name="2/beri" positionX="750" positionY="200"/>
+<Connection from="6/sancı" to="2/beri" with="time"/>
+<Word name="1/dün" positionX="650" positionY="300"/>
+<Connection from="2/beri" to="1/dün" with="op1"/>
+</Amr>

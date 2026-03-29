@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/kesatlaş" positionX="750" positionY="100"/>
+<Word name="3/iş" positionX="650" positionY="200"/>
+<Connection from="5/kesatlaş" to="3/iş" with="ARG1"/>
+<Word name="4/pek" positionX="750" positionY="200"/>
+<Connection from="5/kesatlaş" to="4/pek" with="degree"/>
+<Word name="2/sonra" positionX="850" positionY="200"/>
+<Connection from="5/kesatlaş" to="2/sonra" with="time"/>
+<Word name="1/salgın" positionX="750" positionY="300"/>
+<Connection from="2/sonra" to="1/salgın" with="op1"/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="6/çıkar" positionX="750" positionY="100"/>
+<Word name="1/millî 2/takım:ARG0" positionX="650" positionY="200"/>
+<Connection from="6/çıkar" to="1/millî 2/takım:ARG0"/>
+<Word name="5/oyun" positionX="750" positionY="200"/>
+<Connection from="6/çıkar" to="5/oyun" with="ARG1"/>
+<Word name="3/güzel" positionX="650" positionY="300"/>
+<Connection from="5/oyun" to="3/güzel"/>
+<Word name="1" positionX="750" positionY="300"/>
+<Connection from="5/oyun" to="1" with="quant"/>
+</Amr>

@@ -1,0 +1,5 @@
+<Amr>
+<Word name="2/keratinleş" positionX="750" positionY="100"/>
+<Word name="1/protein" positionX="650" positionY="200"/>
+<Connection from="2/keratinleş" to="1/protein" with="ARG1"/>
+</Amr>

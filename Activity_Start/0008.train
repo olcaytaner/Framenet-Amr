@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/icraat 7/geç" positionX="750" positionY="100"/>
+<Word name="5/belediye" positionX="650" positionY="200"/>
+<Connection from="6/icraat 7/geç" to="5/belediye" with="ARG0"/>
+<Word name="önce" positionX="750" positionY="200"/>
+<Connection from="6/icraat 7/geç" to="önce" with="time "/>
+<Word name="seçim" positionX="650" positionY="300"/>
+<Connection from="önce" to="seçim" with="op1"/>
+<Word name="temporal-quantity" positionX="750" positionY="300"/>
+<Connection from="önce" to="temporal-quantity" with="duration "/>
+<Word name="hafta" positionX="650" positionY="400"/>
+<Connection from="temporal-quantity" to="hafta" with="unit"/>
+<Word name="1" positionX="750" positionY="400"/>
+<Connection from="temporal-quantity" to="1" with="quant"/>
+</Amr>

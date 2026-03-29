@@ -1,0 +1,11 @@
+<Amr>
+<Word name="6/baş 7/büyük 8/iş 9/giriş" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/baş 7/büyük 8/iş 9/giriş" to="o" with="ARG0"/>
+<Word name="3/şuursuz" positionX="750" positionY="200"/>
+<Connection from="6/baş 7/büyük 8/iş 9/giriş" to="3/şuursuz" with="cause"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="3/şuursuz" to="o" with="domain"/>
+<Word name="çok" positionX="750" positionY="300"/>
+<Connection from="3/şuursuz" to="çok" with="degree"/>
+</Amr>

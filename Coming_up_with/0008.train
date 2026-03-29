@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/bir 5/yol 6/bul" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="4/bir 5/yol 6/bul" to="o" with="ARG0"/>
+<Word name="kurtul" positionX="750" positionY="200"/>
+<Connection from="4/bir 5/yol 6/bul" to="kurtul" with="ARG1"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="kurtul" to="o" with="ARG2"/>
+<Word name="1/hemen" positionX="850" positionY="200"/>
+<Connection from="4/bir 5/yol 6/bul" to="1/hemen" with="manner"/>
+</Amr>

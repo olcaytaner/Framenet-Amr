@@ -1,0 +1,22 @@
+<Amr>
+<Word name="12/artır" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="12/artır" to="o" with="ARG0"/>
+<Word name="11/fiyat" positionX="750" positionY="200"/>
+<Connection from="12/artır" to="11/fiyat" with="ARG1"/>
+<Word name="10/ver" positionX="650" positionY="300"/>
+<Connection from="11/fiyat" to="10/ver" with="ARG1-of"/>
+<Word name="9/satıcı" positionX="550" positionY="400"/>
+<Connection from="10/ver" to="9/satıcı" with="ARG0-of"/>
+<Word name="6/beğen" positionX="850" positionY="200"/>
+<Connection from="12/artır" to="6/beğen" with="cause"/>
+<Connection from="6/beğen" to="o" with="ARG0"/>
+<Word name="3/araba" positionX="850" positionY="300"/>
+<Connection from="6/beğen" to="3/araba" with="ARG1"/>
+<Word name="1/bu" positionX="750" positionY="400"/>
+<Connection from="3/araba" to="1/bu" with="mod"/>
+<Word name="2/klasik" positionX="850" positionY="400"/>
+<Connection from="3/araba" to="2/klasik" with="mod"/>
+<Word name="4/o 5/kadar" positionX="950" positionY="300"/>
+<Connection from="6/beğen" to="4/o 5/kadar" with="degree"/>
+</Amr>

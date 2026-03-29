@@ -1,0 +1,16 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/koş" positionX="650" positionY="200"/>
+<Connection from="and" to="4/koş" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="4/koş" to="o" with="ARG0"/>
+<Word name="tahsil" positionX="650" positionY="300"/>
+<Connection from="4/koş" to="tahsil" with="ARG1"/>
+<Word name="10/devam 11/et" positionX="750" positionY="200"/>
+<Connection from="and" to="10/devam 11/et" with="op2"/>
+<Connection from="10/devam 11/et" to="o" with="ARG0"/>
+<Word name="9/memuriyet" positionX="750" positionY="300"/>
+<Connection from="10/devam 11/et" to="9/memuriyet" with="ARG1"/>
+<Word name="8/bu" positionX="650" positionY="400"/>
+<Connection from="9/memuriyet" to="8/bu" with="mod"/>
+</Amr>

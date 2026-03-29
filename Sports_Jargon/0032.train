@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/gol 6/ye" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="5/gol 6/ye" to="ben" with="ARG0"/>
+<Word name="2/maç" positionX="750" positionY="200"/>
+<Connection from="5/gol 6/ye" to="2/maç" with="location"/>
+<Word name="1/bu" positionX="650" positionY="300"/>
+<Connection from="2/maç" to="1/bu" with="mod"/>
+<Word name="2" positionX="850" positionY="200"/>
+<Connection from="5/gol 6/ye" to="2" with="frequency"/>
+</Amr>

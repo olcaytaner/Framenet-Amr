@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/set 7/çek" positionX="750" positionY="100"/>
+<Word name="5/etraf" positionX="650" positionY="200"/>
+<Connection from="6/set 7/çek" to="5/etraf" with="ARG1"/>
+<Word name="4/inşaat" positionX="550" positionY="300"/>
+<Connection from="5/etraf" to="4/inşaat" with="mod"/>
+<Word name="2/kay" positionX="750" positionY="200"/>
+<Connection from="6/set 7/çek" to="2/kay" with="cause"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="2/kay" to="-" with="polarity"/>
+<Word name="1/toprak" positionX="750" positionY="300"/>
+<Connection from="2/kay" to="1/toprak" with="ARG0"/>
+</Amr>

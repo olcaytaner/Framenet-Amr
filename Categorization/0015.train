@@ -1,0 +1,11 @@
+<Amr>
+<Word name="6/kategorize 7/et" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/kategorize 7/et" to="o" with="ARG0"/>
+<Word name="3/eşya" positionX="750" positionY="200"/>
+<Connection from="6/kategorize 7/et" to="3/eşya" with="ARG1"/>
+<Word name="2/gel" positionX="650" positionY="300"/>
+<Connection from="3/eşya" to="2/gel" with="ARG0-of"/>
+<Word name="o"* 1/yeni:manner" positionX="750" positionY="300"/>
+<Connection from="3/eşya" to="o:poss* 1/yeni:manner"/>
+</Amr>

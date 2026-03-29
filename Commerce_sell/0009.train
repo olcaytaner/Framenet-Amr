@@ -1,0 +1,27 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="say" positionX="650" positionY="200"/>
+<Connection from="and" to="say" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="say" to="ben" with="ARG0"/>
+<Word name="para" positionX="650" positionY="300"/>
+<Connection from="say" to="para" with="ARG1"/>
+<Word name="sonra" positionX="750" positionY="300"/>
+<Connection from="say" to="sonra" with="time"/>
+<Word name="11/kakala" positionX="750" positionY="200"/>
+<Connection from="and" to="11/kakala" with="op2"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="11/kakala" to="o" with="ARG0"/>
+<Word name="biz" positionX="750" positionY="300"/>
+<Connection from="11/kakala" to="biz" with="ARG2"/>
+<Word name="kağıt" positionX="850" positionY="300"/>
+<Connection from="11/kakala" to="kağıt" with="ARG1"/>
+<Word name="monetary-quantity" positionX="750" positionY="400"/>
+<Connection from="kağıt" to="monetary-quantity" with="quant"/>
+<Word name="100000" positionX="650" positionY="500"/>
+<Connection from="monetary-quantity" to="100000" with="value"/>
+<Word name="lira" positionX="750" positionY="500"/>
+<Connection from="monetary-quantity" to="lira" with="unit"/>
+<Word name="tedavül kalk" positionX="850" positionY="400"/>
+<Connection from="kağıt" to="tedavül kalk" with="ARG1-of"/>
+</Amr>

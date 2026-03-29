@@ -1,0 +1,22 @@
+<Amr>
+<Word name="9/karar 10/kıl" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="9/karar 10/kıl" to="ben" with="ARG0"/>
+<Word name="mümkün" positionX="750" positionY="200"/>
+<Connection from="9/karar 10/kıl" to="mümkün" with="ARG1"/>
+<Word name="8/bula" positionX="650" positionY="300"/>
+<Connection from="mümkün" to="8/bula" with="ARG1"/>
+<Connection from="8/bula" to="ben" with="ARG0"/>
+<Word name="have-degree-91" positionX="650" positionY="400"/>
+<Connection from="8/bula" to="have-degree-91" with="ARG1"/>
+<Word name="7/iş" positionX="550" positionY="500"/>
+<Connection from="have-degree-91" to="7/iş" with="ARG1"/>
+<Word name="5/zevkli" positionX="650" positionY="500"/>
+<Connection from="have-degree-91" to="5/zevkli" with="ARG2"/>
+<Word name="4/dön" positionX="750" positionY="500"/>
+<Connection from="have-degree-91" to="4/dön" with="ARG4"/>
+<Word name="2/masa 3/baş" positionX="650" positionY="600"/>
+<Connection from="4/dön" to="2/masa 3/baş" with="ARG1"/>
+<Word name="1/tekrar" positionX="750" positionY="600"/>
+<Connection from="4/dön" to="1/tekrar" with="manner"/>
+</Amr>

@@ -1,0 +1,23 @@
+<Amr>
+<Word name="11/gel" positionX="750" positionY="100"/>
+<Word name="10/vakit" positionX="650" positionY="200"/>
+<Connection from="11/gel" to="10/vakit" with="ARG1"/>
+<Word name="9//dökARG1-of" positionX="550" positionY="300"/>
+<Connection from="10/vakit" to="9//dökARG1-of"/>
+<Word name="8/dem" positionX="450" positionY="400"/>
+<Connection from="9//dökARG1-of" to="8/dem" with="ARG1-of"/>
+<Word name="1/yine" positionX="750" positionY="200"/>
+<Connection from="11/gel" to="1/yine" with="frequency"/>
+<Word name="6/gün" positionX="850" positionY="200"/>
+<Connection from="11/gel" to="6/gün" with="time"/>
+<Word name="2/ay" positionX="750" positionY="300"/>
+<Connection from="6/gün" to="2/ay" with="poss"/>
+<Word name="5/iste" positionX="850" positionY="300"/>
+<Connection from="6/gün" to="5/iste" with="ARG1-of"/>
+<Word name="-" positionX="750" positionY="400"/>
+<Connection from="5/iste" to="-" with="polarity"/>
+<Word name="ben" positionX="850" positionY="400"/>
+<Connection from="5/iste" to="ben" with="ARG0"/>
+<Word name="4/hiç" positionX="950" positionY="400"/>
+<Connection from="5/iste" to="4/hiç" with="degree"/>
+</Amr>

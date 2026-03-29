@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/kaynat" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/kaynat" to="o" with="ARG0"/>
+<Word name="1/yemek" positionX="750" positionY="200"/>
+<Connection from="5/kaynat" to="1/yemek" with="ARG1"/>
+<Word name="2/tencere" positionX="850" positionY="200"/>
+<Connection from="5/kaynat" to="2/tencere" with="location"/>
+<Word name="temporal-quantity" positionX="950" positionY="200"/>
+<Connection from="5/kaynat" to="temporal-quantity" with="duration"/>
+<Word name="4/dakika" positionX="850" positionY="300"/>
+<Connection from="temporal-quantity" to="4/dakika" with="unit"/>
+<Word name="5" positionX="950" positionY="300"/>
+<Connection from="temporal-quantity" to="5" with="quant"/>
+</Amr>

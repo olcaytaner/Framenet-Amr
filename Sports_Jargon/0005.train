@@ -1,0 +1,7 @@
+<Amr>
+<Word name="7/havlu 8/at" positionX="750" positionY="100"/>
+<Word name="5/antrenör" positionX="650" positionY="200"/>
+<Connection from="7/havlu 8/at" to="5/antrenör" with="ARG0"/>
+<Word name="1/göz 2/dolu 3/dolu 4/ol" positionX="550" positionY="300"/>
+<Connection from="5/antrenör" to="1/göz 2/dolu 3/dolu 4/ol" with="mod"/>
+</Amr>

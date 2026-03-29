@@ -1,0 +1,14 @@
+<Amr>
+<Word name="5/söyle" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/söyle" to="o" with="ARG0"/>
+<Word name="4/sev" positionX="750" positionY="200"/>
+<Connection from="5/söyle" to="4/sev" with="ARG1"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="4/sev" to="-" with="polarity"/>
+<Connection from="4/sev" to="o" with="ARG0"/>
+<Word name="o" positionX="850" positionY="300"/>
+<Connection from="4/sev" to="o" with="ARG1"/>
+<Word name="3/artık" positionX="950" positionY="300"/>
+<Connection from="4/sev" to="3/artık" with="manner"/>
+</Amr>

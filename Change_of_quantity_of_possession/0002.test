@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/tat 5/kaç" positionX="750" positionY="100"/>
+<Word name="3/iş" positionX="650" positionY="200"/>
+<Connection from="4/tat 5/kaç" to="3/iş" with="ARG1"/>
+<Word name="2/bu" positionX="550" positionY="300"/>
+<Connection from="3/iş" to="2/bu" with="mod"/>
+<Word name="1/artık" positionX="750" positionY="200"/>
+<Connection from="4/tat 5/kaç" to="1/artık" with="time"/>
+</Amr>

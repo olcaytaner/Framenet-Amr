@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/tarakla" positionX="750" positionY="100"/>
+<Word name="2/önce" positionX="650" positionY="200"/>
+<Connection from="4/tarakla" to="2/önce" with="time"/>
+<Word name="1/renklendirme" positionX="550" positionY="300"/>
+<Connection from="2/önce" to="1/renklendirme" with="op1"/>
+<Word name="3/duvar" positionX="750" positionY="200"/>
+<Connection from="4/tarakla" to="3/duvar" with="ARG1"/>
+</Amr>

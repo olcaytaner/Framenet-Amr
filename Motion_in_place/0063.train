@@ -1,0 +1,23 @@
+<Amr>
+<Word name="10/gevele" positionX="750" positionY="100"/>
+<Word name="4/çocuk" positionX="650" positionY="200"/>
+<Connection from="10/gevele" to="4/çocuk" with="ARG0"/>
+<Word name="var" positionX="550" positionY="300"/>
+<Connection from="4/çocuk" to="var" with="ARG0-of"/>
+<Word name="2/surat" positionX="450" positionY="400"/>
+<Connection from="var" to="2/surat" with="ARG1"/>
+<Word name="1/kirli" positionX="350" positionY="500"/>
+<Connection from="2/surat" to="1/kirli" with="mod"/>
+<Word name="3" positionX="650" positionY="300"/>
+<Connection from="4/çocuk" to="3" with="quant"/>
+<Word name="9/ekmek" positionX="750" positionY="200"/>
+<Connection from="10/gevele" to="9/ekmek" with="ARG1"/>
+<Word name="6/el" positionX="650" positionY="300"/>
+<Connection from="9/ekmek" to="6/el" with="location"/>
+<Word name="onlar" positionX="550" positionY="400"/>
+<Connection from="6/el" to="onlar" with="poss"/>
+<Word name="8/dilim" positionX="750" positionY="300"/>
+<Connection from="9/ekmek" to="8/dilim" with="quant"/>
+<Word name="1" positionX="650" positionY="400"/>
+<Connection from="8/dilim" to="1" with="value"/>
+</Amr>

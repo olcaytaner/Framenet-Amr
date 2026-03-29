@@ -1,0 +1,17 @@
+<Amr>
+<Word name="9/din" positionX="750" positionY="100"/>
+<Word name="6/kar" positionX="650" positionY="200"/>
+<Connection from="9/din" to="6/kar" with="ARG1"/>
+<Word name="5/yağ" positionX="550" positionY="300"/>
+<Connection from="6/kar" to="5/yağ" with="ARG1-of"/>
+<Word name="2/beri" positionX="450" positionY="400"/>
+<Connection from="5/yağ" to="2/beri" with="time"/>
+<Word name="1/sabah" positionX="350" positionY="500"/>
+<Connection from="2/beri" to="1/sabah" with="op1"/>
+<Word name="3/lapa 4/lapa" positionX="550" positionY="400"/>
+<Connection from="5/yağ" to="3/lapa 4/lapa" with="manner"/>
+<Word name="date-entity" positionX="750" positionY="200"/>
+<Connection from="9/din" to="date-entity" with="prep-toward"/>
+<Word name="7/akşam" positionX="650" positionY="300"/>
+<Connection from="date-entity" to="7/akşam" with="dayperiod"/>
+</Amr>

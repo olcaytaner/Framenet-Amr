@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/dip 6/kurcala" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/dip 6/kurcala" to="o" with="ARG0"/>
+<Word name="2/şantaj 3/yap" positionX="750" positionY="200"/>
+<Connection from="5/dip 6/kurcala" to="2/şantaj 3/yap" with="cause"/>
+<Connection from="2/şantaj 3/yap" to="o" with="ARG0"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="2/şantaj 3/yap" to="o" with="ARG1"/>
+<Connection from="5/dip 6/kurcala" to="o" with="ARG1"/>
+</Amr>

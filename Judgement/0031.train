@@ -1,0 +1,25 @@
+<Amr>
+<Word name="öner" positionX="750" positionY="100"/>
+<Word name="9/ölç 10/biç" positionX="650" positionY="200"/>
+<Connection from="öner" to="9/ölç 10/biç" with="ARG1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="9/ölç 10/biç" to="biz" with="ARG0"/>
+<Word name="2/yargı" positionX="650" positionY="300"/>
+<Connection from="9/ölç 10/biç" to="2/yargı" with="ARG1"/>
+<Word name="biz" positionX="550" positionY="400"/>
+<Connection from="2/yargı" to="biz" with="poss"/>
+<Word name="1/değer" positionX="650" positionY="400"/>
+<Connection from="2/yargı" to="1/değer" with="mod"/>
+<Word name="4/an" positionX="750" positionY="300"/>
+<Connection from="9/ölç 10/biç" to="4/an" with="time"/>
+<Word name="3/her" positionX="650" positionY="400"/>
+<Connection from="4/an" to="3/her" with="mod"/>
+<Word name="7/dur" positionX="850" positionY="300"/>
+<Connection from="9/ölç 10/biç" to="7/dur" with="manner"/>
+<Word name="-" positionX="750" positionY="400"/>
+<Connection from="7/dur" to="-" with="polarity"/>
+<Word name="6/hiç" positionX="850" positionY="400"/>
+<Connection from="7/dur" to="6/hiç" with="degree"/>
+<Word name="8/yeniden" positionX="950" positionY="300"/>
+<Connection from="9/ölç 10/biç" to="8/yeniden" with="manner"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/ağız 5/kap" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="4/ağız 5/kap" to="ben" with="ARG0"/>
+<Word name="thing" positionX="750" positionY="200"/>
+<Connection from="4/ağız 5/kap" to="thing" with="ARG1"/>
+<Word name="2/bil" positionX="650" positionY="300"/>
+<Connection from="thing" to="2/bil" with="ARG1-of "/>
+<Word name="1/o" positionX="550" positionY="400"/>
+<Connection from="2/bil" to="1/o" with="ARG0"/>
+<Word name="3/de" positionX="850" positionY="200"/>
+<Connection from="4/ağız 5/kap" to="3/de" with="mod"/>
+</Amr>

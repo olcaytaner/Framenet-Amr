@@ -1,0 +1,16 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/devam 4/et" positionX="650" positionY="200"/>
+<Connection from="and" to="3/devam 4/et" with="op1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="3/devam 4/et" to="-" with="polarity"/>
+<Word name="imperative" positionX="650" positionY="300"/>
+<Connection from="3/devam 4/et" to="imperative" with="mode"/>
+<Word name="sen" positionX="750" positionY="300"/>
+<Connection from="3/devam 4/et" to="sen" with="ARG0"/>
+<Word name="1/daha 2/fazla" positionX="850" positionY="300"/>
+<Connection from="3/devam 4/et" to="1/daha 2/fazla" with="degree"/>
+<Word name="6/boynuz 7/iste 8/kulak 9/ol" positionX="750" positionY="200"/>
+<Connection from="and" to="6/boynuz 7/iste 8/kulak 9/ol" with="op2"/>
+<Connection from="6/boynuz 7/iste 8/kulak 9/ol" to="sen" with="ARG0"/>
+</Amr>

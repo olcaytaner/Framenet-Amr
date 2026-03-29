@@ -1,0 +1,24 @@
+<Amr>
+<Word name="6/gör" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/gör" to="o" with="ARG0"/>
+<Word name="5/fayda" positionX="750" positionY="200"/>
+<Connection from="6/gör" to="5/fayda" with="ARG1"/>
+<Word name="çalış" positionX="650" positionY="300"/>
+<Connection from="5/fayda" to="çalış" with="poss"/>
+<Connection from="çalış" to="o" with="ARG0"/>
+<Word name="temporal-quantity" positionX="650" positionY="400"/>
+<Connection from="çalış" to="temporal-quantity" with="duration"/>
+<Word name="1" positionX="550" positionY="500"/>
+<Connection from="temporal-quantity" to="1" with="quant"/>
+<Word name="yıl" positionX="650" positionY="500"/>
+<Connection from="temporal-quantity" to="yıl" with="unit"/>
+<Word name="country" positionX="750" positionY="400"/>
+<Connection from="çalış" to="country" with="location"/>
+<Word name="name" positionX="650" positionY="500"/>
+<Connection from="country" to="name" with="name"/>
+<Word name="almanya" positionX="550" positionY="600"/>
+<Connection from="name" to="almanya" with="op1"/>
+<Word name="Almanya" positionX="750" positionY="500"/>
+<Connection from="country" to="Almanya" with="wiki"/>
+</Amr>

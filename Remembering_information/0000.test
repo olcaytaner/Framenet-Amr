@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/akıl 4/bir 5/köşe 6/yaz" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/akıl 4/bir 5/köşe 6/yaz" to="o" with="ARG0"/>
+<Word name="2/duy" positionX="750" positionY="200"/>
+<Connection from="3/akıl 4/bir 5/köşe 6/yaz" to="2/duy" with="ARG1"/>
+<Word name="1/mürebbiye" positionX="650" positionY="300"/>
+<Connection from="2/duy" to="1/mürebbiye" with="source"/>
+</Amr>

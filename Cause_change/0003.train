@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/aktar" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/aktar" to="o" with="ARG0"/>
+<Word name="2/çatı" positionX="750" positionY="200"/>
+<Connection from="5/aktar" to="2/çatı" with="ARG1"/>
+<Word name="1/ev" positionX="650" positionY="300"/>
+<Connection from="2/çatı" to="1/ev" with="poss"/>
+<Word name="date-entity" positionX="850" positionY="200"/>
+<Connection from="5/aktar" to="date-entity" with="time"/>
+<Word name="4/kış" positionX="750" positionY="300"/>
+<Connection from="date-entity" to="4/kış" with="season"/>
+<Word name="3/bu" positionX="650" positionY="400"/>
+<Connection from="4/kış" to="3/bu" with="mod"/>
+</Amr>

@@ -1,0 +1,5 @@
+<Amr>
+<Word name="4/ağrı" positionX="750" positionY="100"/>
+<Word name="3/bacak" positionX="650" positionY="200"/>
+<Connection from="4/ağrı" to="3/bacak" with="ARG1"/>
+</Amr>

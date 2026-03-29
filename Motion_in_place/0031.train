@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/yelpirde" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="4/yelpirde" to="ben" with="ARG0"/>
+<Word name="benze" positionX="550" positionY="300"/>
+<Connection from="ben" to="benze" with="ARG0-of"/>
+<Word name="2/yaprak" positionX="450" positionY="400"/>
+<Connection from="benze" to="2/yaprak" with="ARG1"/>
+<Word name="1/meşe" positionX="350" positionY="500"/>
+<Connection from="2/yaprak" to="1/meşe" with="poss"/>
+</Amr>

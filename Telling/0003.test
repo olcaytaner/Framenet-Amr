@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/ifade 7/et" positionX="750" positionY="100"/>
+<Word name="yetkili" positionX="650" positionY="200"/>
+<Connection from="6/ifade 7/et" to="yetkili" with="ARG0"/>
+<Word name="bekle" positionX="750" positionY="200"/>
+<Connection from="6/ifade 7/et" to="bekle" with="ARG1"/>
+<Word name="onlar" positionX="650" positionY="300"/>
+<Connection from="bekle" to="onlar" with="ARG0"/>
+<Word name="3/kar 4/yağ" positionX="750" positionY="300"/>
+<Connection from="bekle" to="3/kar 4/yağ" with="ARG1"/>
+<Word name="yoğun" positionX="650" positionY="400"/>
+<Connection from="3/kar 4/yağ" to="yoğun" with="mod"/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="yap" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="yap" to="ben" with="ARG0"/>
+<Word name="3/kötü 4/yol 5/sap" positionX="750" positionY="200"/>
+<Connection from="yap" to="3/kötü 4/yol 5/sap" with="ARG1"/>
+<Word name="1/arkadaş" positionX="650" positionY="300"/>
+<Connection from="3/kötü 4/yol 5/sap" to="1/arkadaş" with="ARG0"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="1/arkadaş" to="o" with="poss"/>
+</Amr>

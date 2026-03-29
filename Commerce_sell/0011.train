@@ -1,0 +1,30 @@
+<Amr>
+<Word name="13/kullan" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="13/kullan" to="ben" with="ARG0"/>
+<Word name="7/taksite 8/bağla" positionX="750" positionY="200"/>
+<Connection from="13/kullan" to="7/taksite 8/bağla" with="prep-after"/>
+<Connection from="7/taksite 8/bağla" to="ben" with="ARG0"/>
+<Word name="6/papel" positionX="750" positionY="300"/>
+<Connection from="7/taksite 8/bağla" to="6/papel" with="instrument"/>
+<Word name="3/maaş" positionX="650" positionY="400"/>
+<Connection from="6/papel" to="3/maaş" with="poss"/>
+<Word name="ben" positionX="550" positionY="500"/>
+<Connection from="3/maaş" to="ben" with="poss"/>
+<Word name="2/musahhih" positionX="650" positionY="500"/>
+<Connection from="3/maaş" to="2/musahhih" with="mod"/>
+<Word name="4/hafta" positionX="750" positionY="400"/>
+<Connection from="6/papel" to="4/hafta" with="mod"/>
+<Word name="her" positionX="650" positionY="500"/>
+<Connection from="4/hafta" to="her" with="frequency"/>
+<Word name="3" positionX="850" positionY="400"/>
+<Connection from="6/papel" to="3" with="quant"/>
+<Word name="9/sen" positionX="850" positionY="200"/>
+<Connection from="13/kullan" to="9/sen" with="ARG1"/>
+<Word name="benze" positionX="950" positionY="200"/>
+<Connection from="13/kullan" to="benze" with="manner"/>
+<Word name="11/şamaroğlanı" positionX="850" positionY="300"/>
+<Connection from="benze" to="11/şamaroğlanı" with="ARG1"/>
+<Word name="sen" positionX="950" positionY="300"/>
+<Connection from="benze" to="sen" with="ARG0"/>
+</Amr>

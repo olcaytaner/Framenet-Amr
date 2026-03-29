@@ -1,0 +1,21 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="3/bağdaş" positionX="650" positionY="200"/>
+<Connection from="and" to="3/bağdaş" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="3/bağdaş" to="o" with="ARG0"/>
+<Word name="2/geç" positionX="650" positionY="300"/>
+<Connection from="3/bağdaş" to="2/geç" with="prep-after"/>
+<Connection from="2/geç" to="o" with="ARG0"/>
+<Word name="1/karşı" positionX="650" positionY="400"/>
+<Connection from="2/geç" to="1/karşı" with="ARG1"/>
+<Word name="o" positionX="550" positionY="500"/>
+<Connection from="1/karşı" to="o" with="poss"/>
+<Word name="7/hazır ol" positionX="750" positionY="200"/>
+<Connection from="and" to="7/hazır ol"/>
+<Connection from="7/hazır ol" to="o" with="ARG0"/>
+<Word name="5/artık" positionX="750" positionY="300"/>
+<Connection from="7/hazır ol" to="5/artık" with="manner"/>
+<Word name="6/dinleme" positionX="850" positionY="300"/>
+<Connection from="7/hazır ol" to="6/dinleme" with="ARG1"/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="4/emekle" positionX="750" positionY="100"/>
+<Word name="1/bebek" positionX="650" positionY="200"/>
+<Connection from="4/emekle" to="1/bebek" with="ARG0"/>
+<Word name="temporal-quantity" positionX="750" positionY="200"/>
+<Connection from="4/emekle" to="temporal-quantity" with="time"/>
+<Word name="ay" positionX="650" positionY="300"/>
+<Connection from="temporal-quantity" to="ay" with="unit"/>
+<Word name="6" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="6" with="quant"/>
+</Amr>

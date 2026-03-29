@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/ders 6/baş 7/yap" positionX="750" positionY="100"/>
+<Word name="1/öğrenci" positionX="650" positionY="200"/>
+<Connection from="5/ders 6/baş 7/yap" to="1/öğrenci" with="ARG0"/>
+<Word name="4/hafta" positionX="750" positionY="200"/>
+<Connection from="5/ders 6/baş 7/yap" to="4/hafta"/>
+<Word name="ordinal-entity" positionX="650" positionY="300"/>
+<Connection from="4/hafta" to="ordinal-entity" with="ord"/>
+<Word name="1" positionX="550" positionY="400"/>
+<Connection from="ordinal-entity" to="1" with="value"/>
+<Word name="date-entity" positionX="650" positionY="400"/>
+<Connection from="ordinal-entity" to="date-entity" with="range"/>
+<Word name="9" positionX="550" positionY="500"/>
+<Connection from="date-entity" to="9" with="month"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/oyalan" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/oyalan" to="o" with="ARG0"/>
+<Word name="1/oyuncak" positionX="750" positionY="200"/>
+<Connection from="3/oyalan" to="1/oyuncak" with="instrument"/>
+</Amr>

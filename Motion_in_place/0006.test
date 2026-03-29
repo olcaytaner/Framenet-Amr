@@ -1,0 +1,19 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="5/al" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="5/al" with="ARG1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="5/al" to="-" with="polarity"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="5/al" to="o" with="ARG0"/>
+<Word name="3/sonra" positionX="750" positionY="300"/>
+<Connection from="5/al" to="3/sonra" with="time"/>
+<Word name="2/kaza" positionX="650" positionY="400"/>
+<Connection from="3/sonra" to="2/kaza" with="op1"/>
+<Word name="1/trafik" positionX="550" positionY="500"/>
+<Connection from="2/kaza" to="1/trafik" with="poss"/>
+<Word name="4/ayak" positionX="850" positionY="300"/>
+<Connection from="5/al" to="4/ayak" with="ARG1"/>
+<Word name="o" positionX="750" positionY="400"/>
+<Connection from="4/ayak" to="o" with="poss"/>
+</Amr>

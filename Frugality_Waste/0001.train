@@ -1,0 +1,39 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/heder 5/et" positionX="650" positionY="200"/>
+<Connection from="and" to="4/heder 5/et" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="4/heder 5/et" to="ben" with="ARG0"/>
+<Word name="3/gençlik" positionX="650" positionY="300"/>
+<Connection from="4/heder 5/et" to="3/gençlik" with="ARG1"/>
+<Word name="ben" positionX="550" positionY="400"/>
+<Connection from="3/gençlik" to="ben" with="poss"/>
+<Word name="2/yol" positionX="750" positionY="300"/>
+<Connection from="4/heder 5/et" to="2/yol" with="beneficiary"/>
+<Word name="1/sen" positionX="650" positionY="400"/>
+<Connection from="2/yol" to="1/sen" with="poss"/>
+<Word name="person" positionX="750" positionY="200"/>
+<Connection from="and" to="person" with="op2"/>
+<Word name="18/yan" positionX="650" positionY="300"/>
+<Connection from="person" to="18/yan" with="ARG0-of"/>
+<Word name="17/hasret" positionX="550" positionY="400"/>
+<Connection from="18/yan" to="17/hasret" with="cause"/>
+<Word name="16/sen" positionX="450" positionY="500"/>
+<Connection from="17/hasret" to="16/sen" with="poss"/>
+<Word name="7/sonra" positionX="650" positionY="400"/>
+<Connection from="18/yan" to="7/sonra" with="time"/>
+<Word name="10/orada" positionX="750" positionY="400"/>
+<Connection from="18/yan" to="10/orada" with="location"/>
+<Word name="14/şehir" positionX="850" positionY="400"/>
+<Connection from="18/yan" to="14/şehir" with="location"/>
+<Word name="13/düş" positionX="750" positionY="500"/>
+<Connection from="14/şehir" to="13/düş" with="ARG0-of"/>
+<Word name="12/o" positionX="850" positionY="500"/>
+<Connection from="14/şehir" to="12/o" with="mod"/>
+<Word name="9/gene" positionX="950" positionY="400"/>
+<Connection from="18/yan" to="9/gene" with="frequency"/>
+<Word name="19/ben" positionX="750" positionY="300"/>
+<Connection from="person" to="19/ben" with="domain"/>
+<Word name="amr-unknown" positionX="850" positionY="300"/>
+<Connection from="person" to="amr-unknown" with="polarity"/>
+</Amr>

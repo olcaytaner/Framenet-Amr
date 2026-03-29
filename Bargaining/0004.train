@@ -1,0 +1,17 @@
+<Amr>
+<Word name="7/çek 8/çek 9/pazarlık 10/et" positionX="750" positionY="100"/>
+<Word name="sen" positionX="650" positionY="200"/>
+<Connection from="7/çek 8/çek 9/pazarlık 10/et" to="sen" with="ARG0"/>
+<Word name="4/mal" positionX="750" positionY="200"/>
+<Connection from="7/çek 8/çek 9/pazarlık 10/et" to="4/mal" with="ARG1"/>
+<Word name="monetary-quantity" positionX="650" positionY="300"/>
+<Connection from="4/mal" to="monetary-quantity" with="mod"/>
+<Word name="8" positionX="550" positionY="400"/>
+<Connection from="monetary-quantity" to="8" with="quant"/>
+<Word name="2/kuruş" positionX="650" positionY="400"/>
+<Connection from="monetary-quantity" to="2/kuruş" with="unit"/>
+<Word name="3/bir" positionX="750" positionY="300"/>
+<Connection from="4/mal" to="3/bir" with="mod"/>
+<Word name="6/ben" positionX="850" positionY="200"/>
+<Connection from="7/çek 8/çek 9/pazarlık 10/et" to="6/ben" with="ARG2"/>
+</Amr>

@@ -1,0 +1,16 @@
+<Amr>
+<Word name="8/mide 9/kayna" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="8/mide 9/kayna" to="o" with="ARG0"/>
+<Word name="4/ye" positionX="750" positionY="200"/>
+<Connection from="8/mide 9/kayna" to="4/ye" with="cause"/>
+<Connection from="4/ye" to="o" with="ARG0"/>
+<Word name="3/pırasa" positionX="750" positionY="300"/>
+<Connection from="4/ye" to="3/pırasa" with="ARG1"/>
+<Word name="1/o" positionX="650" positionY="400"/>
+<Connection from="3/pırasa" to="1/o" with="mod"/>
+<Word name="2/kal" positionX="750" positionY="400"/>
+<Connection from="3/pırasa" to="2/kal" with="mod"/>
+<Word name="7/şimdi" positionX="850" positionY="200"/>
+<Connection from="8/mide 9/kayna" to="7/şimdi" with="manner"/>
+</Amr>

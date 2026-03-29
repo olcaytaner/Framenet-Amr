@@ -1,0 +1,16 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="2/serserilik 3/yap" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="2/serserilik 3/yap" with="op2"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="2/serserilik 3/yap" to="o" with="ARG0"/>
+<Word name="1/bazen" positionX="650" positionY="300"/>
+<Connection from="2/serserilik 3/yap" to="1/bazen" with="frequency"/>
+<Word name="6/kötü 7/göz 8/bak" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="6/kötü 7/göz 8/bak" with="op1"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="6/kötü 7/göz 8/bak" to="-" with="polarity"/>
+<Connection from="6/kötü 7/göz 8/bak" to="o" with="ARG0"/>
+<Word name="5/kimse" positionX="850" positionY="300"/>
+<Connection from="6/kötü 7/göz 8/bak" to="5/kimse" with="ARG1"/>
+</Amr>

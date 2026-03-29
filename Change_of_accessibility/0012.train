@@ -1,0 +1,24 @@
+<Amr>
+<Word name="6/bloke 7/et" positionX="750" positionY="100"/>
+<Word name="2/hükûmet:ARG0" positionX="650" positionY="200"/>
+<Connection from="6/bloke 7/et" to="2/hükûmet:ARG0"/>
+<Word name="government" positionX="550" positionY="300"/>
+<Connection from="2/hükûmet" to="government"/>
+<Word name="lübnan" positionX="450" positionY="400"/>
+<Connection from="government" to="lübnan" with="wiki"/>
+<Word name="name" positionX="550" positionY="400"/>
+<Connection from="government" to="name" with="name"/>
+<Word name="1/lübnan" positionX="450" positionY="500"/>
+<Connection from="name" to="1/lübnan" with="op1"/>
+<Word name="4/emlakini" positionX="750" positionY="200"/>
+<Connection from="6/bloke 7/et" to="4/emlakini" with="ARG1"/>
+<Word name="country" positionX="650" positionY="300"/>
+<Connection from="4/emlakini" to="country" with="mod"/>
+<Word name="türk" positionX="550" positionY="400"/>
+<Connection from="country" to="türk" with="wiki"/>
+<Connection from="country" to="name" with="name"/>
+<Word name="3/türk" positionX="550" positionY="500"/>
+<Connection from="name" to="3/türk" with="op1"/>
+<Word name="5/usulen" positionX="850" positionY="200"/>
+<Connection from="6/bloke 7/et" to="5/usulen" with="manner"/>
+</Amr>

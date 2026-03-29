@@ -1,0 +1,17 @@
+<Amr>
+<Word name="9/atıl" positionX="750" positionY="100"/>
+<Word name="4/ikili" positionX="650" positionY="200"/>
+<Connection from="9/atıl" to="4/ikili" with="ARG0"/>
+<Word name="3/sıkıl" positionX="550" positionY="300"/>
+<Connection from="4/ikili" to="3/sıkıl" with="ARG0-of"/>
+<Word name="2/hayat" positionX="450" positionY="400"/>
+<Connection from="3/sıkıl" to="2/hayat" with="ARG1"/>
+<Word name="1/kurumsal" positionX="350" positionY="500"/>
+<Connection from="2/hayat" to="1/kurumsal" with="mod"/>
+<Word name="8/macera" positionX="750" positionY="200"/>
+<Connection from="9/atıl" to="8/macera" with="ARG1"/>
+<Word name="6/dev" positionX="650" positionY="300"/>
+<Connection from="8/macera" to="6/dev" with="mod"/>
+<Word name="7/bir" positionX="750" positionY="300"/>
+<Connection from="8/macera" to="7/bir" with="mod"/>
+</Amr>

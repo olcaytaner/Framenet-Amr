@@ -1,0 +1,20 @@
+<Amr>
+<Word name="8/telmih 9/et" positionX="750" positionY="100"/>
+<Word name="kadın" positionX="650" positionY="200"/>
+<Connection from="8/telmih 9/et" to="kadın" with="ARG0"/>
+<Word name="yaşlı" positionX="550" positionY="300"/>
+<Connection from="kadın" to="yaşlı" with="mod"/>
+<Word name="kız" positionX="750" positionY="200"/>
+<Connection from="8/telmih 9/et" to="kız" with="ARG1"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="kız" to="o" with="poss"/>
+<Word name="5/memnun 6/ol" positionX="850" positionY="200"/>
+<Connection from="8/telmih 9/et" to="5/memnun 6/ol" with="ARG2"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="5/memnun 6/ol" to="o" with="ARG0"/>
+<Word name="davranış" positionX="850" positionY="300"/>
+<Connection from="5/memnun 6/ol" to="davranış" with="ARG1"/>
+<Word name="torun" positionX="750" positionY="400"/>
+<Connection from="davranış" to="torun" with="poss"/>
+<Connection from="torun" to="o" with="poss"/>
+</Amr>

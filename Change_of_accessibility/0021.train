@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/üyelik 6/dondur" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="5/üyelik 6/dondur" to="onlar" with="ARG0"/>
+<Word name="5/üyelik" positionX="750" positionY="200"/>
+<Connection from="5/üyelik 6/dondur" to="5/üyelik" with="ARG1"/>
+<Word name="4/müşteri" positionX="650" positionY="300"/>
+<Connection from="5/üyelik" to="4/müşteri" with="mod"/>
+<Word name="2/sorun 3/çıkar" positionX="550" positionY="400"/>
+<Connection from="4/müşteri" to="2/sorun 3/çıkar" with="mod"/>
+<Word name="1/sürekli" positionX="450" positionY="500"/>
+<Connection from="2/sorun 3/çıkar" to="1/sürekli" with="frequency"/>
+</Amr>

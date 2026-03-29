@@ -1,0 +1,18 @@
+<Amr>
+<Word name="12/masraf 13/et" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="12/masraf 13/et" to="o" with="ARG0"/>
+<Word name="11/çok" positionX="750" positionY="200"/>
+<Connection from="12/masraf 13/et" to="11/çok" with="degree"/>
+<Word name="6/iste" positionX="850" positionY="200"/>
+<Connection from="12/masraf 13/et" to="6/iste" with="cause"/>
+<Connection from="6/iste" to="o" with="ARG0"/>
+<Word name="4/iyi 5/ol" positionX="850" positionY="300"/>
+<Connection from="6/iste" to="4/iyi 5/ol" with="ARG1"/>
+<Word name="3/iş" positionX="750" positionY="400"/>
+<Connection from="4/iyi 5/ol" to="3/iş" with="ARG0"/>
+<Word name="1/ortaya 2/çık" positionX="650" positionY="500"/>
+<Connection from="3/iş" to="1/ortaya 2/çık" with="ARG0-of"/>
+<Word name="10/de" positionX="950" positionY="300"/>
+<Connection from="6/iste" to="10/de" with="mod"/>
+</Amr>

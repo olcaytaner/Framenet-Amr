@@ -1,0 +1,23 @@
+<Amr>
+<Word name="12/pazarla" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="12/pazarla" to="biz" with="ARG0"/>
+<Word name="2/yıl" positionX="750" positionY="200"/>
+<Connection from="12/pazarla" to="2/yıl" with="time"/>
+<Word name="1/bu" positionX="650" positionY="300"/>
+<Connection from="2/yıl" to="1/bu" with="mod"/>
+<Word name="9/sebze" positionX="850" positionY="200"/>
+<Connection from="12/pazarla" to="9/sebze" with="ARG1"/>
+<Word name="biz" positionX="750" positionY="300"/>
+<Connection from="9/sebze" to="biz" with="poss"/>
+<Word name="yaklaşık" positionX="850" positionY="300"/>
+<Connection from="9/sebze" to="yaklaşık" with="mod"/>
+<Word name="mass-quantity" positionX="750" positionY="400"/>
+<Connection from="yaklaşık" to="mass-quantity" with="op1"/>
+<Word name="and" positionX="650" positionY="500"/>
+<Connection from="mass-quantity" to="and" with="value"/>
+<Word name="7000" positionX="550" positionY="600"/>
+<Connection from="and" to="7000" with="op1"/>
+<Word name="8000" positionX="650" positionY="600"/>
+<Connection from="and" to="8000" with="op2"/>
+</Amr>

@@ -1,0 +1,7 @@
+<Amr>
+<Word name="3/bağışıklık 4/kazan" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/bağışıklık 4/kazan" to="o" with="ARG0"/>
+<Word name="1/virüs" positionX="750" positionY="200"/>
+<Connection from="3/bağışıklık 4/kazan" to="1/virüs" with="ARG1"/>
+</Amr>

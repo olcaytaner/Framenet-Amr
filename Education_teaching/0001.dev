@@ -1,0 +1,9 @@
+<Amr>
+<Word name="3/tahsil 4/et" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/tahsil 4/et" to="o" with="ARG0"/>
+<Word name="2/üniversite" positionX="750" positionY="200"/>
+<Connection from="3/tahsil 4/et" to="2/üniversite" with="location"/>
+<Word name="1/o" positionX="650" positionY="300"/>
+<Connection from="2/üniversite" to="1/o" with="mod"/>
+</Amr>

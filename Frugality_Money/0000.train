@@ -1,0 +1,25 @@
+<Amr>
+<Word name="karşılaştır.01" positionX="750" positionY="100"/>
+<Word name="4/harca" positionX="650" positionY="200"/>
+<Connection from="karşılaştır.01" to="4/harca" with="ARG1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="4/harca" to="ben" with="ARG0"/>
+<Word name="2/maaş" positionX="650" positionY="300"/>
+<Connection from="4/harca" to="2/maaş" with="ARG1"/>
+<Word name="ben" positionX="550" positionY="400"/>
+<Connection from="2/maaş" to="ben" with="poss"/>
+<Word name="2" positionX="650" positionY="400"/>
+<Connection from="2/maaş" to="2" with="quant"/>
+<Word name="3/hastalık" positionX="750" positionY="300"/>
+<Connection from="4/harca" to="3/hastalık" with="ARG2"/>
+<Word name="o" positionX="650" positionY="400"/>
+<Connection from="3/hastalık" to="o" with="poss"/>
+<Word name="10/öl" positionX="750" positionY="200"/>
+<Connection from="karşılaştır.01" to="10/öl" with="ARG2"/>
+<Word name="6/talebe" positionX="650" positionY="300"/>
+<Connection from="10/öl" to="6/talebe" with="ARG0"/>
+<Word name="9/beraber" positionX="750" positionY="300"/>
+<Connection from="10/öl" to="9/beraber" with="time"/>
+<Word name="8/sonbahar" positionX="650" positionY="400"/>
+<Connection from="9/beraber" to="8/sonbahar" with="op1"/>
+</Amr>

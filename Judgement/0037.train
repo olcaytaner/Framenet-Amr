@@ -1,0 +1,17 @@
+<Amr>
+<Word name="6/şapka 7/çık" positionX="750" positionY="100"/>
+<Word name="and" positionX="650" positionY="200"/>
+<Connection from="6/şapka 7/çık" to="and" with="ARG0"/>
+<Word name="5/ekip" positionX="550" positionY="300"/>
+<Connection from="and" to="5/ekip" with="op1"/>
+<Word name="o" positionX="450" positionY="400"/>
+<Connection from="5/ekip" to="o" with="poss"/>
+<Word name="3/patron" positionX="650" positionY="300"/>
+<Connection from="and" to="3/patron" with="op2"/>
+<Connection from="3/patron" to="o" with="poss"/>
+<Word name="2/konuşma" positionX="750" positionY="200"/>
+<Connection from="6/şapka 7/çık" to="2/konuşma" with="ARG1"/>
+<Connection from="2/konuşma" to="o" with="poss"/>
+<Word name="1/bitiriş" positionX="750" positionY="300"/>
+<Connection from="2/konuşma" to="1/bitiriş" with="mod"/>
+</Amr>

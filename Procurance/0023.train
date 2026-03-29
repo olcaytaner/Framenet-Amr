@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/vurgun 7/vur" positionX="750" positionY="100"/>
+<Word name="person" positionX="650" positionY="200"/>
+<Connection from="6/vurgun 7/vur" to="person" with="ARG0"/>
+<Word name="çalış" positionX="550" positionY="300"/>
+<Connection from="person" to="çalış" with="ARG0-of"/>
+<Word name="şirket" positionX="450" positionY="400"/>
+<Connection from="çalış" to="şirket" with="ARG2"/>
+<Word name="yeni" positionX="650" positionY="300"/>
+<Connection from="person" to="yeni" with="mod"/>
+<Word name="çok" positionX="750" positionY="200"/>
+<Connection from="6/vurgun 7/vur" to="çok" with="degree"/>
+</Amr>

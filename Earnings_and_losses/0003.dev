@@ -1,0 +1,10 @@
+<Amr>
+<Word name="4/el 5/gelen 6/yap" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="4/el 5/gelen 6/yap" to="onlar" with="ARG0"/>
+<Word name="1/mağdur 2/et" positionX="750" positionY="200"/>
+<Connection from="4/el 5/gelen 6/yap" to="1/mağdur 2/et"/>
+<Connection from="1/mağdur 2/et" to="onlar" with="ARG0"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="1/mağdur 2/et" to="o" with="ARG1"/>
+</Amr>

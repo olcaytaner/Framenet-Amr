@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/terennüm 6/et" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/terennüm 6/et" to="o" with="ARG0"/>
+<Word name="1/ben" positionX="750" positionY="200"/>
+<Connection from="5/terennüm 6/et" to="1/ben" with="ARG2"/>
+<Word name="thing" positionX="850" positionY="200"/>
+<Connection from="5/terennüm 6/et" to="thing" with="ARG1 "/>
+<Word name="4/düşün" positionX="750" positionY="300"/>
+<Connection from="thing" to="4/düşün" with="ARG1-of"/>
+<Word name="onlar" positionX="650" positionY="400"/>
+<Connection from="4/düşün" to="onlar" with="ARG0"/>
+<Word name="o" positionX="750" positionY="400"/>
+<Connection from="4/düşün" to="o" with="ARG1"/>
+</Amr>

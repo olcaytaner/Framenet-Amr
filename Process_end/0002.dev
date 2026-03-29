@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/tamamla" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="5/tamamla" to="biz" with="ARG0"/>
+<Word name="4/hazırlık" positionX="750" positionY="200"/>
+<Connection from="5/tamamla" to="4/hazırlık" with="ARG1"/>
+<Word name="1/tatil" positionX="650" positionY="300"/>
+<Connection from="4/hazırlık" to="1/tatil" with="poss"/>
+<Word name="bütün" positionX="750" positionY="300"/>
+<Connection from="4/hazırlık" to="bütün" with="mod"/>
+</Amr>

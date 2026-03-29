@@ -1,0 +1,11 @@
+<Amr>
+<Word name="3/sırt 4/geçin" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="3/sırt 4/geçin" to="o" with="ARG0"/>
+<Word name="temporal-quantity" positionX="750" positionY="200"/>
+<Connection from="3/sırt 4/geçin" to="temporal-quantity" with="duration "/>
+<Word name="sene" positionX="650" positionY="300"/>
+<Connection from="temporal-quantity" to="sene" with="unit"/>
+<Word name="birçok" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="birçok" with="quant"/>
+</Amr>

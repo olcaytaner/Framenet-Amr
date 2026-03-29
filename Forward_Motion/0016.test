@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/bindir" positionX="750" positionY="100"/>
+<Word name="1/araba" positionX="650" positionY="200"/>
+<Connection from="6/bindir" to="1/araba" with="ARG0"/>
+<Word name="4/diğer" positionX="550" positionY="300"/>
+<Connection from="1/araba" to="4/diğer" with="mod"/>
+<Word name="mümkün" positionX="750" positionY="200"/>
+<Connection from="6/bindir" to="mümkün" with="time"/>
+<Word name="3/dur" positionX="650" positionY="300"/>
+<Connection from="mümkün" to="3/dur" with="ARG1"/>
+<Word name="-" positionX="550" positionY="400"/>
+<Connection from="3/dur" to="-" with="polarity"/>
+<Word name="5/araba" positionX="650" positionY="400"/>
+<Connection from="3/dur" to="5/araba" with="ARG0"/>
+</Amr>

@@ -1,0 +1,15 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="6/kestir" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="6/kestir" with="ARG1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="6/kestir" to="-" with="polarity"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="6/kestir" to="o" with="ARG0"/>
+<Word name="3/ol" positionX="750" positionY="300"/>
+<Connection from="6/kestir" to="3/ol" with="ARG1"/>
+<Word name="1/ileride" positionX="650" positionY="400"/>
+<Connection from="3/ol" to="1/ileride" with="time"/>
+<Word name="2/amr-unkown" positionX="750" positionY="400"/>
+<Connection from="3/ol" to="2/amr-unkown" with="ARG1"/>
+</Amr>

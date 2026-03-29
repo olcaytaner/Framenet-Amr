@@ -1,0 +1,21 @@
+<Amr>
+<Word name="11/alaşağı 12/et" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="11/alaşağı 12/et" to="biz" with="ARG0"/>
+<Word name="rate-entity-91" positionX="750" positionY="200"/>
+<Connection from="11/alaşağı 12/et" to="rate-entity-91" with="frequency"/>
+<Word name="date-entity" positionX="650" positionY="300"/>
+<Connection from="rate-entity-91" to="date-entity" with="ARG4"/>
+<Word name="yıl" positionX="550" positionY="400"/>
+<Connection from="date-entity" to="yıl" with="year"/>
+<Word name="10" positionX="650" positionY="400"/>
+<Connection from="date-entity" to="10" with="quant"/>
+<Word name="10/edebiyat" positionX="850" positionY="200"/>
+<Connection from="11/alaşağı 12/et" to="10/edebiyat" with="ARG1"/>
+<Word name="9/süregel" positionX="750" positionY="300"/>
+<Connection from="10/edebiyat" to="9/süregel" with="ARG0-of"/>
+<Word name="kadar" positionX="650" positionY="400"/>
+<Connection from="9/süregel" to="kadar" with="time"/>
+<Word name="şimdi" positionX="550" positionY="500"/>
+<Connection from="kadar" to="şimdi" with="op1"/>
+</Amr>

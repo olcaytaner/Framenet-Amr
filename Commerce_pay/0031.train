@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/ulufe 6/dağıt" positionX="750" positionY="100"/>
+<Word name="sen" positionX="650" positionY="200"/>
+<Connection from="5/ulufe 6/dağıt" to="sen" with="ARG0"/>
+<Word name="1/amr-unknown" positionX="750" positionY="200"/>
+<Connection from="5/ulufe 6/dağıt" to="1/amr-unknown" with="cause"/>
+<Word name="2/her" positionX="850" positionY="200"/>
+<Connection from="5/ulufe 6/dağıt" to="2/her" with="time"/>
+<Word name="4/son" positionX="750" positionY="300"/>
+<Connection from="2/her" to="4/son" with="op1"/>
+<Word name="3/yıl" positionX="650" positionY="400"/>
+<Connection from="4/son" to="3/yıl" with="poss"/>
+</Amr>

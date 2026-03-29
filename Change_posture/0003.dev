@@ -1,0 +1,17 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/baksana" positionX="650" positionY="200"/>
+<Connection from="and" to="2/baksana" with="op1"/>
+<Word name="imperative" positionX="550" positionY="300"/>
+<Connection from="2/baksana" to="imperative" with="mod"/>
+<Word name="sen" positionX="650" positionY="300"/>
+<Connection from="2/baksana" to="sen" with="ARG0"/>
+<Word name="1/hal" positionX="750" positionY="300"/>
+<Connection from="2/baksana" to="1/hal" with="ARG1"/>
+<Word name="o" positionX="650" positionY="400"/>
+<Connection from="1/hal" to="o" with="poss"/>
+<Word name="4/leş 5/gibi 6/seril" positionX="750" positionY="200"/>
+<Connection from="and" to="4/leş 5/gibi 6/seril" with="op2"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="4/leş 5/gibi 6/seril" to="o" with="ARG0"/>
+</Amr>

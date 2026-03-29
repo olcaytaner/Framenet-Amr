@@ -1,0 +1,21 @@
+<Amr>
+<Word name="yap" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="yap" to="o" with="ARG0"/>
+<Word name="7/ol" positionX="750" positionY="200"/>
+<Connection from="yap" to="7/ol" with="ARG1"/>
+<Word name="thing" positionX="650" positionY="300"/>
+<Connection from="7/ol" to="thing" with="ARG1"/>
+<Word name="3/iste" positionX="550" positionY="400"/>
+<Connection from="thing" to="3/iste" with="ARG1-of"/>
+<Word name="1/oğul" positionX="450" positionY="500"/>
+<Connection from="3/iste" to="1/oğul" with="ARG0"/>
+<Word name="o" positionX="350" positionY="600"/>
+<Connection from="1/oğul" to="o" with="poss"/>
+<Word name="temporal-quantity" positionX="850" positionY="200"/>
+<Connection from="yap" to="temporal-quantity" with="duration"/>
+<Word name="sene" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="sene" with="unit"/>
+<Word name="aynı" positionX="650" positionY="400"/>
+<Connection from="sene" to="aynı" with="mod"/>
+</Amr>

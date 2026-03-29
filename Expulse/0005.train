@@ -1,0 +1,22 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/çalış" positionX="650" positionY="200"/>
+<Connection from="and" to="2/çalış" with="op1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="2/çalış" to="-" with="polarity"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="2/çalış" to="o" with="ARG0"/>
+<Word name="1/biz" positionX="750" positionY="300"/>
+<Connection from="2/çalış" to="1/biz" with="instrument"/>
+<Word name="5/el 6/ver" positionX="750" positionY="200"/>
+<Connection from="and" to="5/el 6/ver" with="op2"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="5/el 6/ver" to="ben" with="ARG0"/>
+<Word name="pasaport" positionX="750" positionY="300"/>
+<Connection from="5/el 6/ver" to="pasaport" with="ARG1 "/>
+<Word name="o" positionX="650" positionY="400"/>
+<Connection from="pasaport" to="o" with="poss"/>
+<Word name="el" positionX="850" positionY="300"/>
+<Connection from="5/el 6/ver" to="el" with="ARG2"/>
+<Connection from="el" to="o" with="poss"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/çalış" positionX="750" positionY="100"/>
+<Word name="2/vidala" positionX="650" positionY="200"/>
+<Connection from="6/çalış" to="2/vidala" with="prep-after"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="2/vidala" to="biz" with="ARG0"/>
+<Word name="1/adaptör" positionX="650" positionY="300"/>
+<Connection from="2/vidala" to="1/adaptör" with="ARG1"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="1/adaptör" to="o" with="poss"/>
+<Word name="adaptör" positionX="750" positionY="200"/>
+<Connection from="6/çalış" to="adaptör" with="ARG1"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="2/kıç" positionX="750" positionY="100"/>
+<Word name="4/dinle" positionX="650" positionY="200"/>
+<Connection from="2/kıç" to="4/dinle" with="ARG2-of"/>
+<Word name="sen" positionX="550" positionY="300"/>
+<Connection from="4/dinle" to="sen" with="ARG0"/>
+<Word name="1/laf" positionX="650" positionY="300"/>
+<Connection from="4/dinle" to="1/laf" with="ARG1"/>
+<Word name="sen" positionX="750" positionY="200"/>
+<Connection from="2/kıç" to="sen" with="poss"/>
+<Word name="amr-unknown" positionX="850" positionY="200"/>
+<Connection from="2/kıç" to="amr-unknown" with="polarity"/>
+</Amr>

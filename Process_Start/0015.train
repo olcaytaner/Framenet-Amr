@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/faaliyet 7/geç" positionX="750" positionY="100"/>
+<Word name="1/şirket" positionX="650" positionY="200"/>
+<Connection from="6/faaliyet 7/geç" to="1/şirket" with="ARG0"/>
+<Word name="5/önce" positionX="750" positionY="200"/>
+<Connection from="6/faaliyet 7/geç" to="5/önce"/>
+<Word name="şimdi" positionX="650" positionY="300"/>
+<Connection from="5/önce" to="şimdi" with="op1"/>
+<Word name="temporal-quantity" positionX="750" positionY="300"/>
+<Connection from="5/önce" to="temporal-quantity" with="quant"/>
+<Word name="4/ay" positionX="650" positionY="400"/>
+<Connection from="temporal-quantity" to="4/ay" with="unit"/>
+<Word name="6" positionX="750" positionY="400"/>
+<Connection from="temporal-quantity" to="6" with="quant"/>
+</Amr>

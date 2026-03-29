@@ -1,0 +1,13 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="-" with="polarity"/>
+<Word name="4/doy" positionX="750" positionY="200"/>
+<Connection from="mümkün" to="4/doy" with="ARG1"/>
+<Word name="2/adam" positionX="650" positionY="300"/>
+<Connection from="4/doy" to="2/adam" with="ARG0"/>
+<Word name="1/kötü" positionX="550" positionY="400"/>
+<Connection from="2/adam" to="1/kötü" with="mod"/>
+<Word name="3/ziftlen" positionX="750" positionY="300"/>
+<Connection from="4/doy" to="3/ziftlen" with="ARG1"/>
+</Amr>

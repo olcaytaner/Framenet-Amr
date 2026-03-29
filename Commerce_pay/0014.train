@@ -1,0 +1,11 @@
+<Amr>
+<Word name="10/tamamen 11/öde" positionX="750" positionY="100"/>
+<Word name="4/herkes" positionX="650" positionY="200"/>
+<Connection from="10/tamamen 11/öde" to="4/herkes" with="ARG0"/>
+<Word name="3/anla" positionX="550" positionY="300"/>
+<Connection from="4/herkes" to="3/anla" with="ARG0-of"/>
+<Word name="1/hesap" positionX="450" positionY="400"/>
+<Connection from="3/anla" to="1/hesap" with="ARG1"/>
+<Word name="2/biraz" positionX="550" positionY="400"/>
+<Connection from="3/anla" to="2/biraz" with="manner"/>
+</Amr>

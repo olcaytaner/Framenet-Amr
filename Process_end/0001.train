@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/aş" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="4/aş" to="ben" with="ARG0"/>
+<Word name="temporal-quantity" positionX="750" positionY="200"/>
+<Connection from="4/aş" to="temporal-quantity" with="duation"/>
+<Word name="sene" positionX="650" positionY="300"/>
+<Connection from="temporal-quantity" to="sene" with="unit"/>
+<Word name="1/meslek" positionX="550" positionY="400"/>
+<Connection from="sene" to="1/meslek" with="poss"/>
+<Word name="5" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="5" with="quant"/>
+</Amr>

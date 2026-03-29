@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/kızart" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/kızart" to="o" with="ARG0"/>
+<Word name="4/patates" positionX="750" positionY="200"/>
+<Connection from="5/kızart" to="4/patates" with="ARG1"/>
+<Word name="2/yemek" positionX="850" positionY="200"/>
+<Connection from="5/kızart" to="2/yemek" with="cause"/>
+<Word name="1/akşam" positionX="750" positionY="300"/>
+<Connection from="2/yemek" to="1/akşam" with="mod"/>
+</Amr>

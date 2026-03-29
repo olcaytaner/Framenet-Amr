@@ -1,0 +1,25 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/kavur" positionX="650" positionY="200"/>
+<Connection from="and" to="2/kavur" with="op1"/>
+<Word name="imperative" positionX="550" positionY="300"/>
+<Connection from="2/kavur" to="imperative" with="mode"/>
+<Word name="sen" positionX="650" positionY="300"/>
+<Connection from="2/kavur" to="sen" with="ARG0"/>
+<Word name="1/et" positionX="750" positionY="300"/>
+<Connection from="2/kavur" to="1/et" with="ARG1"/>
+<Word name="8/ekle" positionX="750" positionY="200"/>
+<Connection from="and" to="8/ekle" with="op2"/>
+<Connection from="8/ekle" to="imperative" with="mode"/>
+<Connection from="8/ekle" to="sen" with="ARG0"/>
+<Word name="and" positionX="850" positionY="300"/>
+<Connection from="8/ekle" to="and" with="ARG1"/>
+<Word name="7/tuz" positionX="750" positionY="400"/>
+<Connection from="and" to="7/tuz" with="op1"/>
+<Word name="5/domates" positionX="850" positionY="400"/>
+<Connection from="and" to="5/domates" with="op2"/>
+<Word name="4/üzerine" positionX="950" positionY="300"/>
+<Connection from="8/ekle" to="4/üzerine" with="location"/>
+<Word name="o" positionX="850" positionY="400"/>
+<Connection from="4/üzerine" to="o" with="op1"/>
+</Amr>

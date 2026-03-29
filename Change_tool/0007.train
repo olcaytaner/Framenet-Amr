@@ -1,0 +1,15 @@
+<Amr>
+<Word name="yap" positionX="750" positionY="100"/>
+<Word name="sen" positionX="650" positionY="200"/>
+<Connection from="yap" to="sen" with="ARG0"/>
+<Word name="3/vites 4/değiş" positionX="750" positionY="200"/>
+<Connection from="yap" to="3/vites 4/değiş" with="ARG1"/>
+<Connection from="3/vites 4/değiş" to="sen" with="ARG0"/>
+<Word name="imperative" positionX="750" positionY="300"/>
+<Connection from="3/vites 4/değiş" to="imperative" with="mode"/>
+<Word name="2/çık" positionX="850" positionY="300"/>
+<Connection from="3/vites 4/değiş" to="2/çık" with="time"/>
+<Connection from="2/çık" to="sen" with="ARG0"/>
+<Word name="1/yokuş" positionX="850" positionY="400"/>
+<Connection from="2/çık" to="1/yokuş" with="ARG1"/>
+</Amr>

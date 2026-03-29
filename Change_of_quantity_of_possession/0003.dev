@@ -1,0 +1,13 @@
+<Amr>
+<Word name="5/para 6/bas" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="5/para 6/bas" to="ben" with="ARG0"/>
+<Word name="4/çok" positionX="750" positionY="200"/>
+<Connection from="5/para 6/bas" to="4/çok" with="degree"/>
+<Word name="2/çalışan" positionX="850" positionY="200"/>
+<Connection from="5/para 6/bas" to="2/çalışan" with="cause"/>
+<Word name="ben" positionX="750" positionY="300"/>
+<Connection from="2/çalışan" to="ben" with="poss"/>
+<Word name="1/yeni" positionX="850" positionY="300"/>
+<Connection from="2/çalışan" to="1/yeni" with="mod"/>
+</Amr>

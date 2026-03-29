@@ -1,0 +1,15 @@
+<Amr>
+<Word name="7/gol 8/kaçır" positionX="750" positionY="100"/>
+<Word name="6/takım" positionX="650" positionY="200"/>
+<Connection from="7/gol 8/kaçır" to="6/takım" with="ARG0"/>
+<Word name="5/biz" positionX="550" positionY="300"/>
+<Connection from="6/takım" to="5/biz" with="mod"/>
+<Word name="4/dakika" positionX="750" positionY="200"/>
+<Connection from="7/gol 8/kaçır" to="4/dakika" with="time"/>
+<Word name="2/kritik" positionX="650" positionY="300"/>
+<Connection from="4/dakika" to="2/kritik" with="mod"/>
+<Word name="1/çok" positionX="550" positionY="400"/>
+<Connection from="2/kritik" to="1/çok" with="degree"/>
+<Word name="1" positionX="750" positionY="300"/>
+<Connection from="4/dakika" to="1" with="quant"/>
+</Amr>

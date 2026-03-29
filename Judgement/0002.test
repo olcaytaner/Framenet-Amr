@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/öp 7/baş 8/koy" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/öp 7/baş 8/koy" to="o" with="ARG0"/>
+<Word name="4/bile" positionX="750" positionY="200"/>
+<Connection from="6/öp 7/baş 8/koy" to="4/bile" with="concession"/>
+<Word name="3/yaz" positionX="650" positionY="300"/>
+<Connection from="4/bile" to="3/yaz" with="op1"/>
+<Word name="3/yazı" positionX="550" positionY="400"/>
+<Connection from="3/yaz" to="3/yazı" with="ARG1"/>
+<Word name="1/kısa" positionX="450" positionY="500"/>
+<Connection from="3/yazı" to="1/kısa" with="mod"/>
+</Amr>

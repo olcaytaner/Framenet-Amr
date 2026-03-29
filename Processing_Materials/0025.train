@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/katranla" positionX="750" positionY="100"/>
+<Word name="2/direk" positionX="650" positionY="200"/>
+<Connection from="4/katranla" to="2/direk" with="ARG1"/>
+<Word name="1/yol" positionX="550" positionY="300"/>
+<Connection from="2/direk" to="1/yol" with="location"/>
+<Word name="3/de" positionX="650" positionY="300"/>
+<Connection from="2/direk" to="3/de" with="mod"/>
+</Amr>

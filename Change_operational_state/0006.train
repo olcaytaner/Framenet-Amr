@@ -1,0 +1,17 @@
+<Amr>
+<Word name="yap" positionX="750" positionY="100"/>
+<Word name="usta" positionX="650" positionY="200"/>
+<Connection from="yap" to="usta" with="ARG0"/>
+<Word name="6/elektrikle" positionX="750" positionY="200"/>
+<Connection from="yap" to="6/elektrikle" with="ARG1"/>
+<Word name="3/çırak" positionX="650" positionY="300"/>
+<Connection from="6/elektrikle" to="3/çırak" with="ARG0"/>
+<Word name="thing" positionX="750" positionY="300"/>
+<Connection from="6/elektrikle" to="thing" with="ARG1"/>
+<Word name="4/el" positionX="650" positionY="400"/>
+<Connection from="thing" to="4/el" with="location"/>
+<Word name="o" positionX="550" positionY="500"/>
+<Connection from="4/el" to="o" with="poss"/>
+<Word name="5/hızlıca" positionX="850" positionY="300"/>
+<Connection from="6/elektrikle" to="5/hızlıca" with="manner"/>
+</Amr>

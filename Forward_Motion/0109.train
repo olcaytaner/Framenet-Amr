@@ -1,0 +1,18 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="9/yüz 10/yüz 11/gel" positionX="650" positionY="200"/>
+<Connection from="and" to="9/yüz 10/yüz 11/gel" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="9/yüz 10/yüz 11/gel" to="o" with="ARG0"/>
+<Word name="7/geç" positionX="650" positionY="300"/>
+<Connection from="9/yüz 10/yüz 11/gel" to="7/geç" with="prep-after"/>
+<Connection from="7/geç" to="o" with="ARG0"/>
+<Word name="person" positionX="650" positionY="400"/>
+<Connection from="7/geç" to="person" with="ARG1"/>
+<Word name="name" positionX="550" positionY="500"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="8/hasan" positionX="450" positionY="600"/>
+<Connection from="name" to="8/hasan" with="op1"/>
+<Word name="-" positionX="650" positionY="500"/>
+<Connection from="person" to="-" with="wiki"/>
+</Amr>

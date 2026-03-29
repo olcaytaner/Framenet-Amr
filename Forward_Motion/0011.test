@@ -1,0 +1,12 @@
+<Amr>
+<Word name="5/içeri 6/dal" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="5/içeri 6/dal" to="onlar" with="ARG0"/>
+<Word name="4/çık" positionX="750" positionY="200"/>
+<Connection from="5/içeri 6/dal" to="4/çık" with="prep-after"/>
+<Connection from="4/çık" to="onlar" with="ARG0"/>
+<Word name="3/merdiven" positionX="750" positionY="300"/>
+<Connection from="4/çık" to="3/merdiven" with="ARG1"/>
+<Word name="2/taş" positionX="650" positionY="400"/>
+<Connection from="3/merdiven" to="2/taş" with="mod"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="7/dıbır 8/dıbır 9/yürü" positionX="750" positionY="100"/>
+<Word name="2/çocuk" positionX="650" positionY="200"/>
+<Connection from="7/dıbır 8/dıbır 9/yürü" to="2/çocuk" with="ARG0"/>
+<Word name="1/küçük" positionX="550" positionY="300"/>
+<Connection from="2/çocuk" to="1/küçük" with="mod"/>
+<Word name="temporal-quantity" positionX="750" positionY="200"/>
+<Connection from="7/dıbır 8/dıbır 9/yürü" to="temporal-quantity" with="duration "/>
+<Word name="3" positionX="650" positionY="300"/>
+<Connection from="temporal-quantity" to="3" with="quant"/>
+<Word name="5/saat" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="5/saat" with="unit"/>
+</Amr>

@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/ziftlen" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="4/ziftlen" to="o" with="ARG0"/>
+<Word name="3/miras" positionX="750" positionY="200"/>
+<Connection from="4/ziftlen" to="3/miras" with="ARG1"/>
+<Word name="2/kal" positionX="650" positionY="300"/>
+<Connection from="3/miras" to="2/kal" with="ARG0-of"/>
+<Word name="1/amca" positionX="550" positionY="400"/>
+<Connection from="2/kal" to="1/amca" with="source "/>
+<Word name="o" positionX="450" positionY="500"/>
+<Connection from="1/amca" to="o" with="poss"/>
+</Amr>

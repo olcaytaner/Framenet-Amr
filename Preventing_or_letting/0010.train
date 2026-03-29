@@ -1,0 +1,9 @@
+<Amr>
+<Word name="5/heves 6/kır" positionX="750" positionY="100"/>
+<Word name="2/gecik" positionX="650" positionY="200"/>
+<Connection from="5/heves 6/kır" to="2/gecik" with="ARG0"/>
+<Word name="1/bu" positionX="550" positionY="300"/>
+<Connection from="2/gecik" to="1/bu" with="mod"/>
+<Word name="3/yatırım" positionX="750" positionY="200"/>
+<Connection from="5/heves 6/kır" to="3/yatırım" with="topic"/>
+</Amr>

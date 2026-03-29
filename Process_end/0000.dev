@@ -1,0 +1,26 @@
+<Amr>
+<Word name="9/kotar" positionX="750" positionY="100"/>
+<Word name="2/kız 3/kardeş" positionX="650" positionY="200"/>
+<Connection from="9/kotar" to="2/kız 3/kardeş" with="ARG0"/>
+<Word name="2" positionX="550" positionY="300"/>
+<Connection from="2/kız 3/kardeş" to="2" with="quant"/>
+<Word name="7/hazırla" positionX="750" positionY="200"/>
+<Connection from="9/kotar" to="7/hazırla" with="prep-after"/>
+<Word name="onlar" positionX="650" positionY="300"/>
+<Connection from="7/hazırla" to="onlar" with="ARG0"/>
+<Word name="and" positionX="750" positionY="300"/>
+<Connection from="7/hazırla" to="and" with="prep-while"/>
+<Word name="5/söyle" positionX="650" positionY="400"/>
+<Connection from="and" to="5/söyle" with="op1"/>
+<Connection from="5/söyle" to="onlar" with="ARG0"/>
+<Word name="4/gül" positionX="750" positionY="400"/>
+<Connection from="and" to="4/gül" with="op1"/>
+<Connection from="4/gül" to="onlar" with="ARG0"/>
+<Word name="6/sofra" positionX="850" positionY="300"/>
+<Connection from="7/hazırla" to="6/sofra" with="ARG1"/>
+<Word name="onlar" positionX="750" positionY="400"/>
+<Connection from="6/sofra" to="onlar" with="poss"/>
+<Word name="8/yemek" positionX="850" positionY="200"/>
+<Connection from="9/kotar" to="8/yemek" with="ARG1"/>
+<Connection from="8/yemek" to="onlar" with="poss"/>
+</Amr>

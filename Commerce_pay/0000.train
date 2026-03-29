@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/ver" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="5/ver" to="-" with="polarity"/>
+<Word name="1/firma" positionX="750" positionY="200"/>
+<Connection from="5/ver" to="1/firma" with="ARG0"/>
+<Word name="maaş" positionX="850" positionY="200"/>
+<Connection from="5/ver" to="maaş" with="ARG1"/>
+<Word name="hizmetçi" positionX="750" positionY="300"/>
+<Connection from="maaş" to="hizmetçi" with="poss"/>
+</Amr>

@@ -1,0 +1,16 @@
+<Amr>
+<Word name="6/kulak 7/misafir 8/ol" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="6/kulak 7/misafir 8/ol" to="ben" with="ARG0"/>
+<Word name="thing" positionX="750" positionY="200"/>
+<Connection from="6/kulak 7/misafir 8/ol" to="thing" with="ARG1"/>
+<Word name="5/söyle" positionX="650" positionY="300"/>
+<Connection from="thing" to="5/söyle" with="ARG1"/>
+<Word name="4/insan" positionX="550" positionY="400"/>
+<Connection from="5/söyle" to="4/insan" with="ARG0"/>
+<Word name="bütün" positionX="450" positionY="500"/>
+<Connection from="4/insan" to="bütün" with="mod"/>
+<Word name="geç" positionX="550" positionY="500"/>
+<Connection from="4/insan" to="geç" with="ARG3-of"/>
+<Connection from="geç" to="ben" with="ARG0"/>
+</Amr>

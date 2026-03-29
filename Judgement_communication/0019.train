@@ -1,0 +1,19 @@
+<Amr>
+<Word name="8/söv 9/say" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="8/söv 9/say" to="o" with="ARG0"/>
+<Word name="3/hata" positionX="750" positionY="200"/>
+<Connection from="8/söv 9/say" to="3/hata" with="cause"/>
+<Word name="1/yap" positionX="650" positionY="300"/>
+<Connection from="3/hata" to="1/yap" with="ARG1-of"/>
+<Word name="2/ufacık" positionX="750" positionY="300"/>
+<Connection from="3/hata" to="2/ufacık" with="mod"/>
+<Word name="5/adam" positionX="850" positionY="200"/>
+<Connection from="8/söv 9/say" to="5/adam" with="ARG2"/>
+<Word name="temporal-quantity" positionX="950" positionY="200"/>
+<Connection from="8/söv 9/say" to="temporal-quantity" with="duration"/>
+<Word name="7/gün" positionX="850" positionY="300"/>
+<Connection from="temporal-quantity" to="7/gün" with="unit"/>
+<Word name="6/tüm" positionX="950" positionY="300"/>
+<Connection from="temporal-quantity" to="6/tüm" with="quant"/>
+</Amr>

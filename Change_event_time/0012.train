@@ -1,0 +1,17 @@
+<Amr>
+<Word name="5/ön 6/al" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="5/ön 6/al" to="ben" with="ARG0"/>
+<Word name="4/toplantı" positionX="750" positionY="200"/>
+<Connection from="5/ön 6/al" to="4/toplantı" with="ARG1"/>
+<Word name="3/bit" positionX="850" positionY="200"/>
+<Connection from="5/ön 6/al" to="3/bit" with="time"/>
+<Word name="1/iş" positionX="750" positionY="300"/>
+<Connection from="3/bit" to="1/iş" with="ARG0"/>
+<Word name="ben" positionX="650" positionY="400"/>
+<Connection from="1/iş" to="ben" with="poss"/>
+<Word name="time" positionX="850" positionY="300"/>
+<Connection from="3/bit" to="time" with="önce"/>
+<Word name="şimdi" positionX="750" positionY="400"/>
+<Connection from="time" to="şimdi" with="op1"/>
+</Amr>

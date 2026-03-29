@@ -1,0 +1,15 @@
+<Amr>
+<Word name="4/dur" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="4/dur" to="-" with="polarity"/>
+<Word name="ben" positionX="750" positionY="200"/>
+<Connection from="4/dur" to="ben" with="ARG0"/>
+<Word name="2/beri" positionX="850" positionY="200"/>
+<Connection from="4/dur" to="2/beri" with="time"/>
+<Word name="date-entity" positionX="750" positionY="300"/>
+<Connection from="2/beri" to="date-entity" with="op1"/>
+<Word name="1/sabah" positionX="650" positionY="400"/>
+<Connection from="date-entity" to="1/sabah" with="day-period"/>
+<Word name="3/hiç" positionX="950" positionY="200"/>
+<Connection from="4/dur" to="3/hiç" with="degree"/>
+</Amr>

@@ -1,0 +1,11 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="4/kapı 5/çevir" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="4/kapı 5/çevir"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="4/kapı 5/çevir" to="o" with="ARG0"/>
+<Word name="2/görücü" positionX="650" positionY="300"/>
+<Connection from="4/kapı 5/çevir" to="2/görücü" with="ARG1"/>
+<Word name="3/de" positionX="750" positionY="300"/>
+<Connection from="4/kapı 5/çevir" to="3/de" with="mod"/>
+</Amr>

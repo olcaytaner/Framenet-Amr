@@ -1,0 +1,7 @@
+<Amr>
+<Word name="4/kuru" positionX="750" positionY="100"/>
+<Word name="3/ekmek" positionX="650" positionY="200"/>
+<Connection from="4/kuru" to="3/ekmek" with="ARG1"/>
+<Word name="1/açık 2/kal" positionX="550" positionY="300"/>
+<Connection from="3/ekmek" to="1/açık 2/kal" with="ARG-of"/>
+</Amr>

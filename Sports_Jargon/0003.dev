@@ -1,0 +1,25 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="7/gör" positionX="650" positionY="200"/>
+<Connection from="and" to="7/gör" with="op1"/>
+<Word name="1/kaleci" positionX="550" positionY="300"/>
+<Connection from="7/gör" to="1/kaleci" with="ARG0"/>
+<Word name="6/oyuncu" positionX="650" positionY="300"/>
+<Connection from="7/gör" to="6/oyuncu" with="ARG1"/>
+<Word name="5/yap" positionX="550" positionY="400"/>
+<Connection from="6/oyuncu" to="5/yap" with="mod"/>
+<Word name="4/atış" positionX="450" positionY="500"/>
+<Connection from="5/yap" to="4/atış" with="ARG1"/>
+<Word name="3/serbest" positionX="350" positionY="600"/>
+<Connection from="4/atış" to="3/serbest" with="mod"/>
+<Word name="13/hamle 14/et" positionX="750" positionY="200"/>
+<Connection from="and" to="13/hamle 14/et" with="op2"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="13/hamle 14/et" to="o" with="ARG0"/>
+<Word name="11/köşe" positionX="750" positionY="300"/>
+<Connection from="13/hamle 14/et" to="11/köşe" with="ARG1"/>
+<Word name="9/sol" positionX="650" positionY="400"/>
+<Connection from="11/köşe" to="9/sol" with="mod"/>
+<Word name="10/üst" positionX="750" positionY="400"/>
+<Connection from="11/köşe" to="10/üst" with="mod"/>
+</Amr>

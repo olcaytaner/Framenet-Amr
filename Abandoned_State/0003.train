@@ -1,0 +1,7 @@
+<Amr>
+<Word name="6/paydos 7/de" positionX="750" positionY="100"/>
+<Word name="2/işçi" positionX="650" positionY="200"/>
+<Connection from="6/paydos 7/de" to="2/işçi" with="ARG0"/>
+<Word name="1/fabrika" positionX="550" positionY="300"/>
+<Connection from="2/işçi" to="1/fabrika" with="poss"/>
+</Amr>

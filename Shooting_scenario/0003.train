@@ -1,0 +1,17 @@
+<Amr>
+<Word name="9/sık" positionX="750" positionY="100"/>
+<Word name="2/adam" positionX="650" positionY="200"/>
+<Connection from="9/sık" to="2/adam" with="ARG0"/>
+<Word name="1/mafya" positionX="550" positionY="300"/>
+<Connection from="2/adam" to="1/mafya" with="mod"/>
+<Word name="8/kafa" positionX="750" positionY="200"/>
+<Connection from="9/sık" to="8/kafa" with="ARG1"/>
+<Word name="7/genc" positionX="650" positionY="300"/>
+<Connection from="8/kafa" to="7/genc" with="poss"/>
+<Word name="6/bir" positionX="550" positionY="400"/>
+<Connection from="7/genc" to="6/bir" with="mod"/>
+<Word name=" 5/sokak" positionX="850" positionY="200"/>
+<Connection from="9/sık" to=" 5/sokak" with="location"/>
+<Word name="4/arka" positionX="750" positionY="300"/>
+<Connection from=" 5/sokak" to="4/arka" with="location"/>
+</Amr>

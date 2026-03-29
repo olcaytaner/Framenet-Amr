@@ -1,0 +1,8 @@
+<Amr>
+<Word name="8/kapı 9/al" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="8/kapı 9/al" to="o" with="ARG0"/>
+<Word name="1/şans 2/yaver 3/git" positionX="750" positionY="200"/>
+<Connection from="8/kapı 9/al" to="1/şans 2/yaver 3/git" with="cause"/>
+<Connection from="1/şans 2/yaver 3/git" to="o" with="ARG0"/>
+</Amr>

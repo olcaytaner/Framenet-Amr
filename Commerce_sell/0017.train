@@ -1,0 +1,25 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="karşılaştır" positionX="650" positionY="200"/>
+<Connection from="and" to="karşılaştır" with="op2"/>
+<Word name="9/öde" positionX="550" positionY="300"/>
+<Connection from="karşılaştır" to="9/öde" with="ARG1"/>
+<Word name="borç" positionX="450" positionY="400"/>
+<Connection from="9/öde" to="borç" with="ARG1"/>
+<Word name="müşteri" positionX="550" positionY="400"/>
+<Connection from="9/öde" to="müşteri" with="ARG0"/>
+<Word name="7/başında" positionX="650" positionY="400"/>
+<Connection from="9/öde" to="7/başında" with="time"/>
+<Word name="6/ay" positionX="550" positionY="500"/>
+<Connection from="7/başında" to="6/ay" with="poss"/>
+<Word name="dert yan" positionX="650" positionY="300"/>
+<Connection from="karşılaştır" to="dert yan" with="ARG2"/>
+<Word name="person" positionX="550" positionY="400"/>
+<Connection from="dert yan" to="person" with="ARG2"/>
+<Word name="name" positionX="450" positionY="500"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="tevfik" positionX="350" positionY="600"/>
+<Connection from="name" to="tevfik" with="op1"/>
+<Word name="-" positionX="550" positionY="500"/>
+<Connection from="person" to="-" with="wiki"/>
+</Amr>

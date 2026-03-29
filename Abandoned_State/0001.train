@@ -1,0 +1,28 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="karşılaştır" positionX="650" positionY="200"/>
+<Connection from="and" to="karşılaştır" with="op1"/>
+<Word name="5/çalış" positionX="550" positionY="300"/>
+<Connection from="karşılaştır" to="5/çalış" with="ARG1"/>
+<Word name="2/sene 3/gece" positionX="450" positionY="400"/>
+<Connection from="5/çalış" to="2/sene 3/gece" with="manner"/>
+<Word name="onlar" positionX="550" positionY="400"/>
+<Connection from="5/çalış" to="onlar" with="ARG0"/>
+<Word name="temporal-quantity" positionX="650" positionY="400"/>
+<Connection from="5/çalış" to="temporal-quantity" with="duration"/>
+<Word name="sene" positionX="550" positionY="500"/>
+<Connection from="temporal-quantity" to="sene" with="unit"/>
+<Word name="quant" positionX="650" positionY="500"/>
+<Connection from="temporal-quantity" to="quant" with="20"/>
+<Word name="mümkün" positionX="650" positionY="300"/>
+<Connection from="karşılaştır" to="mümkün" with="ARG2"/>
+<Word name="8/bil" positionX="550" positionY="400"/>
+<Connection from="mümkün" to="8/bil" with="ARG1"/>
+<Word name="-" positionX="450" positionY="500"/>
+<Connection from="8/bil" to="-" with="polarity"/>
+<Connection from="8/bil" to="onlar" with="ARG0"/>
+<Word name="7/kıymet" positionX="650" positionY="500"/>
+<Connection from="8/bil" to="7/kıymet" with="ARG1"/>
+<Word name="o" positionX="550" positionY="600"/>
+<Connection from="7/kıymet" to="o" with="poss"/>
+</Amr>

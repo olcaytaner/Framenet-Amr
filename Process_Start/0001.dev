@@ -1,0 +1,25 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="4/ağız 5/aç" positionX="650" positionY="200"/>
+<Connection from="and" to="4/ağız 5/aç" with="op1"/>
+<Word name="2/müdür" positionX="550" positionY="300"/>
+<Connection from="4/ağız 5/aç" to="2/müdür" with="ARG0"/>
+<Word name="1/biz" positionX="450" positionY="400"/>
+<Connection from="2/müdür" to="1/biz" with="poss"/>
+<Word name="3/yine" positionX="650" positionY="300"/>
+<Connection from="4/ağız 5/aç" to="3/yine" with="manner"/>
+<Word name="11/bura" positionX="750" positionY="200"/>
+<Connection from="and" to="11/bura" with="location"/>
+<Word name="biz" positionX="650" positionY="300"/>
+<Connection from="11/bura" to="biz" with="domain"/>
+<Word name="temporal-quantity" positionX="750" positionY="300"/>
+<Connection from="11/bura" to="temporal-quantity" with="duration"/>
+<Word name="yarım" positionX="650" positionY="400"/>
+<Connection from="temporal-quantity" to="yarım" with="quant"/>
+<Word name="10/saat" positionX="750" positionY="400"/>
+<Connection from="temporal-quantity" to="10/saat" with="unit"/>
+<Word name="have-degree-91" positionX="850" positionY="400"/>
+<Connection from="temporal-quantity" to="have-degree-91" with="ARG1-of"/>
+<Word name="7/en 8/az" positionX="750" positionY="500"/>
+<Connection from="have-degree-91" to="7/en 8/az" with="ARG3"/>
+</Amr>

@@ -1,0 +1,17 @@
+<Amr>
+<Word name="6/iste" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/iste" to="o" with="ARG0"/>
+<Word name="4/seril 5/yat" positionX="750" positionY="200"/>
+<Connection from="6/iste" to="4/seril 5/yat" with="ARG1"/>
+<Connection from="4/seril 5/yat" to="o" with="ARG0"/>
+<Word name="3/git" positionX="850" positionY="200"/>
+<Connection from="6/iste" to="3/git" with="prep-after"/>
+<Connection from="3/git" to="o" with="ARG0"/>
+<Word name="2/ev" positionX="850" positionY="300"/>
+<Connection from="3/git" to="2/ev" with="ARG1"/>
+<Word name="1/kendi" positionX="750" positionY="400"/>
+<Connection from="2/ev" to="1/kendi" with="mod"/>
+<Word name="o" positionX="850" positionY="400"/>
+<Connection from="2/ev" to="o" with="poss"/>
+</Amr>

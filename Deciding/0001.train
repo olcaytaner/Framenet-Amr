@@ -1,0 +1,23 @@
+<Amr>
+<Word name="9/kavlükarar 10/et" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="9/kavlükarar 10/et" to="onlar" with="ARG0"/>
+<Word name="7/dinle" positionX="750" positionY="200"/>
+<Connection from="9/kavlükarar 10/et" to="7/dinle" with="prep-after"/>
+<Word name="5/taraf" positionX="650" positionY="300"/>
+<Connection from="7/dinle" to="5/taraf" with="ARG1"/>
+<Word name="4/karşı" positionX="550" positionY="400"/>
+<Connection from="5/taraf" to="4/karşı" with="mod"/>
+<Word name="6/da" positionX="650" positionY="400"/>
+<Connection from="5/taraf" to="6/da" with="manner"/>
+<Word name="3/sonra" positionX="750" positionY="300"/>
+<Connection from="7/dinle" to="3/sonra" with="time"/>
+<Word name="2/dinle" positionX="650" positionY="400"/>
+<Connection from="3/sonra" to="2/dinle" with="op1"/>
+<Word name="o" positionX="550" positionY="500"/>
+<Connection from="2/dinle" to="o" with="ARG0"/>
+<Word name="1/onlar" positionX="650" positionY="500"/>
+<Connection from="2/dinle" to="1/onlar" with="ARG1"/>
+<Word name="8/öylelikle" positionX="850" positionY="200"/>
+<Connection from="9/kavlükarar 10/et" to="8/öylelikle" with="manner"/>
+</Amr>

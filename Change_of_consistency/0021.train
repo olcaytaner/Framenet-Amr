@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/kıvam" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/kıvam" to="o" with="ARG1"/>
+<Word name="5/kat" positionX="750" positionY="200"/>
+<Connection from="6/kıvam" to="5/kat" with="time"/>
+<Word name="4/yoğurt" positionX="650" positionY="300"/>
+<Connection from="5/kat" to="4/yoğurt" with="ARG1"/>
+<Word name="2/biraz" positionX="550" positionY="400"/>
+<Connection from="4/yoğurt" to="2/biraz" with="mod"/>
+<Word name="3/daha" positionX="450" positionY="500"/>
+<Connection from="2/biraz" to="3/daha" with="mod"/>
+<Word name="1/ayran" positionX="750" positionY="300"/>
+<Connection from="5/kat" to="1/ayran" with="ARG2"/>
+</Amr>

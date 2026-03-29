@@ -1,0 +1,17 @@
+<Amr>
+<Word name="6/afyonla" positionX="750" positionY="100"/>
+<Word name="onlar" positionX="650" positionY="200"/>
+<Connection from="6/afyonla" to="onlar" with="ARG0"/>
+<Word name="2/okul" positionX="750" positionY="200"/>
+<Connection from="6/afyonla" to="2/okul" with="location"/>
+<Word name="1/git" positionX="650" positionY="300"/>
+<Connection from="2/okul" to="1/git" with="ARG1"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="1/git" to="o" with="ARG0"/>
+<Word name="3/çocuk" positionX="850" positionY="200"/>
+<Connection from="6/afyonla" to="3/çocuk" with="ARG1"/>
+<Word name="konu" positionX="950" positionY="200"/>
+<Connection from="6/afyonla" to="konu" with="topic"/>
+<Word name="4/siyasi" positionX="850" positionY="300"/>
+<Connection from="konu" to="4/siyasi" with="mod"/>
+</Amr>

@@ -1,0 +1,17 @@
+<Amr>
+<Word name="6/yüz" positionX="750" positionY="100"/>
+<Word name="thing" positionX="650" positionY="200"/>
+<Connection from="6/yüz" to="thing" with="domain"/>
+<Word name="1" positionX="550" positionY="300"/>
+<Connection from="thing" to="1" with="quant"/>
+<Word name="thing" positionX="650" positionY="300"/>
+<Connection from="thing" to="thing" with="subset-of"/>
+<Word name="sev" positionX="550" positionY="400"/>
+<Connection from="thing" to="sev" with="ARG1-of"/>
+<Word name="o" positionX="450" positionY="500"/>
+<Connection from="sev" to="o" with="ARG0"/>
+<Word name="1/en" positionX="550" positionY="500"/>
+<Connection from="sev" to="1/en" with="degree"/>
+<Word name="5/göl" positionX="750" positionY="200"/>
+<Connection from="6/yüz" to="5/göl" with="location"/>
+</Amr>

@@ -1,0 +1,15 @@
+<Amr>
+<Word name="5/yut" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/yut" to="o" with="ARG0"/>
+<Word name="2/kitap" positionX="750" positionY="200"/>
+<Connection from="5/yut" to="2/kitap" with="ARG1"/>
+<Word name="1/onlarca" positionX="650" positionY="300"/>
+<Connection from="2/kitap" to="1/onlarca" with="quant"/>
+<Word name="temporal-quantity" positionX="850" positionY="200"/>
+<Connection from="5/yut" to="temporal-quantity" with="duration "/>
+<Word name="hafta" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="hafta" with="unit"/>
+<Word name="1" positionX="850" positionY="300"/>
+<Connection from="temporal-quantity" to="1" with="quant"/>
+</Amr>

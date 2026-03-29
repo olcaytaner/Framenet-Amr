@@ -1,0 +1,20 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="10/süregel" positionX="650" positionY="200"/>
+<Connection from="and" to="10/süregel" with="op1"/>
+<Word name="8/düzen" positionX="550" positionY="300"/>
+<Connection from="10/süregel" to="8/düzen" with="ARG1"/>
+<Word name="7/bu" positionX="450" positionY="400"/>
+<Connection from="8/düzen" to="7/bu" with="mod"/>
+<Word name="böyle" positionX="650" positionY="300"/>
+<Connection from="10/süregel" to="böyle" with="manner"/>
+<Word name="çabala çabala" positionX="750" positionY="300"/>
+<Connection from="10/süregel" to="çabala çabala" with="concession"/>
+<Word name="sen" positionX="650" positionY="400"/>
+<Connection from="çabala çabala" to="sen" with="ARG0"/>
+<Word name="13/süregidecek" positionX="750" positionY="200"/>
+<Connection from="and" to="13/süregidecek" with="op2"/>
+<Connection from="13/süregidecek" to="böyle" with="manner"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="13/süregidecek" to="o" with="ARG1"/>
+</Amr>

@@ -1,0 +1,23 @@
+<Amr>
+<Word name="5/efkarlan" positionX="750" positionY="100"/>
+<Word name="person" positionX="650" positionY="200"/>
+<Connection from="5/efkarlan" to="person" with="ARG0"/>
+<Word name="name" positionX="550" positionY="300"/>
+<Connection from="person" to="name" with="name"/>
+<Word name="1/Cansev" positionX="450" positionY="400"/>
+<Connection from="name" to="1/Cansev" with="op1"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="person" to="-" with="wiki"/>
+<Word name="4/düşün" positionX="750" positionY="200"/>
+<Connection from="5/efkarlan" to="4/düşün" with="prep-after"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="4/düşün" to="o" with="ARG1"/>
+<Word name="thing" positionX="750" positionY="300"/>
+<Connection from="4/düşün" to="thing" with="ARG1"/>
+<Word name="3/ol" positionX="650" positionY="400"/>
+<Connection from="thing" to="3/ol" with="ARG1-of"/>
+<Word name="önce" positionX="550" positionY="500"/>
+<Connection from="3/ol" to="önce" with="time"/>
+<Word name="şimdi" positionX="450" positionY="600"/>
+<Connection from="önce" to="şimdi" with="op1"/>
+</Amr>

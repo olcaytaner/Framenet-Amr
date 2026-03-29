@@ -1,0 +1,13 @@
+<Amr>
+<Word name="2/aktarma 3/yap" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="2/aktarma 3/yap" to="biz" with="ARG0"/>
+<Word name="station" positionX="750" positionY="200"/>
+<Connection from="2/aktarma 3/yap" to="station" with="ARG2"/>
+<Word name="name" positionX="650" positionY="300"/>
+<Connection from="station" to="name" with="name"/>
+<Word name="1/halkapınar" positionX="550" positionY="400"/>
+<Connection from="name" to="1/halkapınar" with="op1"/>
+<Word name="Halkapınar Aktarma Merkezi" positionX="750" positionY="300"/>
+<Connection from="station" to="Halkapınar Aktarma Merkezi" with="wiki"/>
+</Amr>

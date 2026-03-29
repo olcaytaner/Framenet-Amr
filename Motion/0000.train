@@ -1,0 +1,23 @@
+<Amr>
+<Word name="8/dön" positionX="750" positionY="100"/>
+<Word name="1/arkadaş" positionX="650" positionY="200"/>
+<Connection from="8/dön" to="1/arkadaş" with="ARG0"/>
+<Word name="sonra" positionX="750" positionY="200"/>
+<Connection from="8/dön" to="sonra" with="time"/>
+<Word name="üfle" positionX="650" positionY="300"/>
+<Connection from="sonra" to="üfle" with="op1"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="üfle" to="o" with="ARG0"/>
+<Word name="2/çalgı" positionX="650" positionY="400"/>
+<Connection from="üfle" to="2/çalgı" with="ARG1"/>
+<Word name="o" positionX="550" positionY="500"/>
+<Connection from="2/çalgı" to="o" with="poss"/>
+<Word name="rate-entity-91" positionX="750" positionY="400"/>
+<Connection from="üfle" to="rate-entity-91" with="frequency"/>
+<Word name="amr-choice" positionX="650" positionY="500"/>
+<Connection from="rate-entity-91" to="amr-choice" with="quant"/>
+<Word name="1" positionX="550" positionY="600"/>
+<Connection from="amr-choice" to="1" with="op1"/>
+<Word name="2" positionX="650" positionY="600"/>
+<Connection from="amr-choice" to="2" with="op2"/>
+</Amr>

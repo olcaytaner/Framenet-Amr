@@ -1,0 +1,17 @@
+<Amr>
+<Word name="7/zorluk 8/çıkar" positionX="750" positionY="100"/>
+<Word name="6/aile" positionX="650" positionY="200"/>
+<Connection from="7/zorluk 8/çıkar" to="6/aile" with="ARG0"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="6/aile" to="o" with="poss"/>
+<Word name="5/kalkış" positionX="750" positionY="200"/>
+<Connection from="7/zorluk 8/çıkar" to="5/kalkış" with="time"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="5/kalkış" to="o" with="ARG0"/>
+<Word name="4/iş" positionX="750" positionY="300"/>
+<Connection from="5/kalkış" to="4/iş" with="ARG1"/>
+<Word name="bir" positionX="650" positionY="400"/>
+<Connection from="4/iş" to="bir" with="quant"/>
+<Word name="1/ne 2/zaman" positionX="850" positionY="300"/>
+<Connection from="5/kalkış" to="1/ne 2/zaman" with="frequency"/>
+</Amr>

@@ -1,0 +1,27 @@
+<Amr>
+<Word name="11/öv" positionX="750" positionY="100"/>
+<Word name="3/eleştirmen" positionX="650" positionY="200"/>
+<Connection from="11/öv" to="3/eleştirmen" with="ARG0"/>
+<Word name="kimi" positionX="550" positionY="300"/>
+<Connection from="3/eleştirmen" to="kimi" with="quant"/>
+<Word name="ethnic-group" positionX="650" positionY="300"/>
+<Connection from="3/eleştirmen" to="ethnic-group" with="mod"/>
+<Word name="name" positionX="550" positionY="400"/>
+<Connection from="ethnic-group" to="name" with="name"/>
+<Word name="Alman" positionX="450" positionY="500"/>
+<Connection from="name" to="Alman" with="op1"/>
+<Word name="Almanlar" positionX="650" positionY="400"/>
+<Connection from="ethnic-group" to="Almanlar" with="wiki"/>
+<Word name="de" positionX="750" positionY="200"/>
+<Connection from="11/öv" to="de" with="prep-by"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="de" to="o" with="ARG0"/>
+<Word name="tazele" positionX="750" positionY="300"/>
+<Connection from="de" to="tazele" with="ARG1"/>
+<Connection from="tazele" to="o" with="ARG0"/>
+<Word name="dil" positionX="750" positionY="400"/>
+<Connection from="tazele" to="dil" with="ARG1"/>
+<Word name="biz" positionX="650" positionY="500"/>
+<Connection from="dil" to="biz" with="poss"/>
+<Connection from="tazele" to="biz" with="poss"/>
+</Amr>

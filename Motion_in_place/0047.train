@@ -1,0 +1,24 @@
+<Amr>
+<Word name="8/cevap 9/ver" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="8/cevap 9/ver" to="o" with="ARG0"/>
+<Word name="4/anne" positionX="750" positionY="200"/>
+<Connection from="8/cevap 9/ver" to="4/anne" with="ARG1"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="4/anne" to="ben" with="poss"/>
+<Word name="3/koş" positionX="750" positionY="300"/>
+<Connection from="4/anne" to="3/koş" with="ARG0-of"/>
+<Word name="sen" positionX="650" positionY="400"/>
+<Connection from="3/koş" to="sen" with="poss"/>
+<Word name="1/nefes" positionX="750" positionY="400"/>
+<Connection from="3/koş" to="1/nefes" with="instrument"/>
+<Word name="çok" positionX="650" positionY="500"/>
+<Connection from="1/nefes" to="çok" with="degree"/>
+<Word name="7/çevir" positionX="850" positionY="200"/>
+<Connection from="8/cevap 9/ver" to="7/çevir" with="prep-without"/>
+<Connection from="7/çevir" to="o" with="ARG0"/>
+<Word name="6/baş" positionX="850" positionY="300"/>
+<Connection from="7/çevir" to="6/baş" with="ARG1"/>
+<Word name="o" positionX="750" positionY="400"/>
+<Connection from="6/baş" to="o" with="poss"/>
+</Amr>

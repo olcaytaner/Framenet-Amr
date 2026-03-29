@@ -1,0 +1,13 @@
+<Amr>
+<Word name="4/yorumla" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="4/yorumla" to="o" with="ARG0"/>
+<Word name="thing" positionX="750" positionY="200"/>
+<Connection from="4/yorumla" to="thing" with="ARG1"/>
+<Word name="1/gör"_of" positionX="650" positionY="300"/>
+<Connection from="thing" to="1/gör:ARG1_of"/>
+<Word name="onlar" positionX="550" positionY="400"/>
+<Connection from="1/gör" to="onlar" with="ARG0"/>
+<Word name="2/kötü 3/ol" positionX="850" positionY="200"/>
+<Connection from="4/yorumla" to="2/kötü 3/ol" with="manner"/>
+</Amr>

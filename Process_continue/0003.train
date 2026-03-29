@@ -1,0 +1,13 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="have-rel-role-91" positionX="650" positionY="200"/>
+<Connection from="and" to="have-rel-role-91" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="have-rel-role-91" to="o" with="ARG0"/>
+<Word name="muhtar" positionX="650" positionY="300"/>
+<Connection from="have-rel-role-91" to="muhtar" with="ARG1"/>
+<Word name="-" positionX="750" positionY="300"/>
+<Connection from="have-rel-role-91" to="-" with="polarity"/>
+<Word name="hiç" positionX="850" positionY="300"/>
+<Connection from="have-rel-role-91" to="hiç" with="degree"/>
+</Amr>

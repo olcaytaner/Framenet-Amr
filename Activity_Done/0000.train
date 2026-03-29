@@ -1,0 +1,21 @@
+<Amr>
+<Word name="9/yetir" positionX="750" positionY="100"/>
+<Word name="2/kadın" positionX="650" positionY="200"/>
+<Connection from="9/yetir" to="2/kadın" with="ARG0"/>
+<Word name="1/cefakar" positionX="550" positionY="300"/>
+<Connection from="2/kadın" to="1/cefakar" with="mod"/>
+<Word name="6/kömür" positionX="750" positionY="200"/>
+<Connection from="9/yetir" to="6/kömür" with="ARG1"/>
+<Word name="volume-quantity" positionX="650" positionY="300"/>
+<Connection from="6/kömür" to="volume-quantity" with="quant"/>
+<Word name="5/çuval" positionX="550" positionY="400"/>
+<Connection from="volume-quantity" to="5/çuval" with="unit"/>
+<Word name="1" positionX="650" positionY="400"/>
+<Connection from="volume-quantity" to="1" with="value"/>
+<Word name="temporal-quantity" positionX="850" positionY="200"/>
+<Connection from="9/yetir" to="temporal-quantity" with="duration"/>
+<Word name="8/hafta" positionX="750" positionY="300"/>
+<Connection from="temporal-quantity" to="8/hafta" with="unit"/>
+<Word name="7/1" positionX="850" positionY="300"/>
+<Connection from="temporal-quantity" to="7/1" with="quant"/>
+</Amr>

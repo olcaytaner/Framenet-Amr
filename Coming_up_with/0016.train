@@ -1,0 +1,7 @@
+<Amr>
+<Word name="7/icat 8/et" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="7/icat 8/et" to="o" with="ARG0"/>
+<Word name="1/can 2/sıkıntı" positionX="750" positionY="200"/>
+<Connection from="7/icat 8/et" to="1/can 2/sıkıntı" with="cause"/>
+</Amr>

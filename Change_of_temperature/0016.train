@@ -1,0 +1,17 @@
+<Amr>
+<Word name="2/ateş 3/tut" positionX="750" positionY="100"/>
+<Word name="imperative" positionX="650" positionY="200"/>
+<Connection from="2/ateş 3/tut" to="imperative" with="mode"/>
+<Word name="sen" positionX="750" positionY="200"/>
+<Connection from="2/ateş 3/tut" to="sen" with="ARG0"/>
+<Word name="1/şu" positionX="850" positionY="200"/>
+<Connection from="2/ateş 3/tut" to="1/şu" with="ARG1"/>
+<Word name="4/da" positionX="950" positionY="200"/>
+<Connection from="2/ateş 3/tut" to="4/da" with="mod"/>
+<Word name="6/ısın" positionX="1050" positionY="200"/>
+<Connection from="2/ateş 3/tut" to="6/ısın" with="purpose"/>
+<Word name="o" positionX="950" positionY="300"/>
+<Connection from="6/ısın" to="o" with="ARG1"/>
+<Word name="5/biraz" positionX="1050" positionY="300"/>
+<Connection from="6/ısın" to="5/biraz" with="degree"/>
+</Amr>

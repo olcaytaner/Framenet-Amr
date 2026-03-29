@@ -1,0 +1,13 @@
+<Amr>
+<Word name="6/art" positionX="750" positionY="100"/>
+<Word name="4/sayı" positionX="650" positionY="200"/>
+<Connection from="6/art" to="4/sayı" with="ARG1"/>
+<Word name="3/öğrenci" positionX="550" positionY="300"/>
+<Connection from="4/sayı" to="3/öğrenci" with="mod"/>
+<Word name="2/gel" positionX="450" positionY="400"/>
+<Connection from="3/öğrenci" to="2/gel" with="ARG0-of"/>
+<Word name="1/kurs" positionX="350" positionY="500"/>
+<Connection from="2/gel" to="1/kurs" with="ARG1"/>
+<Word name="5/epey" positionX="750" positionY="200"/>
+<Connection from="6/art" to="5/epey" with="degree"/>
+</Amr>

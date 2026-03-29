@@ -1,0 +1,18 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="5/bıyık 6/alt 7/gül" positionX="650" positionY="200"/>
+<Connection from="and" to="5/bıyık 6/alt 7/gül" with="op1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="5/bıyık 6/alt 7/gül" to="o" with="ARG0"/>
+<Word name="4/bak" positionX="650" positionY="300"/>
+<Connection from="5/bıyık 6/alt 7/gül" to="4/bak" with="prep-after"/>
+<Word name="2/şöyle 3/bir" positionX="550" positionY="400"/>
+<Connection from="4/bak" to="2/şöyle 3/bir" with="manner"/>
+<Word name="11/para 12/bas" positionX="750" positionY="200"/>
+<Connection from="and" to="11/para 12/bas" with="op1"/>
+<Connection from="11/para 12/bas" to="o" with="ARG0"/>
+<Word name="9/orta" positionX="750" positionY="300"/>
+<Connection from="11/para 12/bas" to="9/orta" with="direction"/>
+<Word name="10/resmen" positionX="850" positionY="300"/>
+<Connection from="11/para 12/bas" to="10/resmen" with="manner"/>
+</Amr>

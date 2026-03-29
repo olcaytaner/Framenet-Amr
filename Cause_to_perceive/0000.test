@@ -1,0 +1,11 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="4/uyandır" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="4/uyandır"/>
+<Word name="thing" positionX="550" positionY="300"/>
+<Connection from="4/uyandır" to="thing" with="ARG0"/>
+<Word name="1/baş 2/gel" positionX="450" positionY="400"/>
+<Connection from="thing" to="1/baş 2/gel" with="ARG1-of"/>
+<Word name="o" positionX="350" positionY="500"/>
+<Connection from="1/baş 2/gel" to="o" with="ARGO"/>
+</Amr>

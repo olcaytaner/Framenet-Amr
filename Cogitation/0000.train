@@ -1,0 +1,11 @@
+<Amr>
+<Word name="6/düşün" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/düşün" to="o" with="ARG0"/>
+<Word name="2/konu" positionX="750" positionY="200"/>
+<Connection from="6/düşün" to="2/konu" with="ARG1"/>
+<Word name="1/bu" positionX="650" positionY="300"/>
+<Connection from="2/konu" to="1/bu" with="mod"/>
+<Word name="4/gerek 5/fazla" positionX="850" positionY="200"/>
+<Connection from="6/düşün" to="4/gerek 5/fazla" with="degree"/>
+</Amr>

@@ -1,0 +1,16 @@
+<Amr>
+<Word name="karşılaştır" positionX="750" positionY="100"/>
+<Word name="5/yap" positionX="650" positionY="200"/>
+<Connection from="karşılaştır" to="5/yap" with="op1"/>
+<Word name="onlar" positionX="550" positionY="300"/>
+<Connection from="5/yap" to="onlar" with="ARG0"/>
+<Word name="4/atak" positionX="650" positionY="300"/>
+<Connection from="5/yap" to="4/atak" with="ARG1"/>
+<Word name="2/güzel" positionX="550" positionY="400"/>
+<Connection from="4/atak" to="2/güzel" with="mod"/>
+<Word name="1/çok" positionX="450" positionY="500"/>
+<Connection from="2/güzel" to="1/çok" with="degree"/>
+<Word name="7/ofsayta 8/düş" positionX="750" positionY="200"/>
+<Connection from="karşılaştır" to="7/ofsayta 8/düş" with="op2"/>
+<Connection from="7/ofsayta 8/düş" to="onlar" with="ARG0"/>
+</Amr>

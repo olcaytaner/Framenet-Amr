@@ -1,0 +1,31 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="15/süzül" positionX="650" positionY="200"/>
+<Connection from="and" to="15/süzül" with="op2"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="15/süzül" to="ben" with="ARG0"/>
+<Word name="13/aç" positionX="650" positionY="300"/>
+<Connection from="15/süzül" to="13/aç" with="prep-after"/>
+<Connection from="13/aç" to="ben" with="ARG0"/>
+<Word name="kapı" positionX="650" positionY="400"/>
+<Connection from="13/aç" to="kapı" with="ARG1"/>
+<Word name="11/usulca" positionX="750" positionY="400"/>
+<Connection from="13/aç" to="11/usulca" with="manner"/>
+<Word name="mümkün" positionX="750" positionY="300"/>
+<Connection from="15/süzül" to="mümkün" with="time"/>
+<Word name="cevap al" positionX="650" positionY="400"/>
+<Connection from="mümkün" to="cevap al" with="ARG1"/>
+<Word name="ben" positionX="550" positionY="500"/>
+<Connection from="cevap al" to="ben" with="ARG1"/>
+<Word name="benze" positionX="850" positionY="300"/>
+<Connection from="15/süzül" to="benze" with="conj-as-if"/>
+<Word name="zaman" positionX="750" positionY="400"/>
+<Connection from="benze" to="zaman" with="ARG1"/>
+<Word name="bütün" positionX="650" positionY="500"/>
+<Connection from="zaman" to="bütün" with="mod"/>
+<Word name="3/vur" positionX="750" positionY="200"/>
+<Connection from="and" to="3/vur" with="op1"/>
+<Connection from="3/vur" to="ben" with="ARG0"/>
+<Word name="tekrar" positionX="750" positionY="300"/>
+<Connection from="3/vur" to="tekrar" with="manner"/>
+</Amr>

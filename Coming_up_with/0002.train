@@ -1,0 +1,17 @@
+<Amr>
+<Word name="5/tasarla" positionX="750" positionY="100"/>
+<Word name="thing" positionX="650" positionY="200"/>
+<Connection from="5/tasarla" to="thing" with="ARG1"/>
+<Word name="söyle" positionX="550" positionY="300"/>
+<Connection from="thing" to="söyle" with="ARG1-of"/>
+<Word name="o" positionX="450" positionY="400"/>
+<Connection from="söyle" to="o" with="ARG0"/>
+<Word name="3/önce" positionX="750" positionY="200"/>
+<Connection from="5/tasarla" to="3/önce" with="time"/>
+<Word name="şimdi" positionX="650" positionY="300"/>
+<Connection from="3/önce" to="şimdi" with="op1"/>
+<Word name="4/kafa" positionX="850" positionY="200"/>
+<Connection from="5/tasarla" to="4/kafa" with="location"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="4/kafa" to="o" with="poss"/>
+</Amr>

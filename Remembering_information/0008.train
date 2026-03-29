@@ -1,0 +1,17 @@
+<Amr>
+<Word name="6/sil 7/at" positionX="750" positionY="100"/>
+<Word name="ben" positionX="650" positionY="200"/>
+<Connection from="6/sil 7/at" to="ben" with="ARG0"/>
+<Word name="4/o" positionX="750" positionY="200"/>
+<Connection from="6/sil 7/at" to="4/o" with="ARG1"/>
+<Word name="5/kalp" positionX="850" positionY="200"/>
+<Connection from="6/sil 7/at" to="5/kalp" with="source"/>
+<Word name="ben" positionX="750" positionY="300"/>
+<Connection from="5/kalp" to="ben" with="poss"/>
+<Word name="2/aldat" positionX="950" positionY="200"/>
+<Connection from="6/sil 7/at" to="2/aldat" with="cause"/>
+<Word name="o" positionX="850" positionY="300"/>
+<Connection from="2/aldat" to="o" with="ARG0"/>
+<Word name="1/ben" positionX="950" positionY="300"/>
+<Connection from="2/aldat" to="1/ben" with="ARG1"/>
+</Amr>

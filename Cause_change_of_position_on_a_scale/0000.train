@@ -1,0 +1,21 @@
+<Amr>
+<Word name="10/ağdır" positionX="750" positionY="100"/>
+<Word name="6/kantar" positionX="650" positionY="200"/>
+<Connection from="10/ağdır" to="6/kantar" with="ARG1"/>
+<Word name="4/patates" positionX="750" positionY="200"/>
+<Connection from="10/ağdır" to="4/patates" with="cause"/>
+<Word name="1/ekle" positionX="650" positionY="300"/>
+<Connection from="4/patates" to="1/ekle" with="ARG1-of"/>
+<Word name="o" positionX="550" positionY="400"/>
+<Connection from="1/ekle" to="o" with="ARG0"/>
+<Word name="3/büyük" positionX="750" positionY="300"/>
+<Connection from="4/patates" to="3/büyük" with="mod"/>
+<Word name="2/2" positionX="850" positionY="300"/>
+<Connection from="4/patates" to="2/2" with=" quant"/>
+<Word name="9/aşağı" positionX="850" positionY="200"/>
+<Connection from="10/ağdır" to="9/aşağı" with="direction"/>
+<Word name="7/daha" positionX="750" positionY="300"/>
+<Connection from="9/aşağı" to="7/daha" with="mod"/>
+<Word name="8/da" positionX="650" positionY="400"/>
+<Connection from="7/daha" to="8/da" with=" degree"/>
+</Amr>

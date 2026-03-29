@@ -1,0 +1,9 @@
+<Amr>
+<Word name="6/tatil 7/ol" positionX="750" positionY="100"/>
+<Word name="kar yağ" positionX="650" positionY="200"/>
+<Connection from="6/tatil 7/ol" to="kar yağ" with="cause"/>
+<Word name="yoğun" positionX="550" positionY="300"/>
+<Connection from="kar yağ" to="yoğun" with="degree"/>
+<Word name="5/okul" positionX="750" positionY="200"/>
+<Connection from="6/tatil 7/ol" to="5/okul" with="ARG1"/>
+</Amr>

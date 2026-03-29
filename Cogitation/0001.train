@@ -1,0 +1,14 @@
+<Amr>
+<Word name="8/iç 9/geçir" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="8/iç 9/geçir" to="o" with="ARG0"/>
+<Word name="7/yap" positionX="750" positionY="200"/>
+<Connection from="8/iç 9/geçir" to="7/yap" with="ARG1"/>
+<Connection from="7/yap" to="o" with="ARG0"/>
+<Word name="3/göz" positionX="750" positionY="300"/>
+<Connection from="7/yap" to="3/göz" with="beneficiary"/>
+<Word name="1/o" positionX="650" positionY="400"/>
+<Connection from="3/göz" to="1/o" with="poss"/>
+<Word name="2/güzel" positionX="750" positionY="400"/>
+<Connection from="3/göz" to="2/güzel" with="mod"/>
+</Amr>

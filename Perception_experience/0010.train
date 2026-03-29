@@ -1,0 +1,15 @@
+<Amr>
+<Word name="mümkün" positionX="750" positionY="100"/>
+<Word name="7/tat 8/al" positionX="650" positionY="200"/>
+<Connection from="mümkün" to="7/tat 8/al" with="ARG1"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="7/tat 8/al" to="-" with="polarity"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="7/tat 8/al" to="ben" with="ARG0"/>
+<Word name="2/tıkalı" positionX="750" positionY="300"/>
+<Connection from="7/tat 8/al" to="2/tıkalı" with="cause"/>
+<Word name="burun" positionX="650" positionY="400"/>
+<Connection from="2/tıkalı" to="burun" with="domain "/>
+<Word name="ben" positionX="550" positionY="500"/>
+<Connection from="burun" to="ben" with="poss"/>
+</Amr>

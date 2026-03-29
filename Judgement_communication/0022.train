@@ -1,0 +1,25 @@
+<Amr>
+<Word name="9/günah 10/kadar 11/sev" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="9/günah 10/kadar 11/sev" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="9/günah 10/kadar 11/sev" to="o" with="ARG0"/>
+<Word name="8/gün" positionX="850" positionY="200"/>
+<Connection from="9/günah 10/kadar 11/sev" to="8/gün" with="ARG1"/>
+<Word name="kış" positionX="750" positionY="300"/>
+<Connection from="8/gün" to="kış" with="poss"/>
+<Word name="7/başka" positionX="850" positionY="300"/>
+<Connection from="8/gün" to="7/başka" with="mod"/>
+<Word name="hariç" positionX="950" positionY="300"/>
+<Connection from="8/gün" to="hariç" with="mod"/>
+<Word name="6/gün" positionX="850" positionY="400"/>
+<Connection from="hariç" to="6/gün" with="op1"/>
+<Word name="5/tipili" positionX="750" positionY="500"/>
+<Connection from="6/gün" to="5/tipili" with="mod"/>
+<Word name="1/kış" positionX="850" positionY="500"/>
+<Connection from="6/gün" to="1/kış" with="poss"/>
+<Word name="3/karlı" positionX="950" positionY="500"/>
+<Connection from="6/gün" to="3/karlı" with="mod"/>
+<Word name="2/çok" positionX="850" positionY="600"/>
+<Connection from="3/karlı" to="2/çok" with="degree"/>
+</Amr>

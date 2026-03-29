@@ -1,0 +1,18 @@
+<Amr>
+<Word name="7/anla" positionX="750" positionY="100"/>
+<Word name="1/kabul 2/et" positionX="650" positionY="200"/>
+<Connection from="7/anla" to="1/kabul 2/et" with="ARG1"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="1/kabul 2/et" to="o" with="ARG1"/>
+<Word name="-" positionX="650" positionY="300"/>
+<Connection from="1/kabul 2/et" to="-" with="polarity"/>
+<Connection from="1/kabul 2/et" to="o" with="ARG1"/>
+<Word name="3/ben" positionX="750" positionY="200"/>
+<Connection from="7/anla" to="3/ben" with="ARG0"/>
+<Word name="6/gün" positionX="850" positionY="200"/>
+<Connection from="7/anla" to="6/gün" with="time"/>
+<Word name="4/daha" positionX="750" positionY="300"/>
+<Connection from="6/gün" to="4/daha" with="manner"/>
+<Word name="5/o" positionX="850" positionY="300"/>
+<Connection from="6/gün" to="5/o" with="mod"/>
+</Amr>

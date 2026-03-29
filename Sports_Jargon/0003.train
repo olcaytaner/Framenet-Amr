@@ -1,0 +1,17 @@
+<Amr>
+<Word name="8/kırmızı 9/kart 10/göster" positionX="750" positionY="100"/>
+<Word name="6/hakem" positionX="650" positionY="200"/>
+<Connection from="8/kırmızı 9/kart 10/göster" to="6/hakem" with="ARG0"/>
+<Word name="7/o" positionX="750" positionY="200"/>
+<Connection from="8/kırmızı 9/kart 10/göster" to="7/o" with="ARG1"/>
+<Word name="5/sonra" positionX="850" positionY="200"/>
+<Connection from="8/kırmızı 9/kart 10/göster" to="5/sonra" with="time"/>
+<Word name="4/yap" positionX="750" positionY="300"/>
+<Connection from="5/sonra" to="4/yap" with="op1"/>
+<Word name="1/ali" positionX="650" positionY="400"/>
+<Connection from="4/yap" to="1/ali" with="ARG0"/>
+<Word name="3/kasti" positionX="750" positionY="400"/>
+<Connection from="4/yap" to="3/kasti" with="ARG1"/>
+<Word name="2/kasti" positionX="850" positionY="400"/>
+<Connection from="4/yap" to="2/kasti" with="mod"/>
+</Amr>

@@ -1,0 +1,20 @@
+<Amr>
+<Word name="6/ara 7/ver" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/ara 7/ver" to="o" with="ARG0"/>
+<Word name="5/para" positionX="750" positionY="200"/>
+<Connection from="6/ara 7/ver" to="5/para" with="ARG1"/>
+<Word name="4/biriktir" positionX="650" positionY="300"/>
+<Connection from="5/para" to="4/biriktir" with="ARG1-of"/>
+<Connection from="4/biriktir" to="o" with="ARG0"/>
+<Word name="3/arttır" positionX="650" positionY="400"/>
+<Connection from="4/biriktir" to="3/arttır" with="prep-after"/>
+<Connection from="3/arttır" to="o" with="ARG0"/>
+<Word name="1/diş" positionX="650" positionY="500"/>
+<Connection from="3/arttır" to="1/diş" with="source"/>
+<Word name="o" positionX="550" positionY="600"/>
+<Connection from="1/diş" to="o" with="poss"/>
+<Word name="2/tırnak" positionX="750" positionY="500"/>
+<Connection from="3/arttır" to="2/tırnak" with="source"/>
+<Connection from="2/tırnak" to="o" with="poss"/>
+</Amr>

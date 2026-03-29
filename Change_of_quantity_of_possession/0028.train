@@ -1,0 +1,11 @@
+<Amr>
+<Word name="5/sön" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="5/sön" to="o" with="ARG0"/>
+<Word name="2/gözünde" positionX="750" positionY="200"/>
+<Connection from="5/sön" to="2/gözünde" with="source"/>
+<Word name="1/hepimiz" positionX="650" positionY="300"/>
+<Connection from="2/gözünde" to="1/hepimiz" with="poss"/>
+<Word name="3/çat" positionX="850" positionY="200"/>
+<Connection from="5/sön" to="3/çat" with="manner"/>
+</Amr>

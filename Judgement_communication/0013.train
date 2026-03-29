@@ -1,0 +1,5 @@
+<Amr>
+<Word name="6/eleştir" positionX="750" positionY="100"/>
+<Word name="1/sözle" positionX="650" positionY="200"/>
+<Connection from="6/eleştir" to="1/sözle" with="cause"/>
+</Amr>

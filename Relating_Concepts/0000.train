@@ -1,0 +1,17 @@
+<Amr>
+<Word name="6/vur" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/vur" to="o" with="ARG0"/>
+<Word name="2/düşünce" positionX="750" positionY="200"/>
+<Connection from="6/vur" to="2/düşünce" with="ARG1"/>
+<Word name="1/kötü" positionX="650" positionY="300"/>
+<Connection from="2/düşünce" to="1/kötü" with="mod"/>
+<Word name="o" positionX="750" positionY="300"/>
+<Connection from="2/düşünce" to="o" with="poss"/>
+<Word name="3/çoğunlukla" positionX="850" positionY="200"/>
+<Connection from="6/vur" to="3/çoğunlukla" with="frequency"/>
+<Word name="5/tuhaflık" positionX="950" positionY="200"/>
+<Connection from="6/vur" to="5/tuhaflık" with="ARG2"/>
+<Word name="4/onlar" positionX="850" positionY="300"/>
+<Connection from="5/tuhaflık" to="4/onlar" with="poss"/>
+</Amr>

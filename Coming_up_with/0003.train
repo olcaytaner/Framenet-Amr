@@ -1,0 +1,31 @@
+<Amr>
+<Word name="13/akıl 14/gel" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="13/akıl 14/gel" to="o" with="ARG0"/>
+<Word name="4/gör" positionX="750" positionY="200"/>
+<Connection from="13/akıl 14/gel" to="4/gör" with="time"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="4/gör" to="ben" with="ARG0"/>
+<Word name="3/yemek" positionX="750" positionY="300"/>
+<Connection from="4/gör" to="3/yemek" with="ARG1"/>
+<Word name="2/yap" positionX="650" positionY="400"/>
+<Connection from="3/yemek" to="2/yap" with="ARG1-of"/>
+<Word name="1/o" positionX="550" positionY="500"/>
+<Connection from="2/yap" to="1/o" with="ARG0"/>
+<Word name="12/başla" positionX="850" positionY="200"/>
+<Connection from="13/akıl 14/gel" to="12/başla" with="ARG1"/>
+<Word name="yap" positionX="750" positionY="300"/>
+<Connection from="12/başla" to="yap" with="ARG1"/>
+<Word name="yemek" positionX="650" positionY="400"/>
+<Connection from="yap" to="yemek" with="ARG1"/>
+<Word name="şekil" positionX="850" positionY="300"/>
+<Connection from="12/başla" to="şekil" with="manner"/>
+<Word name="benze" positionX="750" positionY="400"/>
+<Connection from="şekil" to="benze" with="ARG0-of"/>
+<Word name="gün" positionX="650" positionY="500"/>
+<Connection from="benze" to="gün" with="ARG1"/>
+<Word name="eski" positionX="550" positionY="600"/>
+<Connection from="gün" to="eski" with="mod"/>
+<Word name="sağlıklı" positionX="650" positionY="600"/>
+<Connection from="gün" to="sağlıklı" with="mod"/>
+</Amr>

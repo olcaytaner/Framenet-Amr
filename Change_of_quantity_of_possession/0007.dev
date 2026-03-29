@@ -1,0 +1,18 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="2/popülarite 3/kazan" positionX="650" positionY="200"/>
+<Connection from="and" to="2/popülarite 3/kazan" with="op1"/>
+<Word name="ben" positionX="550" positionY="300"/>
+<Connection from="2/popülarite 3/kazan" to="ben" with="ARG1"/>
+<Word name="1/sınıf" positionX="650" positionY="300"/>
+<Connection from="2/popülarite 3/kazan" to="1/sınıf" with="location"/>
+<Word name="ben" positionX="550" positionY="400"/>
+<Connection from="1/sınıf" to="ben" with="poss"/>
+<Word name="7/iyi" positionX="750" positionY="200"/>
+<Connection from="and" to="7/iyi" with="op2"/>
+<Word name="6/ara" positionX="650" positionY="300"/>
+<Connection from="7/iyi" to="6/ara" with="domain "/>
+<Word name="5/herkes" positionX="550" positionY="400"/>
+<Connection from="6/ara" to="5/herkes" with="domain "/>
+<Connection from="6/ara" to="ben" with="poss"/>
+</Amr>

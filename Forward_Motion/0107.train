@@ -1,0 +1,16 @@
+<Amr>
+<Word name="7/ters 8/yüz 9/geri 10/dön" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="7/ters 8/yüz 9/geri 10/dön" to="biz" with="ARG0"/>
+<Word name="3/de" positionX="750" positionY="200"/>
+<Connection from="7/ters 8/yüz 9/geri 10/dön" to="3/de" with="prep-after"/>
+<Connection from="3/de" to="biz" with="ARG0"/>
+<Word name="2/ol" positionX="750" positionY="300"/>
+<Connection from="3/de" to="2/ol" with="ARG1"/>
+<Word name="-" positionX="650" positionY="400"/>
+<Connection from="2/ol" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="400"/>
+<Connection from="2/ol" to="o" with="ARG0"/>
+<Word name="amr-unkown" positionX="850" positionY="400"/>
+<Connection from="2/ol" to="amr-unkown" with="cause"/>
+</Amr>

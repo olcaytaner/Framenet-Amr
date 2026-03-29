@@ -1,0 +1,21 @@
+<Amr>
+<Word name="7/anlam 8/gel" positionX="750" positionY="100"/>
+<Word name="3/sor" positionX="650" positionY="200"/>
+<Connection from="7/anlam 8/gel" to="3/sor" with="ARG0"/>
+<Word name="-" positionX="550" positionY="300"/>
+<Connection from="3/sor" to="-" with="polarity"/>
+<Word name="o" positionX="650" positionY="300"/>
+<Connection from="3/sor" to="o" with="ARG0"/>
+<Word name="2/buluş" positionX="750" positionY="300"/>
+<Connection from="3/sor" to="2/buluş" with="ARG1"/>
+<Word name="biz" positionX="650" positionY="400"/>
+<Connection from="2/buluş" to="biz" with="ARG0"/>
+<Word name="amr-unknown" positionX="750" positionY="400"/>
+<Connection from="2/buluş" to="amr-unknown" with="location"/>
+<Word name="7/anlam" positionX="750" positionY="200"/>
+<Connection from="7/anlam 8/gel" to="7/anlam" with="ARG1"/>
+<Word name="6/o" positionX="650" positionY="300"/>
+<Connection from="7/anlam" to="6/o" with="mod"/>
+<Word name="5/maalesef" positionX="850" positionY="200"/>
+<Connection from="7/anlam 8/gel" to="5/maalesef" with="manner"/>
+</Amr>

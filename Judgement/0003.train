@@ -1,0 +1,9 @@
+<Amr>
+<Word name="4/ahkâm 5/çık" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="4/ahkâm 5/çık" to="o" with="ARG0"/>
+<Word name="3/biz" positionX="750" positionY="200"/>
+<Connection from="4/ahkâm 5/çık" to="3/biz" with="ARG1"/>
+<Word name="1/durduk 2/yer" positionX="850" positionY="200"/>
+<Connection from="4/ahkâm 5/çık" to="1/durduk 2/yer" with="manner"/>
+</Amr>

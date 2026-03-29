@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/harca" positionX="750" positionY="100"/>
+<Word name="o" positionX="650" positionY="200"/>
+<Connection from="6/harca" to="o" with="ARG0"/>
+<Word name="5/para" positionX="750" positionY="200"/>
+<Connection from="6/harca" to="5/para" with="ARG1"/>
+<Word name="4/çok" positionX="650" positionY="300"/>
+<Connection from="5/para" to="4/çok" with="degree"/>
+<Word name="2/düğün" positionX="850" positionY="200"/>
+<Connection from="6/harca" to="2/düğün" with="cause"/>
+<Word name="1/kız" positionX="750" positionY="300"/>
+<Connection from="2/düğün" to="1/kız" with="poss"/>
+<Word name="o" positionX="650" positionY="400"/>
+<Connection from="1/kız" to="o" with="poss"/>
+</Amr>

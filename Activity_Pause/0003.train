@@ -1,0 +1,11 @@
+<Amr>
+<Word name="7/kesinti 8/uğra" positionX="750" positionY="100"/>
+<Word name="-" positionX="650" positionY="200"/>
+<Connection from="7/kesinti 8/uğra" to="-" with="polarity"/>
+<Word name="o" positionX="750" positionY="200"/>
+<Connection from="7/kesinti 8/uğra" to="o" with="ARG0"/>
+<Word name="4/ol" positionX="850" positionY="200"/>
+<Connection from="7/kesinti 8/uğra" to="4/ol" with="consession"/>
+<Word name="şey" positionX="750" positionY="300"/>
+<Connection from="4/ol" to="şey" with="ARG1"/>
+</Amr>

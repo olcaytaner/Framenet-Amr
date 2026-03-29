@@ -1,0 +1,25 @@
+<Amr>
+<Word name="karşılaştır.01" positionX="750" positionY="100"/>
+<Word name="4/ver" positionX="650" positionY="200"/>
+<Connection from="karşılaştır.01" to="4/ver" with="ARG1"/>
+<Word name="biz" positionX="550" positionY="300"/>
+<Connection from="4/ver" to="biz" with="ARG0"/>
+<Word name="1/başkaları" positionX="650" positionY="300"/>
+<Connection from="4/ver" to="1/başkaları" with="ARG2"/>
+<Word name="monetary-quantity" positionX="750" positionY="300"/>
+<Connection from="4/ver" to="monetary-quantity"/>
+<Word name="12" positionX="650" positionY="400"/>
+<Connection from="monetary-quantity" to="12" with="quant"/>
+<Word name="9/bırak" positionX="750" positionY="200"/>
+<Connection from="karşılaştır.01" to="9/bırak"/>
+<Word name="ben" positionX="650" positionY="300"/>
+<Connection from="9/bırak" to="ben" with="ARG0"/>
+<Word name="6/sana" positionX="750" positionY="300"/>
+<Connection from="9/bırak" to="6/sana" with="beneficiary"/>
+<Word name="monetary-quantity" positionX="850" positionY="300"/>
+<Connection from="9/bırak" to="monetary-quantity"/>
+<Word name="10" positionX="750" positionY="400"/>
+<Connection from="monetary-quantity" to="10" with="quant"/>
+<Word name="8/kuruş" positionX="850" positionY="400"/>
+<Connection from="monetary-quantity" to="8/kuruş" with="unit"/>
+</Amr>

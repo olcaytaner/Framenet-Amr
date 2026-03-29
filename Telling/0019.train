@@ -1,0 +1,9 @@
+<Amr>
+<Word name="6/nitelendir" positionX="750" positionY="100"/>
+<Word name="1/halk" positionX="650" positionY="200"/>
+<Connection from="6/nitelendir" to="1/halk" with="ARG0"/>
+<Word name="2/o" positionX="750" positionY="200"/>
+<Connection from="6/nitelendir" to="2/o" with="ARG1"/>
+<Word name="4/kahraman" positionX="850" positionY="200"/>
+<Connection from="6/nitelendir" to="4/kahraman" with="ARG2"/>
+</Amr>

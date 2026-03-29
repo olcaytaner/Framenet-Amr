@@ -1,0 +1,19 @@
+<Amr>
+<Word name="7/yan" positionX="750" positionY="100"/>
+<Word name="6/bağır" positionX="650" positionY="200"/>
+<Connection from="7/yan" to="6/bağır" with="ARG0"/>
+<Word name="o" positionX="550" positionY="300"/>
+<Connection from="6/bağır" to="o" with="poss"/>
+<Word name="4/yürü" positionX="750" positionY="200"/>
+<Connection from="7/yan" to="4/yürü" with="time"/>
+<Word name="time" positionX="650" positionY="300"/>
+<Connection from="4/yürü" to="time" with="date-entity"/>
+<Word name="season" positionX="550" positionY="400"/>
+<Connection from="time" to="season" with="1/yaz"/>
+<Word name="2/gün" positionX="650" positionY="400"/>
+<Connection from="time" to="2/gün" with="dayperiod"/>
+<Word name="3/saatlerce" positionX="750" positionY="300"/>
+<Connection from="4/yürü" to="3/saatlerce" with="manner"/>
+<Word name="5/susuzluk" positionX="850" positionY="200"/>
+<Connection from="7/yan" to="5/susuzluk" with="cause"/>
+</Amr>

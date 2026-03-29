@@ -1,0 +1,10 @@
+<Amr>
+<Word name="and" positionX="750" positionY="100"/>
+<Word name="9/viraj 10/al" positionX="650" positionY="200"/>
+<Connection from="and" to="9/viraj 10/al" with="op1"/>
+<Word name="memur" positionX="550" positionY="300"/>
+<Connection from="9/viraj 10/al" to="memur" with="ARG0"/>
+<Word name="6/gaz 7/bas" positionX="750" positionY="200"/>
+<Connection from="and" to="6/gaz 7/bas" with="op2"/>
+<Connection from="6/gaz 7/bas" to="memur" with="ARG0"/>
+</Amr>

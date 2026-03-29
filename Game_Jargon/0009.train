@@ -1,0 +1,7 @@
+<Amr>
+<Word name="7/oyun 8/ver" positionX="750" positionY="100"/>
+<Word name="2/takım" positionX="650" positionY="200"/>
+<Connection from="7/oyun 8/ver" to="2/takım" with="ARG0"/>
+<Word name="1/mahalle" positionX="550" positionY="300"/>
+<Connection from="2/takım" to="1/mahalle" with="mod"/>
+</Amr>

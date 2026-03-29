@@ -1,0 +1,15 @@
+<Amr>
+<Word name="6/getir" positionX="750" positionY="100"/>
+<Word name="biz" positionX="650" positionY="200"/>
+<Connection from="6/getir" to="biz" with="ARG0"/>
+<Word name="1/siz" positionX="750" positionY="200"/>
+<Connection from="6/getir" to="1/siz" with="beneficiary"/>
+<Word name="5/ürün" positionX="850" positionY="200"/>
+<Connection from="6/getir" to="5/ürün" with="ARG1"/>
+<Word name="have-degree-91" positionX="750" positionY="300"/>
+<Connection from="5/ürün" to="have-degree-91" with="ARG1-of"/>
+<Word name="yeni" positionX="650" positionY="400"/>
+<Connection from="have-degree-91" to="yeni" with="ARG2"/>
+<Word name="en" positionX="750" positionY="400"/>
+<Connection from="have-degree-91" to="en" with="ARG3"/>
+</Amr>
